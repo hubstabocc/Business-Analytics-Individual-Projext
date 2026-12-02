@@ -1,0 +1,15 @@
+model,outcome,term,coef,std_error,or,or_ci_low,or_ci_high,p_value,n,events,pseudo_r2,log_likelihood
+continuous_w2,survived_w2,Intercept,0.710294,0.27729,2.0346,1.1815,3.5035,0.01042,1156,661,0.0345,-762.126
+continuous_w2,survived_w2,C(era)[T.top10],-0.935398,0.128304,0.3924,0.3052,0.5046,0.0,1156,661,0.0345,-762.126
+continuous_w2,survived_w2,rating,-0.015756,0.040084,0.9844,0.91,1.0648,0.694264,1156,661,0.0345,-762.126
+continuous_w4,survived_w4,Intercept,-0.641105,0.283599,0.5267,0.3021,0.9183,0.023784,1156,382,0.0209,-718.1429
+continuous_w4,survived_w4,C(era)[T.top10],-0.765611,0.14358,0.465,0.351,0.6162,0.0,1156,382,0.0209,-718.1429
+continuous_w4,survived_w4,rating,0.024516,0.041099,1.0248,0.9455,1.1108,0.550837,1156,382,0.0209,-718.1429
+categorical_w2,survived_w2,Intercept,0.608834,0.098164,1.8383,1.5165,2.2283,0.0,1156,661,0.0344,-762.1971
+categorical_w2,survived_w2,"C(score_category, Treatment('medium'))[T.low]",-0.014986,0.148852,0.9851,0.7358,1.3188,0.919805,1156,661,0.0344,-762.1971
+categorical_w2,survived_w2,"C(score_category, Treatment('medium'))[T.high]",0.001968,0.152706,1.002,0.7428,1.3516,0.989717,1156,661,0.0344,-762.1971
+categorical_w2,survived_w2,C(era)[T.top10],-0.935028,0.128966,0.3926,0.3049,0.5055,0.0,1156,661,0.0344,-762.1971
+categorical_w4,survived_w4,Intercept,-0.510326,0.099075,0.6003,0.4944,0.729,0.0,1156,382,0.021,-718.063
+categorical_w4,survived_w4,"C(score_category, Treatment('medium'))[T.low]",0.014164,0.155247,1.0143,0.7482,1.375,0.927305,1156,382,0.021,-718.063
+categorical_w4,survived_w4,"C(score_category, Treatment('medium'))[T.high]",0.110427,0.15667,1.1168,0.8215,1.5182,0.480911,1156,382,0.021,-718.063
+categorical_w4,survived_w4,C(era)[T.top10],-0.758062,0.144177,0.4686,0.3532,0.6216,0.0,1156,382,0.021,-718.063

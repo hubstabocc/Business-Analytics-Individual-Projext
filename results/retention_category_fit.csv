@@ -1,0 +1,2 @@
+model,n_obs,n_albums,n_low,n_medium,n_high,n_parameters,residual_df,r2_levels,r2_within,r2_within_adj,rmse_within_log,sigma_levels,log_likelihood,aic,bic,cov_type,small_sample_correction,inference_df
+categorical_score_medium_ref,1352,338,82,169,87,353,999,0.912904,0.572886,0.56809,0.48295,0.30534,-109.939,925.878,2764.775,album-cluster CR1,1.356365,337

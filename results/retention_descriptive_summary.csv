@@ -1,0 +1,52 @@
+metric,value,note
+n_albums,338.0,primary four-week sample
+n_album_weeks,1352.0,338 albums x 4 weeks
+n_low,82.0,score <= 5.7
+n_medium,169.0,5.8 <= score <= 7.7
+n_high,87.0,score > 7.7
+n_top40,253.0,first chart date on or before 2016-06-18
+n_top10,85.0,first chart date on or after 2016-06-25
+rating_mean,6.723,album review score
+rating_median,6.8,album review score
+initial_units_median,260000.0,first chart week
+entry_rank_median,2.0,rank in first chart week
+days_before_entry_median,16.0,review date to first chart date
+mean_retention_w2,88.9033,normalized index
+median_retention_w2,44.9728,normalized index
+mean_retention_w3,52.5765,normalized index
+median_retention_w3,32.6309,normalized index
+mean_retention_w4,41.5353,normalized index
+median_retention_w4,26.7851,normalized index
+mean_w4_low,55.7133,normalized index
+median_w4_low,27.5791,normalized index
+mean_w4_medium,42.0945,normalized index
+median_w4_medium,28.5223,normalized index
+mean_w4_high,27.0859,normalized index
+median_w4_high,24.3243,normalized index
+mean_w4_top40,44.9166,normalized index
+median_w4_top40,26.1538,normalized index
+mean_w4_top10,31.4709,normalized index
+median_w4_top10,28.6311,normalized index
+median_initial_units_top40,210000.0,first chart week
+median_initial_units_top10,365000.0,first chart week
+n_week2_jump_ge2x,13.0,week-2 index >= 200
+n_partial_baseline,1.0,first observed week is not chart week 1
+n_r4_gt100,14.0,week-4 index > 100
+n_r4_gt150,10.0,week-4 index > 150
+n_r4_lt50,292.0,week-4 index < 50
+n_any_increase,62.0,at least one week-on-week increase
+n_strict_decline,274.0,declines in all three steps
+n_flagged_any,16.0,union of data-quality flags
+n_pre_entry_reviews,1166.0,eligible pre-entry cohort
+n_pre_entry_with_entry_units,1076.0,pre-entry cohort with a first-week figure
+n_two_week_sample,601.0,two consecutive weeks
+n_four_week_sample,338.0,four consecutive weeks
+share_four_week_of_pre_entry_units,0.3141,"338 / 1,076"
+share_high_pre_entry_units,0.2305,high-rated share before retention filter
+share_high_four_week,0.2574,high-rated share in the sample
+share_low_pre_entry_units,0.2472,low-rated share before retention filter
+share_low_four_week,0.2426,low-rated share in the sample
+mean_w4_excl_week2_jump,30.0,"diagnostic, not an approved exclusion"
+median_w4_excl_week2_jump,26.04,"diagnostic, not an approved exclusion"
+mean_w4_excl_all_flags,29.71,"diagnostic, not an approved exclusion"
+median_w4_excl_all_flags,25.94,"diagnostic, not an approved exclusion"

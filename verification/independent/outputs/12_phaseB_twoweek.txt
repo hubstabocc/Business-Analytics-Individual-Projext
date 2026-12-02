@@ -1,0 +1,50 @@
+Two-week spec=601 original=573
+spec-only=29 original-only=1
+
+=== ORIGINAL-ONLY ALBUM (excluded by spec construction) ===
+
+('Juice WRLD', 'Fighting Demons'): rating=6.5 reviewed=2021-12-20
+ year  week  page_seq chart_date  chart_week_index  rank  weekly_units
+ 2021    51       939 2021-12-25               939     3      160000.0
+ 2022     1       941 2022-01-08               940     9       59000.0
+ 2022     2       942 2022-01-15               941     9       53000.0
+ 2022    13       953 2022-04-02               952     8       63000.0
+-- same album ordered by page_seq --
+
+('Juice WRLD', 'Fighting Demons'): rating=6.5 reviewed=2021-12-20
+ year  week  page_seq chart_date  chart_week_index  rank  weekly_units
+ 2021    51       939 2021-12-25               939     3      160000.0
+ 2022     1       941 2022-01-08               940     9       59000.0
+ 2022     2       942 2022-01-15               941     9       53000.0
+ 2022    13       953 2022-04-02               952     8       63000.0
+
+=== SPEC-ONLY ALBUMS (excluded by original construction) ===
+('Abba', 'Voyage'): rating=7.4 page_seq[:6]=[np.int64(934), np.int64(935), np.int64(936), np.int64(937), np.int64(938), np.int64(939)] cwi[:6]=[np.int64(934), np.int64(935), np.int64(936), np.int64(937), np.int64(938), np.int64(939)]
+('Adele', '25'): rating=7.3 page_seq[:6]=[np.int64(623), np.int64(624), np.int64(625), np.int64(626), np.int64(627), np.int64(628)] cwi[:6]=[np.int64(623), np.int64(624), np.int64(625), np.int64(626), np.int64(574), np.int64(627)]
+('Adele', '30'): rating=8.2 page_seq[:6]=[np.int64(936), np.int64(937), np.int64(938), np.int64(939), np.int64(940), np.int64(941)] cwi[:6]=[np.int64(936), np.int64(937), np.int64(938), np.int64(939), np.int64(888), np.int64(940)]
+('Beyoncé', 'I Am... Sasha Fierce'): rating=5.7 page_seq[:6]=[np.int64(257), np.int64(258), np.int64(259), np.int64(260), np.int64(261), np.int64(262)] cwi[:6]=[np.int64(257), np.int64(258), np.int64(259), np.int64(260), np.int64(261), np.int64(209)]
+('Coldplay', 'A Head Full Of Dreams'): rating=4.8 page_seq[:6]=[np.int64(625), np.int64(626), np.int64(627), np.int64(628), np.int64(629), np.int64(630)] cwi[:6]=[np.int64(625), np.int64(626), np.int64(574), np.int64(627), np.int64(628), np.int64(629)]
+('Coldplay', 'Viva La Vida Or Death And All His Friends'): rating=6.9 page_seq[:6]=[np.int64(235), np.int64(236), np.int64(237), np.int64(238), np.int64(239), np.int64(240)] cwi[:6]=[np.int64(235), np.int64(236), np.int64(237), np.int64(238), np.int64(239), np.int64(240)]
+('Ed Sheeran', 'Equals'): rating=3.6 page_seq[:6]=[np.int64(933), np.int64(934), np.int64(935), np.int64(936), np.int64(937), np.int64(938)] cwi[:6]=[np.int64(933), np.int64(934), np.int64(935), np.int64(936), np.int64(937), np.int64(938)]
+('Ellie Goulding', 'Delirium'): rating=7.2 page_seq[:6]=[np.int64(621), np.int64(622), np.int64(623), np.int64(624), np.int64(625), np.int64(626)] cwi[:6]=[np.int64(621), np.int64(622), np.int64(623), np.int64(624), np.int64(625), np.int64(626)]
+('Eminem', 'Music To Be Murdered By'): rating=5.5 page_seq[:6]=[np.int64(840), np.int64(841), np.int64(842), np.int64(843), np.int64(844), np.int64(845)] cwi[:6]=[np.int64(840), np.int64(841), np.int64(842), np.int64(843), np.int64(844), np.int64(845)]
+('Eminem', 'Recovery'): rating=2.8 page_seq[:6]=[np.int64(341), np.int64(342), np.int64(343), np.int64(344), np.int64(345), np.int64(346)] cwi[:6]=[np.int64(341), np.int64(342), np.int64(343), np.int64(344), np.int64(345), np.int64(346)]
+('Enya', 'Dark Sky Island'): rating=7.1 page_seq[:6]=[np.int64(623), np.int64(624), np.int64(625), np.int64(626), np.int64(627), np.int64(628)] cwi[:6]=[np.int64(623), np.int64(624), np.int64(625), np.int64(626), np.int64(574), np.int64(627)]
+('Foo Fighters', 'Greatest Hits'): rating=7.0 page_seq[:6]=[np.int64(308), np.int64(309), np.int64(310), np.int64(311), np.int64(312), np.int64(313)] cwi[:6]=[np.int64(308), np.int64(309), np.int64(310), np.int64(311), np.int64(312), np.int64(313)]
+("Guns n' Roses", 'Chinese Democracy'): rating=5.8 page_seq[:6]=[np.int64(258), np.int64(259), np.int64(260), np.int64(261), np.int64(262), np.int64(263)] cwi[:6]=[np.int64(258), np.int64(259), np.int64(260), np.int64(261), np.int64(209), np.int64(263)]
+('Harry Styles', 'Fine Line'): rating=6.0 page_seq[:6]=[np.int64(835), np.int64(836), np.int64(837), np.int64(838), np.int64(839), np.int64(841)] cwi[:6]=[np.int64(834), np.int64(836), np.int64(837), np.int64(838), np.int64(839), np.int64(841)]
+('J.Cole', '2014 Forest Hills Drive'): rating=6.9 page_seq[:6]=[np.int64(574), np.int64(575), np.int64(576), np.int64(577), np.int64(578), np.int64(579)] cwi[:6]=[np.int64(573), np.int64(575), np.int64(576), np.int64(577), np.int64(578), np.int64(579)]
+('Justin Bieber', 'Purpose'): rating=6.2 page_seq[:6]=[np.int64(622), np.int64(623), np.int64(624), np.int64(625), np.int64(626), np.int64(627)] cwi[:6]=[np.int64(622), np.int64(623), np.int64(624), np.int64(625), np.int64(626), np.int64(574)]
+('Kanye West', 'My Beautiful Dark Twisted Fantasy'): rating=10.0 page_seq[:6]=[np.int64(363), np.int64(364), np.int64(365), np.int64(366), np.int64(367), np.int64(368)] cwi[:6]=[np.int64(363), np.int64(364), np.int64(365), np.int64(314), np.int64(366), np.int64(367)]
+('Kings Of Leon', 'Come Around Sundown'): rating=3.6 page_seq[:6]=[np.int64(358), np.int64(359), np.int64(360), np.int64(361), np.int64(362), np.int64(363)] cwi[:6]=[np.int64(358), np.int64(359), np.int64(360), np.int64(361), np.int64(362), np.int64(363)]
+('Kings Of Leon', 'Only By The Night'): rating=3.8 page_seq[:6]=[np.int64(250), np.int64(251), np.int64(252), np.int64(253), np.int64(254), np.int64(255)] cwi[:6]=[np.int64(250), np.int64(251), np.int64(252), np.int64(253), np.int64(254), np.int64(255)]
+('Metallica', 'Death Magnetic'): rating=4.9 page_seq[:6]=[np.int64(248), np.int64(249), np.int64(250), np.int64(251), np.int64(252), np.int64(253)] cwi[:6]=[np.int64(248), np.int64(249), np.int64(250), np.int64(251), np.int64(252), np.int64(253)]
+('Muse', 'The Resistance'): rating=5.9 page_seq[:6]=[np.int64(301), np.int64(302), np.int64(303), np.int64(304), np.int64(305), np.int64(306)] cwi[:6]=[np.int64(301), np.int64(302), np.int64(303), np.int64(304), np.int64(305), np.int64(306)]
+('Nicki Minaj', 'Pink Friday'): rating=6.5 page_seq[:6]=[np.int64(363), np.int64(364), np.int64(365), np.int64(366), np.int64(367), np.int64(368)] cwi[:6]=[np.int64(363), np.int64(364), np.int64(365), np.int64(314), np.int64(366), np.int64(367)]
+('Olivia Rodrigo', 'Sour'): rating=7.0 page_seq[:6]=[np.int64(910), np.int64(911), np.int64(912), np.int64(913), np.int64(914), np.int64(915)] cwi[:6]=[np.int64(910), np.int64(911), np.int64(912), np.int64(913), np.int64(914), np.int64(915)]
+('Rihanna', 'Loud'): rating=7.6 page_seq[:6]=[np.int64(362), np.int64(363), np.int64(364), np.int64(365), np.int64(366), np.int64(367)] cwi[:6]=[np.int64(362), np.int64(363), np.int64(364), np.int64(365), np.int64(314), np.int64(366)]
+('Rihanna', 'Rated R'): rating=6.1 page_seq[:6]=[np.int64(311), np.int64(312), np.int64(313), np.int64(314), np.int64(315), np.int64(316)] cwi[:6]=[np.int64(311), np.int64(312), np.int64(313), np.int64(262), np.int64(315), np.int64(316)]
+('Snow Patrol', 'Up To Now'): rating=5.1 page_seq[:6]=[np.int64(309), np.int64(310), np.int64(311), np.int64(312), np.int64(313), np.int64(314)] cwi[:6]=[np.int64(309), np.int64(310), np.int64(311), np.int64(312), np.int64(313), np.int64(262)]
+('Taylor Swift', 'Evermore'): rating=7.9 page_seq[:6]=[np.int64(887), np.int64(888), np.int64(889), np.int64(890), np.int64(891), np.int64(892)] cwi[:6]=[np.int64(887), np.int64(835), np.int64(889), np.int64(890), np.int64(891), np.int64(892)]
+('The Killers', 'Day & Age'): rating=5.9 page_seq[:6]=[np.int64(259), np.int64(260), np.int64(261), np.int64(262), np.int64(263), np.int64(264)] cwi[:6]=[np.int64(259), np.int64(260), np.int64(261), np.int64(209), np.int64(263), np.int64(264)]
+('The Weeknd', 'Beauty Behind The Madness'): rating=7.2 page_seq[:6]=[np.int64(611), np.int64(612), np.int64(613), np.int64(614), np.int64(615), np.int64(616)] cwi[:6]=[np.int64(611), np.int64(612), np.int64(613), np.int64(614), np.int64(615), np.int64(616)]

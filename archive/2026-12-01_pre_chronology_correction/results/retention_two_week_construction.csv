@@ -1,0 +1,8 @@
+step,stage,n_at_risk,n_excluded,n_remaining,reason
+0,matched_entities,1293,0,1293,matched review-album entities in analysis_panel.csv
+1,first_week_units,1293,112,1181,"first observed chart week has no weekly_units value (all 2004-2005 entries, where the source pages contain no unit figures)"
+2,at_least_two_rows,1181,492,689,entity has fewer than two chart appearances in total
+3,consecutive_first_two,689,57,632,the first two chart appearances are not consecutive calendar weeks (chart exit and re-entry)
+4,positive_units_first_two,632,0,632,weekly_units missing or non-positive in one of the first two weeks
+5,review_before_entry,632,59,573,review published on or after the first chart date
+6,two_week_sample,573,0,573,approved filters with a two-week horizon: two consecutive weeks of positive consumption

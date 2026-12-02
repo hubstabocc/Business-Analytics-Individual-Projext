@@ -1,0 +1,123 @@
+==============================================================================
+DESCRIPTIVE SUMMARIES — four-week retention sample
+==============================================================================
+
+rows: 1352 | albums: 338
+
+--- retention index by week (all albums) ---
+     n     mean       sd   median      p25      p75      se
+t                                                          
+1  338  100.000    0.000  100.000  100.000  100.000   0.000
+2  338   88.903  277.330   44.973   35.928   57.404  15.085
+3  338   52.577  104.335   32.631   24.653   44.935   5.675
+4  338   41.535   73.431   26.785   19.864   37.008   3.994
+
+--- retention index by score category and week ---
+            n     mean       sd   median      se
+cat    t                                        
+high   1   87  100.000    0.000  100.000   0.000
+       2   87   45.838   26.041   41.204   2.792
+       3   87   32.125   15.603   27.947   1.673
+       4   87   27.086   13.991   24.324   1.500
+low    1   82  100.000    0.000  100.000   0.000
+       2   82  139.673  361.757   45.088  39.949
+       3   82   74.073  152.203   33.437  16.808
+       4   82   55.713  110.092   27.579  12.158
+medium 1  169  100.000    0.000  100.000   0.000
+       2  169   86.439  297.678   48.138  22.898
+       3  169   52.675  100.501   33.913   7.731
+       4  169   42.094   68.308   28.522   5.254
+
+--- retention index by era and week ---
+           n     mean       sd   median      se
+era   t                                        
+top10 1   85  100.000    0.000  100.000   0.000
+      2   85   47.043   14.411   45.612   1.563
+      3   85   36.446   14.399   33.570   1.562
+      4   85   31.471   14.290   28.631   1.550
+top40 1  253  100.000    0.000  100.000   0.000
+      2  253  102.967  319.367   44.946  20.078
+      3  253   57.996  119.880   32.168   7.537
+      4  253   44.917   84.245   26.154   5.296
+
+--- retention index by score category x era x week (mean) ---
+t                 1       2      3      4
+era   cat                                
+top10 high    100.0   49.27  35.96  31.75
+      low     100.0   46.48  36.46  31.19
+      medium  100.0   46.43  36.62  31.46
+top40 high    100.0   44.94  31.13  25.87
+      low     100.0  164.05  83.91  62.13
+      medium  100.0  103.25  59.42  46.56
+
+cell sizes:
+t               1    2    3    4
+era   cat                       
+top10 high     18   18   18   18
+      low      17   17   17   17
+      medium   50   50   50   50
+top40 high     69   69   69   69
+      low      65   65   65   65
+      medium  119  119  119  119
+
+--- week-4 log change by score category ---
+          n    mean      sd  median
+cat                                
+high     87 -1.4179  0.4698 -1.4137
+low      82 -1.1486  0.8003 -1.2881
+medium  169 -1.1804  0.6489 -1.2545
+
+--- week-4 log change by era ---
+         n    mean      sd  median
+era                               
+top10   85 -1.2469  0.4274 -1.2507
+top40  253 -1.2295  0.7190 -1.3412
+
+--- unadjusted score vs week-4 log change ---
+Pearson r: -0.0863
+Spearman rho: -0.0618
+n: 338
+
+LOWESS (frac=2/3, it=3) fitted values on a 0.5-point grid:
+  rating=  1.0  fitted_ln_rel=-1.3534
+  rating=  1.5  fitted_ln_rel=-1.3551
+  rating=  2.0  fitted_ln_rel=-1.3594
+  rating=  2.5  fitted_ln_rel=-1.3633
+  rating=  3.0  fitted_ln_rel=-1.3675
+  rating=  3.5  fitted_ln_rel=-1.3714
+  rating=  4.0  fitted_ln_rel=-1.3716
+  rating=  4.5  fitted_ln_rel=-1.3623
+  rating=  5.0  fitted_ln_rel=-1.3552
+  rating=  5.5  fitted_ln_rel=-1.3396
+  rating=  6.0  fitted_ln_rel=-1.3225
+  rating=  6.5  fitted_ln_rel=-1.3013
+  rating=  7.0  fitted_ln_rel=-1.2834
+  rating=  7.5  fitted_ln_rel=-1.3114
+  rating=  8.0  fitted_ln_rel=-1.3638
+  rating=  8.5  fitted_ln_rel=-1.3942
+  rating=  9.0  fitted_ln_rel=-1.4060
+  rating=  9.5  fitted_ln_rel=-1.4196
+  rating= 10.0  fitted_ln_rel=-1.4291
+
+--- entry year composition of the four-week sample ---
+entry_date_true
+2006    28
+2007    29
+2008    25
+2009    27
+2010    19
+2011    22
+2012    20
+2013    19
+2014    18
+2015    34
+2016    17
+2017    13
+2018    13
+2019    12
+2020    15
+2021    13
+2022    12
+2023     2
+
+wrote C:\Users\huber\my-analysis\verification\independent\outputs\05_trajectories.csv

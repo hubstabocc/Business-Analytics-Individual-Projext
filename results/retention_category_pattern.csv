@@ -1,0 +1,4 @@
+week,low_minus_medium,high_minus_medium,high_minus_low,curvature_low_plus_high,pattern_by_point_estimate,note
+2,0.149355,-0.123587,-0.272943,0.025768,monotonic_decreasing,classification uses point estimates only; see contrast CIs and joint tests for whether the pattern is distinguishable from no association
+3,0.086207,-0.179409,-0.265616,-0.093203,monotonic_decreasing,classification uses point estimates only; see contrast CIs and joint tests for whether the pattern is distinguishable from no association
+4,0.063494,-0.158255,-0.221749,-0.094761,monotonic_decreasing,classification uses point estimates only; see contrast CIs and joint tests for whether the pattern is distinguishable from no association

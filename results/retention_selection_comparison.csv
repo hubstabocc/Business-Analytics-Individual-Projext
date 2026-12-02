@@ -1,0 +1,6 @@
+cohort,n,n_with_entry_units,share_low,share_medium,share_high,rating_median,share_top40,share_top10,initial_units_median,note
+all_matched_entities,1293,1181,0.2583,0.5004,0.2413,6.8,0.6968,0.3032,92000.0,"all matched review-album entities, before data filters"
+pre_entry_reviews,1166,1076,0.247,0.5172,0.2358,6.8,0.6707,0.3293,93500.0,reviews published strictly before the first chart date
+pre_entry_with_entry_units,1076,1076,0.2472,0.5223,0.2305,6.8,0.6431,0.3569,93500.0,pre-entry reviews whose first chart week has a unit figure
+two_week_sample,601,601,0.2479,0.5158,0.2363,6.8,0.7338,0.2662,160000.0,pre-entry albums with two consecutive weeks of positive units
+four_week_sample,338,338,0.2426,0.5,0.2574,6.8,0.7485,0.2515,260000.0,approved primary sample: four consecutive weeks of positive units

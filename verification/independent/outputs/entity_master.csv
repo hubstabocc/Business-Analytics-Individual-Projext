@@ -1,0 +1,1294 @@
+mt_artist,mt_album,n_rows,first_page_seq,rating,reviewed,entry_page_seq,entry_depth,entry_date_true,entry_date_recorded,entry_units,entry_woc,entry_rank,era,cat,days_review_to_entry,pre_entry,partial_baseline,pre_entry_recorded_date,week2_jump_ge2x,max_dR,rebound_gt50,flag_any
+2 Chainz,Based On A T.R.U. Story,5,453,4.5,2012-08-28,453,40,2012-09-01,2012-09-01,150000.0,1,2,top40,low,4,True,False,True,False,-2.0,False,False
+2 Chainz,Pretty Girls Like Trap Music,2,705,8.0,2017-06-16,705,10,2017-07-01,2017-07-01,114000.0,1,3,top10,high,15,True,False,True,False,-57.01754385964912,False,False
+21 Savage,I Am > I Was,5,784,7.8,2019-01-02,784,10,2019-01-05,2019-01-05,169000.0,1,5,top10,high,3,True,False,True,False,-7.100591715976336,False,False
+2NE1,Crush,1,550,7.3,2014-03-28,550,40,2014-07-12,2014-07-12,20000.0,1,35,top40,medium,106,True,False,True,False,,False,False
+50 Cent,Before I Self Destruct,2,310,6.0,2009-11-16,310,40,2009-12-05,2009-12-05,206000.0,1,6,top40,medium,19,True,False,True,False,-54.36893203883495,False,False
+50 Cent,Curtis,8,196,4.9,2007-09-11,196,40,2007-09-29,2007-09-29,921000.0,1,2,top40,low,18,True,False,True,False,-1.302931596091205,False,False
+50 Cent,The Massacre,33,64,7.0,2005-03-06,64,40,2005-03-19,2005-03-19,,1,1,top40,medium,13,True,False,True,False,,False,False
+6ix9ine,Dummy Boy,2,780,3.4,2018-12-03,780,10,2018-12-08,2018-12-08,89000.0,1,6,top10,low,5,True,False,True,False,35.95505617977528,False,False
+A Boogie Wit Da Hoodie,Hoodie SZN,8,784,6.8,2019-01-08,784,10,2019-01-05,2019-01-05,105000.0,1,9,top10,medium,-3,False,False,False,False,0.0,False,False
+A Boogie Wit Da Hoodie,The Bigger Artist,1,720,7.0,2017-10-05,720,10,2017-10-14,2017-10-14,67000.0,1,8,top10,medium,9,True,False,True,False,,False,False
+A$AP Ferg,Always Strive And Prosper,1,645,7.3,2016-04-26,645,40,2016-05-07,2016-05-07,32000.0,1,20,top40,medium,11,True,False,True,False,,False,False
+A$AP Ferg,Trap Lord,1,506,7.5,2013-08-22,506,40,2013-09-07,2013-09-07,34000.0,1,19,top40,medium,16,True,False,True,False,,False,False
+A$AP Rocky,Testing,1,754,6.7,2018-05-29,754,10,2018-06-09,2018-06-09,109000.0,1,5,top10,medium,11,True,False,True,False,,False,False
+A$ap Rocky,At.Long.Last.A$ap,5,598,7.8,2015-05-29,598,40,2015-06-13,2015-06-13,149000.0,1,1,top40,high,15,True,False,True,False,-4.026845637583893,False,False
+AB-Soul,These Days...,1,550,7.7,2014-06-26,550,40,2014-07-12,2014-07-12,23000.0,1,23,top40,medium,16,True,False,True,False,,False,False
+AC/DC,Back In Black,1,254,8.8,2019-06-16,254,40,2008-11-08,2008-11-08,39000.0,1,23,top40,high,-3872,False,False,False,False,,False,False
+Abba,Gold (Greatest Hits),28,240,8.3,2019-09-29,240,40,2008-08-02,2008-08-02,44000.0,1,21,top40,high,-4075,False,False,False,False,54.54545454545453,True,True
+Abba,Voyage,8,934,7.4,2021-11-05,934,10,2021-11-20,2021-11-20,759000.0,1,1,top10,medium,15,True,False,True,False,0.3952569169960487,False,False
+Action Bronson,Mr. Wonderful,1,589,6.3,2015-03-25,589,40,2015-04-11,2015-04-11,55000.0,1,10,top40,medium,17,True,False,True,False,,False,False
+Adele,21,154,372,8.2,2020-09-27,372,40,2011-02-12,2011-02-12,359000.0,1,1,top40,high,-3515,False,False,False,False,169.91643454039001,True,True
+Adele,25,48,623,7.3,2015-11-23,623,40,2015-12-05,2015-12-05,5706000.0,1,1,top40,medium,12,True,False,True,False,10.743077462320365,False,False
+Adele,30,16,936,8.2,2021-11-22,936,10,2021-12-04,2021-12-04,1586000.0,1,1,top10,high,12,True,False,True,False,1.9546027742749068,False,False
+Air,Le Voyage Dans La Lune,1,426,5.7,2012-02-08,426,40,2012-02-25,2012-02-25,33000.0,1,25,top40,low,17,True,False,True,False,,False,False
+Air,Pocket Symphony,2,169,6.6,2007-03-07,169,40,2007-03-24,2007-03-24,78000.0,1,19,top40,medium,17,True,False,True,False,-26.92307692307692,False,False
+Air,Talkie Walkie,6,7,8.3,2004-01-25,7,40,2004-02-14,2004-02-14,,1,7,top40,high,20,True,False,True,False,,False,False
+Al Green,Lay It Down,1,233,6.8,2008-05-29,233,40,2008-06-14,2008-06-14,41000.0,1,16,top40,medium,16,True,False,True,False,,False,False
+Alabama Shakes,Boys & Girls,7,435,7.8,2012-04-09,435,40,2012-04-28,2012-04-28,68000.0,1,9,top40,high,19,True,False,True,False,7.352941176470587,False,False
+Alabama Shakes,Sound & Color,6,593,8.1,2015-04-23,593,40,2015-05-09,2015-05-09,127000.0,1,1,top40,high,16,True,False,True,False,-2.362204724409448,False,False
+Alessia Cara,Know-It-All,2,622,5.5,2015-11-16,622,40,2015-11-28,2015-11-28,24000.0,1,36,top40,low,12,True,False,True,False,,False,False
+Alice In Chains,The Devil Put Dinosaurs Here,2,494,5.9,2013-06-04,494,40,2013-06-15,2013-06-15,93000.0,1,2,top40,medium,11,True,False,True,False,-58.064516129032256,False,False
+Alicia Keys,Girl On Fire,15,468,7.1,2012-12-04,468,40,2012-12-15,2012-12-15,271000.0,1,3,top40,medium,11,True,False,True,False,4.797047970479703,False,False
+Alicia Keys,Here,1,673,6.5,2016-11-10,673,10,2016-11-19,2016-11-19,74000.0,1,5,top10,medium,9,True,False,True,False,,False,False
+Alt-J,Relaxer,1,703,4.5,2017-06-06,703,10,2017-06-17,2017-06-17,74000.0,1,6,top10,low,11,True,False,True,False,,False,False
+Alt-J,This Is All Yours,5,563,4.0,2014-09-23,563,40,2014-10-11,2014-10-11,159000.0,1,3,top40,low,18,True,False,True,False,-3.144654088050313,False,False
+Amerie,Touch,3,72,7.6,2005-05-16,72,40,2005-05-14,2005-05-14,,1,9,top40,medium,-2,False,False,False,False,,False,False
+Amon Amarth,Deceiver Of The Gods,2,498,5.6,2013-07-19,498,40,2013-07-13,2013-07-13,42000.0,1,16,top40,low,-6,False,False,False,False,-45.23809523809524,False,False
+Amy Winehouse,Back To Black,117,161,6.4,2007-03-28,161,40,2007-01-27,2007-01-27,41000.0,1,36,top40,medium,-60,False,False,False,False,419.5121951219512,True,True
+Amy Winehouse,Frank,14,218,4.9,2007-11-14,218,40,2008-03-01,2008-03-01,44000.0,1,35,top40,low,108,True,False,True,False,9.090909090909086,False,False
+Amy Winehouse,Lioness: Hidden Treasures,15,417,6.3,2011-12-09,417,40,2011-12-24,2011-12-24,501000.0,1,2,top40,medium,15,True,False,True,False,17.764471057884236,False,False
+Anderson .Paak,Ventura,1,800,6.9,2019-04-12,800,10,2019-04-27,2019-04-27,69000.0,1,5,top10,medium,15,True,False,True,False,,False,False
+Andrew Bird,Break It Yourself,1,430,7.5,2012-03-06,430,40,2012-03-24,2012-03-24,35000.0,1,28,top40,medium,18,True,False,True,False,,False,False
+Animal Collective,Centipede Hz,1,456,7.4,2012-09-04,456,40,2012-09-22,2012-09-22,26000.0,1,26,top40,medium,18,True,False,True,False,,False,False
+Animal Collective,Merriweather Post Pavilion,1,267,9.6,2009-01-05,267,40,2009-02-07,2009-02-07,35000.0,1,24,top40,high,33,True,False,True,False,,False,False
+Anohni,Hopelessness,1,647,9.0,2016-05-05,647,40,2016-05-21,2016-05-21,22000.0,1,31,top40,high,16,True,False,True,False,,False,False
+Aphex Twin,Syro,2,563,8.7,2014-09-22,563,40,2014-10-11,2014-10-11,68000.0,1,8,top40,high,19,True,False,True,False,-64.70588235294117,False,False
+Arcade Fire,Everything Now,2,711,5.6,2017-07-28,711,10,2017-08-12,2017-08-12,241000.0,1,2,top10,low,15,True,False,True,False,-78.00829875518673,False,False
+Arcade Fire,Neon Bible,6,169,8.4,2007-03-05,169,40,2007-03-24,2007-03-24,242000.0,1,3,top40,high,19,True,False,True,False,-2.066115702479337,False,False
+Arcade Fire,Reflektor,9,516,9.2,2013-10-28,516,40,2013-11-16,2013-11-16,278000.0,1,1,top40,high,19,True,False,True,False,2.158273381294965,False,False
+Arcade Fire,The Suburbs,12,347,8.6,2010-08-02,347,40,2010-08-21,2010-08-21,294000.0,1,2,top40,high,19,True,False,True,False,-2.3809523809523796,False,False
+Arcade Fire,We,1,960,7.0,2022-05-05,960,10,2022-05-21,2022-05-21,76000.0,1,6,top10,medium,16,True,False,True,False,,False,False
+Arctic Monkeys,AM,51,509,8.0,2013-09-11,509,40,2013-09-28,2013-09-28,303000.0,1,1,top40,high,17,True,False,True,False,5.61056105610561,False,False
+Arctic Monkeys,Favourite Worst Nightmare,9,175,7.4,2007-04-24,175,40,2007-05-05,2007-05-05,42000.0,1,31,top40,medium,11,True,False,True,True,807.1428571428571,True,True
+Arctic Monkeys,Humbug,3,298,7.2,2009-08-24,298,40,2009-09-12,2009-09-12,191000.0,1,2,top40,medium,19,True,False,True,False,-15.183246073298431,False,False
+Arctic Monkeys,Suck It And See,7,391,7.5,2011-06-09,391,40,2011-06-25,2011-06-25,154000.0,1,4,top40,medium,16,True,False,True,False,-2.5974025974025974,False,False
+Arctic Monkeys,The Car,1,984,8.0,2022-10-20,984,10,2022-11-05,2022-11-05,205000.0,1,4,top10,high,16,True,False,True,False,,False,False
+Arctic Monkeys,Tranquility Base Hotel + Casino,2,752,8.1,2018-05-14,752,10,2018-05-26,2018-05-26,223000.0,1,2,top10,high,12,True,False,True,False,-74.8878923766816,False,False
+Ariana Grande,Dangerous Woman,4,649,7.6,2016-05-25,649,40,2016-06-04,2016-06-04,271000.0,1,1,top40,medium,10,True,False,True,False,-3.6900369003690017,False,False
+Ariana Grande,My Everything,27,559,7.7,2014-08-29,559,40,2014-09-13,2014-09-13,286000.0,1,1,top40,medium,15,True,False,True,False,13.986013986013987,False,False
+Ariana Grande,Positions,16,881,7.4,2020-11-02,881,10,2020-11-14,2020-11-14,272000.0,1,2,top10,medium,12,True,False,True,False,1.470588235294116,False,False
+Ariana Grande,Sweetener,8,766,8.1,2018-08-21,766,10,2018-09-01,2018-09-01,402000.0,1,2,top10,high,11,True,False,True,False,-1.4925373134328375,False,False
+Ariana Grande,"Thank U, Next",15,791,7.9,2019-02-11,791,10,2019-02-23,2019-02-23,585000.0,1,1,top10,high,12,True,False,True,False,-0.34188034188034244,False,False
+Ariana Grande,Yours Truly,4,508,6.5,2013-09-23,508,40,2013-09-21,2013-09-21,168000.0,1,2,top40,medium,-2,False,False,False,False,-9.523809523809522,False,False
+Asher Roth,Asleep In The Bread Aisle,2,280,2.4,2009-04-22,280,40,2009-05-09,2009-05-09,71000.0,1,7,top40,low,17,True,False,True,False,-61.971830985915496,False,False
+Athlete,Tourist,1,60,3.6,2005-02-03,60,40,2005-02-19,2005-02-19,,1,25,top40,low,16,True,False,True,False,,False,False
+Atmosphere,Southsiders,1,543,6.3,2014-05-09,543,40,2014-05-24,2014-05-24,24000.0,1,23,top40,medium,15,True,False,True,False,,False,False
+Atoms For Peace,Amok,3,481,6.9,2013-02-25,481,40,2013-03-16,2013-03-16,102000.0,1,3,top40,medium,19,True,False,True,False,-19.607843137254907,False,False
+Audioslave,Out Of Exile,12,76,6.8,2005-05-25,76,40,2005-06-11,2005-06-11,,1,1,top40,medium,17,True,False,True,False,,False,False
+Avicii,Tim,2,808,5.8,2019-06-12,808,10,2019-06-22,2019-06-22,108000.0,1,3,top10,medium,10,True,False,True,False,-46.2962962962963,False,False
+Avril Lavigne,Head Above Water,1,792,5.5,2019-02-19,792,10,2019-03-02,2019-03-02,87000.0,1,5,top10,low,11,True,False,True,False,,False,False
+Baby Keem,The Melodic Blue,1,926,6.4,2021-09-15,926,10,2021-09-25,2021-09-25,69000.0,1,9,top10,medium,10,True,False,True,False,,False,False
+Babymetal,Metal Galaxy,1,826,4.7,2019-10-16,826,10,2019-10-26,2019-10-26,121000.0,1,2,top10,low,10,True,False,True,False,,False,False
+Bad Bunny,El Último Tour Del Mundo,1,885,7.7,2020-12-08,885,10,2020-12-12,2020-12-12,131000.0,1,3,top10,medium,4,True,False,True,False,,False,False
+Bad Bunny,Un Verano Sin Ti,120,960,8.4,2022-05-14,960,10,2022-05-21,2022-05-21,290000.0,1,2,top10,high,7,True,False,True,False,17.586206896551722,False,False
+Bad Bunny,YHLQMDLG,3,846,8.5,2020-03-05,846,10,2020-03-14,2020-03-14,196000.0,1,3,top10,high,9,True,False,True,False,-22.95918367346939,False,False
+Band Of Horses,Infinite Arms,3,336,5.3,2010-05-18,336,40,2010-06-05,2010-06-05,64000.0,1,10,top40,low,18,True,False,True,False,-12.5,False,False
+Band Of Horses,Mirage Rock,1,458,4.0,2012-09-19,458,40,2012-10-06,2012-10-06,42000.0,1,19,top40,low,17,True,False,True,False,,False,False
+Banks,Goddess,1,561,5.0,2014-09-09,561,40,2014-09-27,2014-09-27,46000.0,1,15,top40,low,18,True,False,True,False,,False,False
+Basement Jaxx,The Singles,3,67,9.5,2005-03-23,67,40,2005-04-09,2005-04-09,,1,34,top40,high,17,True,False,True,False,,False,False
+Beach House,Bloom,2,440,9.1,2012-05-14,440,40,2012-06-02,2012-06-02,61000.0,1,9,top40,high,19,True,False,True,False,-55.73770491803279,False,False
+Beach House,Depression Cherry,2,611,8.4,2015-08-18,611,40,2015-09-12,2015-09-12,41000.0,1,12,top40,high,25,True,False,True,False,-60.97560975609756,False,False
+Beady Eye,BE,1,496,5.8,2013-06-28,496,40,2013-06-29,2013-06-29,58000.0,1,10,top40,medium,1,True,False,True,False,,False,False
+Beanie Sigel,The B.Coming,2,68,8.5,2005-04-12,68,40,2005-04-16,2005-04-16,,1,8,top40,high,4,True,False,True,False,,False,False
+Beastie Boys,Licensed To Ill,1,438,7.8,2004-04-15,438,40,2012-05-19,2012-05-19,25000.0,1,33,top40,high,2956,True,False,True,False,,False,False
+Beastie Boys,The Mix-Up,1,185,4.6,2007-06-26,185,40,2007-07-14,2007-07-14,54000.0,1,28,top40,low,18,True,False,True,False,,False,False
+Beastie Boys,To The 5 Boroughs,9,27,7.9,2004-06-14,27,40,2004-07-03,2004-07-03,,1,1,top40,high,19,True,False,True,False,,False,False
+Beatles,A Hard Day's Night,6,300,9.7,2009-09-08,300,40,2009-09-26,2009-09-26,184000.0,1,9,top40,high,18,True,False,True,False,9.23913043478261,False,False
+Beatles,Abbey Road,12,300,10.0,2009-09-10,300,40,2009-09-26,2009-09-26,243000.0,1,3,top40,high,16,True,False,True,False,2.8806584362139915,False,False
+Beatles,Beatles For Sale,5,300,9.3,2009-09-08,300,40,2009-09-26,2009-09-26,170000.0,1,12,top40,high,18,True,False,True,False,8.823529411764707,False,False
+Beatles,Help!,6,300,9.2,2009-09-08,300,40,2009-09-26,2009-09-26,196000.0,1,7,top40,high,18,True,False,True,False,6.632653061224488,False,False
+Beatles,Let It Be,6,300,9.1,2021-10-16,300,40,2009-09-26,2009-09-26,154000.0,1,13,top40,high,-4403,False,False,False,False,6.493506493506491,False,False
+Beatles,Let It Be...Naked,5,1,7.0,2003-11-19,1,40,2004-01-03,2004-01-03,,6,11,top40,medium,45,True,True,True,False,,False,True
+Beatles,Magical Mystery Tour,7,300,10.0,2009-09-09,300,40,2009-09-26,2009-09-26,184000.0,1,8,top40,high,17,True,False,True,False,9.239130434782606,False,False
+Beatles,Please Please Me,6,300,9.5,2009-09-08,300,40,2009-09-26,2009-09-26,178000.0,1,10,top40,high,18,True,False,True,False,7.86516853932584,False,False
+Beatles,Revolver,9,300,10.0,2009-09-09,300,40,2009-09-26,2009-09-26,216000.0,1,6,top40,high,17,True,False,True,False,5.092592592592592,False,False
+Beatles,Rubber Soul,8,300,10.0,2009-09-09,300,40,2009-09-26,2009-09-26,228000.0,1,5,top40,high,17,True,False,True,False,5.701754385964911,False,False
+Beatles,With The Beatles,6,300,8.8,2009-09-08,300,40,2009-09-26,2009-09-26,172000.0,1,11,top40,high,18,True,False,True,False,8.720930232558139,False,False
+Beatles,Yellow Submarine,3,300,6.2,2009-09-10,300,40,2009-09-26,2009-09-26,121000.0,1,17,top40,medium,16,True,False,True,False,-58.67768595041322,False,False
+Beck,Colors,1,722,6.3,2017-10-17,722,10,2017-10-28,2017-10-28,81000.0,1,3,top10,medium,11,True,False,True,False,,False,False
+Beck,Guero,8,67,6.6,2005-03-27,67,40,2005-04-09,2005-04-09,,1,25,top40,medium,13,True,False,True,False,,False,False
+Beck,Modern Guilt,6,239,7.0,2008-07-07,239,40,2008-07-26,2008-07-26,124000.0,1,3,top40,medium,19,True,False,True,False,1.6129032258064484,False,False
+Beck,Morning Phase,11,533,6.8,2014-02-25,533,40,2014-03-15,2014-03-15,143000.0,1,3,top40,medium,18,True,False,True,False,0.6993006993007,False,False
+Beck,The Information,3,147,6.9,2006-10-04,147,40,2006-10-21,2006-10-21,124000.0,1,10,top40,medium,17,True,False,True,False,-8.064516129032256,False,False
+Behemoth,The Satanist,2,530,8.2,2014-02-26,530,40,2014-02-22,2014-02-22,17000.0,1,40,top40,high,-4,False,False,False,False,17.647058823529406,False,False
+Beirut,No No No,1,613,6.7,2015-09-09,613,40,2015-09-26,2015-09-26,21000.0,1,28,top40,medium,17,True,False,True,False,,False,False
+Ben Folds,Way To Normal,1,251,2.7,2008-10-28,251,40,2008-10-18,2008-10-18,50000.0,1,27,top40,low,-10,False,False,False,False,,False,False
+Ben Folds Five,The Sound Of The Life Of The Mind,1,458,3.5,2012-09-20,458,40,2012-10-06,2012-10-06,34000.0,1,22,top40,low,16,True,False,True,False,,False,False
+Beyoncé,4,25,394,8.0,2011-06-28,394,40,2011-07-16,2011-07-16,511000.0,1,1,top40,high,18,True,False,True,False,4.305283757338552,False,False
+Beyoncé,B'Day,42,143,7.2,2006-09-07,143,40,2006-09-23,2006-09-23,736000.0,1,1,top40,medium,16,True,False,True,False,14.53804347826087,False,False
+Beyoncé,Beyoncé,24,522,8.8,2014-01-06,522,40,2013-12-28,2013-12-28,746000.0,1,1,top40,high,-9,False,False,False,False,1.6085790884718492,False,False
+Beyoncé,Homecoming: The Live Album,1,801,9.3,2019-04-19,801,10,2019-05-04,2019-05-04,78000.0,1,7,top10,high,15,True,False,True,False,,False,False
+Beyoncé,I Am... Sasha Fierce,67,257,5.7,2008-11-21,257,40,2008-11-29,2008-11-29,42000.0,1,33,top40,low,8,True,False,True,True,1307.142857142857,True,True
+Beyoncé,Lemonade,18,645,8.5,2016-04-26,645,40,2016-05-07,2016-05-07,703000.0,1,1,top40,high,11,True,False,True,False,0.28449502133712734,False,False
+Beyoncé,Renaissance,16,972,9.0,2022-08-01,972,10,2022-08-13,2022-08-13,415000.0,1,1,top10,high,12,True,False,True,False,11.566265060240966,False,False
+Big K.R.I.T.,Cadillactica,1,570,7.5,2014-12-03,570,40,2014-11-29,2014-11-29,45000.0,1,16,top40,medium,-4,False,False,False,False,,False,False
+Big K.R.I.T.,Live From The Underground,1,443,7.1,2012-07-11,443,40,2012-06-23,2012-06-23,41000.0,1,13,top40,medium,-18,False,False,False,False,,False,False
+Big Sean,Dark Sky Paradise,4,585,7.1,2015-02-25,585,40,2015-03-14,2015-03-14,157000.0,1,3,top40,medium,17,True,False,True,False,-1.9108280254777057,False,False
+Big Sean,Detroit 2,1,873,5.2,2020-09-10,873,10,2020-09-19,2020-09-19,116000.0,1,4,top10,low,9,True,False,True,False,,False,False
+Big Sean,I Decided,2,686,6.3,2017-02-09,686,10,2017-02-18,2017-02-18,176000.0,1,1,top10,medium,9,True,False,True,False,-57.38636363636363,False,False
+Billie Eilish,Happier Than Ever,11,920,7.6,2021-08-02,920,10,2021-08-14,2021-08-14,405000.0,1,1,top10,medium,12,True,False,True,False,-0.49382716049382935,False,False
+Billie Eilish,"When We All Fall Asleep, Where Do We Go?",55,798,7.2,2019-03-29,798,10,2019-04-13,2019-04-13,514000.0,1,1,top10,medium,15,True,False,True,False,7.976653696498053,False,False
+Bjork,Biophilia,3,409,6.2,2011-10-13,409,40,2011-10-29,2011-10-29,58000.0,1,12,top40,medium,16,True,False,True,False,-20.689655172413794,False,False
+Bjork,Medulla,6,38,8.4,2004-08-30,38,40,2004-09-18,2004-09-18,,1,2,top40,high,19,True,False,True,False,,False,False
+Bjork,Volta,5,178,5.8,2007-05-08,178,40,2007-05-26,2007-05-26,157000.0,1,4,top40,medium,18,True,False,True,False,-4.458598726114644,False,False
+Bjork,Vulnicura,4,580,8.6,2015-01-23,580,40,2015-02-07,2015-02-07,44000.0,1,18,top40,high,15,True,False,True,False,-15.9090909090909,False,False
+Black Keys,Brothers,9,336,7.7,2010-05-19,336,40,2010-06-05,2010-06-05,92000.0,1,6,top40,medium,17,True,False,True,False,0.0,False,False
+Black Keys,El Camino,34,417,7.4,2011-12-02,417,40,2011-12-24,2011-12-24,298000.0,1,4,top40,medium,22,True,False,True,False,9.731543624161073,False,False
+Black Keys,Turn Blue,11,544,5.8,2014-05-13,544,40,2014-05-31,2014-05-31,268000.0,1,2,top40,medium,18,True,False,True,False,0.37313432835820937,False,False
+Black Rebel Motorcycle Club,Baby 81,1,177,4.5,2007-05-03,177,40,2007-05-19,2007-05-19,36000.0,1,35,top40,low,16,True,False,True,False,,False,False
+Black Rebel Motorcycle Club,Howl,1,89,7.0,2005-09-01,89,40,2005-09-10,2005-09-10,,1,39,top40,medium,9,True,False,True,False,,False,False
+Black Sabbath,13,11,496,7.0,2013-06-10,496,40,2013-06-29,2013-06-29,305000.0,1,3,top40,medium,19,True,False,True,False,-0.32786885245901587,False,False
+Blackpink,Born Pink,4,979,6.5,2022-09-21,979,10,2022-10-01,2022-10-01,635000.0,1,1,top10,medium,10,True,False,True,False,-5.511811023622048,False,False
+Blink 182,California,3,655,5.5,2016-07-06,655,10,2016-07-16,2016-07-16,262000.0,1,1,top10,low,10,True,False,True,False,-7.63358778625954,False,False
+Blink-182,Nine,1,823,5.2,2019-09-28,823,10,2019-10-05,2019-10-05,134000.0,1,3,top10,low,7,True,False,True,False,,False,False
+Bloc Party,A Weekend In The City,4,165,7.5,2007-02-05,165,40,2007-02-24,2007-02-24,192000.0,1,4,top40,medium,19,True,False,True,False,-9.374999999999996,False,False
+Bloc Party,Four,2,454,4.9,2012-08-15,454,40,2012-09-08,2012-09-08,45000.0,1,11,top40,low,24,True,False,True,False,-28.888888888888886,False,False
+Bloc Party,Hymns,1,633,5.0,2016-01-27,633,40,2016-02-13,2016-02-13,19000.0,1,30,top40,low,17,True,False,True,False,,False,False
+Bloc Party,Intimacy,1,255,5.8,2008-08-26,255,40,2008-11-15,2008-11-15,76000.0,1,15,top40,medium,81,True,False,True,False,,False,False
+Bloc Party,Silent Alarm,2,62,8.9,2005-02-14,62,40,2005-03-05,2005-03-05,,1,22,top40,high,19,True,False,True,False,,False,False
+Blur,The Ballad Of Darren,1,1023,7.2,2023-07-20,1023,10,2023-08-05,2023-08-05,93000.0,1,7,top10,medium,16,True,False,True,False,,False,False
+Blur,The Magic Whip,5,594,7.0,2015-04-28,594,40,2015-05-16,2015-05-16,124000.0,1,3,top40,medium,18,True,False,True,False,-2.419354838709676,False,False
+Boards Of Canada,Tomorrow's Harvest,1,496,8.3,2013-06-10,496,40,2013-06-29,2013-06-29,60000.0,1,9,top40,high,19,True,False,True,False,,False,False
+Bob Dylan,Christmas In The Heart,1,305,6.8,2009-10-26,305,40,2009-10-31,2009-10-31,35000.0,1,38,top40,medium,5,True,False,True,False,,False,False
+Bob Dylan,Dylan,5,199,1.3,2007-10-04,199,40,2007-10-20,2007-10-20,77000.0,1,20,top40,low,16,True,False,True,False,-3.896103896103895,False,False
+Bob Dylan,Fallen Angels,3,649,6.4,2016-05-23,649,40,2016-06-04,2016-06-04,87000.0,1,6,top40,medium,12,True,False,True,False,-11.494252873563216,False,False
+Bob Dylan,Modern Times,10,142,8.3,2006-08-29,142,40,2006-09-16,2006-09-16,390000.0,1,1,top40,high,18,True,False,True,False,-2.3076923076923066,False,False
+Bob Dylan,Rough And Rowdy Ways,2,862,9.0,2020-06-18,862,10,2020-07-04,2020-07-04,151000.0,1,2,top10,high,16,True,False,True,False,-52.980132450331126,False,False
+Bob Dylan,Shadows In The Night,6,582,6.2,2015-02-03,582,40,2015-02-21,2015-02-21,118000.0,1,2,top40,medium,18,True,False,True,False,-4.237288135593218,False,False
+Bob Dylan,Tempest,7,457,6.8,2012-09-13,457,40,2012-09-29,2012-09-29,221000.0,1,2,top40,medium,16,True,False,True,False,-1.357466063348415,False,False
+Bob Dylan,Together Through Life,8,281,5.4,2009-04-30,281,40,2009-05-16,2009-05-16,238000.0,1,1,top40,low,16,True,False,True,False,0.0,False,False
+Bombay Bicycle Club,A Different Kind Of Fix,1,403,7.0,2011-10-12,403,40,2011-09-17,2011-09-17,23000.0,1,36,top40,medium,-25,False,False,False,False,,False,False
+Bombay Bicycle Club,"So Long, See You Tomorrow",1,530,7.7,2014-02-04,530,40,2014-02-22,2014-02-22,27000.0,1,24,top40,medium,18,True,False,True,False,,False,False
+Bon Iver,"22, A Million",1,668,9.0,2016-09-30,668,10,2016-10-15,2016-10-15,115000.0,1,3,top10,high,15,True,False,True,False,,False,False
+Bon Iver,Bon Iver,10,393,9.5,2011-06-20,393,40,2011-07-09,2011-07-09,164000.0,1,4,top40,high,19,True,False,True,False,0.0,False,False
+Boosie BadAzz,Touch Down 2 Cause Hell,2,598,7.4,2015-06-12,598,40,2015-06-13,2015-06-13,60000.0,1,7,top40,medium,1,True,False,True,False,-66.66666666666666,False,False
+Boygenius,The Record,1,1007,8.2,2023-03-31,1007,10,2023-04-15,2023-04-15,110000.0,1,5,top10,high,15,True,False,True,False,,False,False
+Brand New,Science Fiction,1,714,8.3,2017-08-23,714,10,2017-09-02,2017-09-02,63000.0,1,5,top10,high,10,True,False,True,False,,False,False
+Brandon Flowers,The Desired Effect,2,597,5.6,2015-05-20,597,40,2015-06-06,2015-06-06,75000.0,1,7,top40,low,17,True,False,True,False,-64.0,False,False
+Brent Faiyaz,Wasteland,1,969,5.9,2022-07-14,969,10,2022-07-23,2022-07-23,118000.0,1,5,top10,medium,9,True,False,True,False,,False,False
+Brian Wilson,No Pier Pressure,1,591,5.6,2015-04-09,591,40,2015-04-25,2015-04-25,29000.0,1,25,top40,low,16,True,False,True,False,,False,False
+Brian Wilson,Smile,4,42,9.0,2004-09-28,42,40,2004-10-16,2004-10-16,,1,16,top40,high,18,True,False,True,False,,False,False
+Brian Wilson,That Lucky Old Sun,1,247,7.8,2008-09-03,247,40,2008-09-20,2008-09-20,30000.0,1,33,top40,high,17,True,False,True,False,,False,False
+Bright Eyes,Cassadaga,3,174,6.0,2007-04-09,174,40,2007-04-28,2007-04-28,89000.0,1,8,top40,medium,19,True,False,True,False,-12.359550561797754,False,False
+Bright Eyes,The People's Key,1,375,5.0,2011-02-14,375,40,2011-03-05,2011-03-05,52000.0,1,17,top40,low,19,True,False,True,False,,False,False
+BrockHampton,Iridescence,1,771,6.6,2018-09-26,771,10,2018-10-06,2018-10-06,121000.0,1,3,top10,medium,10,True,False,True,False,,False,False
+Brockhampton,Ginger,1,819,6.5,2019-08-23,819,10,2019-09-07,2019-09-07,96000.0,1,4,top10,medium,15,True,False,True,False,,False,False
+Broken Bells,After The Disco,2,530,5.4,2014-02-04,530,40,2014-02-22,2014-02-22,66000.0,1,7,top40,low,18,True,False,True,False,-63.63636363636363,False,False
+Broken Bells,Broken Bells,3,326,7.2,2010-03-11,326,40,2010-03-27,2010-03-27,61000.0,1,17,top40,medium,16,True,False,True,False,-14.754098360655739,False,False
+Bruce Springsteen,Born To Run (30th Anniversary Edition),1,101,10.0,2005-11-18,101,40,2005-12-03,2005-12-03,,1,31,top40,high,15,True,False,True,False,,False,False
+Bruce Springsteen,Chapter And Verse,2,667,7.5,2016-09-22,667,10,2016-10-08,2016-10-08,88000.0,1,3,top10,medium,16,True,False,True,False,,False,False
+Bruce Springsteen,High Hopes,9,527,4.0,2014-01-13,527,40,2014-02-01,2014-02-01,294000.0,1,1,top40,low,19,True,False,True,False,-1.020408163265306,False,False
+Bruce Springsteen,Letter To You,2,880,7.4,2020-10-22,880,10,2020-11-07,2020-11-07,248000.0,1,2,top10,medium,16,True,False,True,False,-66.12903225806451,False,False
+Bruce Springsteen,Magic,16,199,6.8,2007-10-03,199,40,2007-10-20,2007-10-20,563000.0,1,1,top40,medium,17,True,False,True,False,6.74955595026643,False,False
+Bruce Springsteen,Only The Strong Survive,1,987,7.0,2022-11-11,987,10,2022-11-26,2022-11-26,99000.0,1,5,top10,medium,15,True,False,True,False,,False,False
+Bruce Springsteen,Springsteen On Broadway,1,783,8.0,2018-12-14,783,10,2018-12-29,2018-12-29,149000.0,1,5,top10,high,15,True,False,True,False,,False,False
+Bruce Springsteen,We Shall Overcome (The Seeger Sessions),13,124,8.5,2006-04-23,124,40,2006-05-13,2006-05-13,300000.0,1,2,top40,high,20,True,False,True,False,0.3333333333333339,False,False
+Bruce Springsteen,Western Stars,4,809,7.8,2019-06-14,809,10,2019-06-29,2019-06-29,228000.0,1,1,top10,high,15,True,False,True,False,-4.8245614035087705,False,False
+Bruce Springsteen,Working On A Dream,10,268,5.8,2009-01-27,268,40,2009-02-14,2009-02-14,470000.0,1,1,top40,medium,18,True,False,True,False,-1.2765957446808507,False,False
+Bruce Springsteen,Wrecking Ball,17,430,5.9,2012-03-07,430,40,2012-03-24,2012-03-24,438000.0,1,1,top40,medium,17,True,False,True,False,1.82648401826484,False,False
+Bruno Mars,24k Magic,28,675,6.2,2016-12-02,675,10,2016-12-03,2016-12-03,368000.0,1,2,top10,medium,1,True,False,True,False,17.663043478260875,False,False
+Bryan Ferry,Dylanesque,1,169,1.9,2007-06-29,169,40,2007-03-24,2007-03-24,53000.0,1,34,top40,low,-97,False,False,False,False,,False,False
+Bryan Ferry,Olympia,1,359,7.5,2010-10-27,359,40,2010-11-13,2010-11-13,30000.0,1,33,top40,medium,17,True,False,True,False,,False,False
+Bryson Tiller,True To Self,1,702,6.6,2017-05-31,702,10,2017-06-10,2017-06-10,120000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Buckingham Nicks,Buckingham Nicks,1,1136,8.4,2019-08-11,1136,20,2025-10-04,2025-10-04,53000.0,1,17,top20,high,2246,True,False,True,False,,False,False
+Bun B,Trill O.G.,1,347,5.0,2010-08-11,347,40,2010-08-21,2010-08-21,41000.0,1,17,top40,low,10,True,False,True,False,,False,False
+Bun-B,II Trill,2,232,7.7,2008-05-30,232,40,2008-06-07,2008-06-07,98000.0,1,7,top40,medium,8,True,False,True,False,-59.183673469387756,False,False
+Bun-B,Trill,1,97,6.9,2005-10-31,97,40,2005-11-05,2005-11-05,,1,14,top40,medium,5,True,False,True,False,,False,False
+Busta Rhymes,The Big Bang,7,131,2.4,2006-06-29,131,40,2006-07-01,2006-07-01,275000.0,1,3,top40,low,2,True,False,True,False,0.7272727272727266,False,False
+Calexico,Algiers,1,457,7.3,2012-09-17,457,40,2012-09-29,2012-09-29,22000.0,1,39,top40,medium,12,True,False,True,False,,False,False
+Calexico,Edge Of The Sun,1,592,7.6,2015-04-22,592,40,2015-05-02,2015-05-02,25000.0,1,30,top40,medium,10,True,False,True,False,,False,False
+Camila Cabello,Camila,7,735,6.8,2018-01-17,735,10,2018-01-27,2018-01-27,194000.0,1,1,top10,medium,10,True,False,True,False,-2.0618556701030926,False,False
+Camila Cabello,Familia,1,956,7.3,2022-04-13,956,10,2022-04-23,2022-04-23,67000.0,1,7,top10,medium,10,True,False,True,False,,False,False
+Camila Cabello,Romance,2,834,6.1,2019-12-14,834,10,2019-12-21,2019-12-21,141000.0,1,2,top10,medium,7,True,False,True,False,,False,False
+Cardi B,Invasion Of Privacy,12,747,8.7,2018-04-10,747,10,2018-04-21,2018-04-21,301000.0,1,1,top10,high,11,True,False,True,False,0.6644518272425266,False,False
+Caribou,Our Love,1,565,8.6,2014-10-07,565,40,2014-10-25,2014-10-25,27000.0,1,28,top40,high,18,True,False,True,False,,False,False
+Cat Power,Jukebox,2,215,5.7,2008-01-21,215,40,2008-02-09,2008-02-09,65000.0,1,11,top40,low,19,True,False,True,False,-38.46153846153846,False,False
+Cat Power,Sun,2,456,7.9,2012-09-05,456,40,2012-09-22,2012-09-22,50000.0,1,12,top40,high,17,True,False,True,False,-36.0,False,False
+Cat Power,The Greatest,1,111,7.9,2006-01-22,111,40,2006-02-11,2006-02-11,47000.0,1,37,top40,high,20,True,False,True,False,,False,False
+Chamillionaire,The Sound Of Revenge,1,102,7.0,2005-12-04,102,40,2005-12-10,2005-12-10,,1,20,top40,medium,6,True,False,True,False,,False,False
+Chance The Rapper,The Big Day,1,815,6.9,2019-07-30,815,10,2019-08-10,2019-08-10,123000.0,1,4,top10,medium,11,True,False,True,False,,False,False
+Charli XCX,Crash,1,953,8.0,2022-03-17,953,10,2022-04-02,2022-04-02,64000.0,1,7,top10,high,16,True,False,True,False,,False,False
+Charlie Puth,Nine Track Mind,11,633,2.5,2016-02-03,633,40,2016-02-13,2016-02-13,107000.0,1,5,top40,low,10,True,False,True,False,2.803738317757009,False,False
+Chemical Brothers,Further,2,340,8.0,2010-06-17,340,40,2010-07-03,2010-07-03,26000.0,1,31,top40,high,16,True,False,True,False,15.384615384615387,False,False
+Chemical Brothers,Push The Button,8,59,7.0,2005-02-03,59,40,2005-02-12,2005-02-12,,1,5,top40,medium,9,True,False,True,False,,False,False
+Chemical Brothers,We Are The Night,5,186,3.8,2007-07-02,186,40,2007-07-21,2007-07-21,89000.0,1,18,top40,low,19,True,False,True,False,-5.617977528089895,False,False
+Chet Faker,Built On Glass,1,540,7.3,2014-04-15,540,40,2014-05-03,2014-05-03,20000.0,1,37,top40,medium,18,True,False,True,False,,False,False
+Childish Gambino,"Awaken, My Love!",1,677,7.2,2016-12-06,677,10,2016-12-17,2016-12-17,99000.0,1,7,top10,medium,11,True,False,True,False,,False,False
+Childish Gambino,Because The Internet,1,522,5.8,2013-12-12,522,40,2013-12-28,2013-12-28,105000.0,1,17,top40,medium,16,True,False,True,False,,False,False
+Childish Gambino,Camp,1,414,1.6,2011-12-02,414,40,2011-12-03,2011-12-03,53000.0,1,14,top40,low,1,True,False,True,False,,False,False
+Chinx,Welcome To JFK,1,609,7.3,2015-09-08,609,40,2015-08-29,2015-08-29,15000.0,1,29,top40,medium,-10,False,False,False,False,,False,False
+Christina Aguilera,Liberation,1,757,6.7,2018-06-20,757,10,2018-06-30,2018-06-30,109000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Chromeo,White Women,1,544,7.6,2014-05-14,544,40,2014-05-31,2014-05-31,22000.0,1,25,top40,medium,17,True,False,True,False,,False,False
+Chvrches,Every Open Eye,3,615,7.7,2015-09-28,615,40,2015-10-10,2015-10-10,68000.0,1,8,top40,medium,12,True,False,True,False,-8.823529411764703,False,False
+Chvrches,The Bones Of What You Believe,1,511,8.5,2013-09-25,511,40,2013-10-12,2013-10-12,46000.0,1,14,top40,high,17,True,False,True,False,,False,False
+Ciara,Ciara,2,500,7.3,2013-07-11,500,40,2013-07-27,2013-07-27,63000.0,1,4,top40,medium,16,True,False,True,False,-69.84126984126985,False,False
+Ciara,Fantasy Ride,3,282,4.4,2009-05-21,282,40,2009-05-23,2009-05-23,101000.0,1,4,top40,low,2,True,False,True,False,-15.841584158415845,False,False
+Ciara,Jackie,1,595,6.8,2015-05-08,595,40,2015-05-23,2015-05-23,23000.0,1,27,top40,medium,15,True,False,True,False,,False,False
+Ciara,The Evolution,5,156,5.9,2007-01-16,156,40,2006-12-23,2006-12-23,356000.0,1,5,top40,medium,-24,False,False,False,False,15.168539325842701,False,False
+Clutch,Psychic Warfare,1,616,6.9,2015-10-12,616,40,2015-10-17,2015-10-17,38000.0,1,12,top40,medium,5,True,False,True,False,,False,False
+Coldplay,A Head Full Of Dreams,33,625,4.8,2015-12-04,625,40,2015-12-19,2015-12-19,827000.0,1,2,top40,low,15,True,False,True,False,11.003627569528415,False,False
+Coldplay,A Rush Of Blood To The Head,8,3,5.1,2002-09-08,3,40,2004-01-17,2004-01-17,,64,30,top40,low,496,True,True,True,False,,False,True
+Coldplay,Everyday Life,6,832,6.8,2019-11-25,832,10,2019-12-07,2019-12-07,212000.0,1,1,top10,medium,12,True,False,True,False,4.245283018867923,False,False
+Coldplay,Ghost Stories,30,545,4.4,2014-05-20,545,40,2014-06-07,2014-06-07,1023000.0,1,1,top40,low,18,True,False,True,False,1.6617790811339201,False,False
+Coldplay,Kaleidoscope EP,1,709,5.8,2017-07-17,709,10,2017-07-29,2017-07-29,47000.0,1,10,top10,medium,12,True,False,True,False,,False,False
+Coldplay,Music Of The Spheres,3,931,5.1,2021-10-14,931,10,2021-10-30,2021-10-30,281000.0,1,2,top10,low,16,True,False,True,False,-8.185053380782918,False,False
+Coldplay,Mylo Xyloto,50,410,7.0,2011-10-26,410,40,2011-11-05,2011-11-05,30000.0,1,30,top40,medium,10,True,False,True,True,3596.6666666666665,True,True
+Coldplay,Viva La Vida Or Death And All His Friends,51,235,6.9,2008-06-16,235,40,2008-06-28,2008-06-28,359000.0,1,2,top40,medium,12,True,False,True,True,341.5041782729805,True,True
+Coldplay,X&Y,49,78,4.9,2005-06-06,78,40,2005-06-25,2005-06-25,,1,1,top40,low,19,True,False,True,False,5.415162454873645,False,False
+Common,Be,5,76,8.6,2005-05-31,76,40,2005-06-11,2005-06-11,,1,5,top40,high,11,True,False,True,False,,False,False
+Common,Finding Forever,4,190,5.6,2007-07-30,190,40,2007-08-18,2007-08-18,176000.0,1,3,top40,low,19,True,False,True,False,-6.81818181818182,False,False
+Common,"The Dreamer, The Believer",1,419,7.6,2012-01-10,419,40,2012-01-07,2012-01-07,71000.0,1,38,top40,medium,-3,False,False,False,False,,False,False
+Common,Universal Mind Control,1,261,2.8,2008-12-10,261,40,2008-12-27,2008-12-27,84000.0,1,35,top40,low,17,True,False,True,False,,False,False
+Conor Oberst,Conor Oberst,1,243,7.3,2008-08-04,243,40,2008-08-23,2008-08-23,38000.0,1,18,top40,medium,19,True,False,True,False,,False,False
+Corinne Bailey Rae,Corinne Bailey Rae,37,116,8.0,2021-08-26,116,40,2006-03-18,2006-03-18,110000.0,1,18,top40,high,-5640,False,False,False,False,74.54545454545456,True,True
+Corinne Bailey Rae,The Heart Speaks In Whispers,1,648,7.6,2016-05-14,648,40,2016-05-28,2016-05-28,19000.0,1,30,top40,medium,14,True,False,True,False,,False,False
+Crowded House,Time On Earth,2,186,7.2,2007-07-25,186,40,2007-07-21,2007-07-21,46000.0,1,33,top40,medium,-4,False,False,False,False,19.565217391304344,False,False
+Curren$Y,The Stoned Immaculate,1,443,7.1,2012-06-06,443,40,2012-06-23,2012-06-23,37000.0,1,17,top40,medium,17,True,False,True,False,,False,False
+DJ Khaled,Father Of Asahd,3,805,5.4,2019-05-22,805,10,2019-06-01,2019-06-01,178000.0,1,3,top10,low,10,True,False,True,False,-14.044943820224717,False,False
+DJ Khaled,God Did,2,976,4.0,2022-09-07,976,10,2022-09-10,2022-09-10,147000.0,1,3,top10,low,3,True,False,True,False,-51.02040816326531,False,False
+DJ Khaled,Grateful,8,706,5.2,2017-07-08,706,10,2017-07-08,2017-07-08,189000.0,1,2,top10,low,0,False,False,False,False,1.5873015873015888,False,False
+DJ Khaled,Khaled Khaled,2,907,4.8,2021-05-18,907,10,2021-05-15,2021-05-15,123000.0,1,2,top10,low,-3,False,False,False,False,-46.34146341463415,False,False
+DJ Khaled,Major Key,1,659,6.9,2016-08-05,659,10,2016-08-13,2016-08-13,76000.0,1,3,top10,medium,8,True,False,True,False,,False,False
+DJ Khaled,We Global,1,249,4.3,2008-09-29,249,40,2008-10-04,2008-10-04,51000.0,1,20,top40,low,5,True,False,True,False,,False,False
+DJ Khaled,We The Best,1,183,4.8,2007-06-28,183,40,2007-06-30,2007-06-30,80000.0,1,19,top40,low,2,True,False,True,False,,False,False
+DJ Snake,Encore,1,660,5.3,2016-08-11,660,10,2016-08-20,2016-08-20,29000.0,1,10,top10,low,9,True,False,True,False,,False,False
+DaBaby,Blame It On Baby,6,853,6.8,2020-04-21,853,10,2020-05-02,2020-05-02,162000.0,1,1,top10,medium,11,True,False,True,False,-1.8518518518518476,False,False
+DaBaby,Kirk,4,824,7.6,2019-10-02,824,10,2019-10-12,2019-10-12,169000.0,1,4,top10,medium,10,True,False,True,False,-45.562130177514796,False,False
+Daft Punk,Human After All,4,66,4.9,2005-03-14,66,40,2005-04-02,2005-04-02,,1,13,top40,low,19,True,False,True,False,,False,False
+Daft Punk,Random Access Memories,42,493,8.8,2013-05-20,493,40,2013-06-08,2013-06-08,1027000.0,1,1,top40,high,19,True,False,True,False,5.355404089581304,False,False
+Damien Rice,9,2,152,1.9,2006-11-22,152,40,2006-11-25,2006-11-25,74000.0,1,27,top40,low,3,True,False,True,False,18.91891891891892,False,False
+Damon Albarn,Everyday Robots,3,542,7.0,2014-04-28,542,40,2014-05-17,2014-05-17,65000.0,1,3,top40,medium,19,True,False,True,False,-12.30769230769231,False,False
+Darkness,One Way Ticket To Hell...And Back,2,103,6.5,2005-11-28,103,40,2005-12-17,2005-12-17,,1,18,top40,medium,19,True,False,True,False,,False,False
+Darkness,Permission To Land,16,5,8.4,2003-10-09,5,40,2004-01-31,2004-01-31,,6,36,top40,high,114,True,True,True,False,,False,True
+Daughter,Not To Disappear,1,631,6.7,2016-01-19,631,40,2016-01-30,2016-01-30,26000.0,1,22,top40,medium,11,True,False,True,False,,False,False
+Dave Gahan,Hourglass,1,202,5.7,2007-10-25,202,40,2007-11-10,2007-11-10,57000.0,1,26,top40,low,16,True,False,True,False,,False,False
+Dave Matthews Band,Come Tomorrow,1,756,5.0,2018-06-16,756,10,2018-06-23,2018-06-23,300000.0,1,1,top10,low,7,True,False,True,False,,False,False
+David Banner,The Greatest Story Ever Told,1,240,4.6,2008-07-17,240,40,2008-08-02,2008-08-02,53000.0,1,15,top40,low,16,True,False,True,False,,False,False
+David Bowie,Blackstar,16,630,8.5,2016-01-07,630,40,2016-01-23,2016-01-23,636000.0,1,1,top40,high,16,True,False,True,False,0.0,False,False
+David Bowie,The Next Day,11,483,7.6,2013-03-11,483,40,2013-03-30,2013-03-30,404000.0,1,1,top40,medium,19,True,False,True,False,0.4950495049504955,False,False
+David Byrne,American Utopia,1,743,5.8,2018-03-12,743,10,2018-03-24,2018-03-24,78000.0,1,9,top10,medium,12,True,False,True,False,,False,False
+Dead Can Dance,Anastasis,1,453,8.0,2012-08-10,453,40,2012-09-01,2012-09-01,30000.0,1,17,top40,high,22,True,False,True,False,,False,False
+Death Cab For Cutie,Kintsugi,2,590,5.5,2015-04-02,590,40,2015-04-18,2015-04-18,61000.0,1,15,top40,low,16,True,False,True,False,-70.49180327868852,False,False
+Death Cab For Cutie,Narrow Stairs,5,231,6.0,2008-05-12,231,40,2008-05-31,2008-05-31,166000.0,1,3,top40,medium,19,True,False,True,False,-4.216867469879517,False,False
+Death Cab For Cutie,Plans,1,90,6.5,2005-08-29,90,40,2005-09-17,2005-09-17,,1,18,top40,medium,19,True,False,True,False,,False,False
+Death From Above 1979,The Physical World,1,561,7.0,2014-09-11,561,40,2014-09-27,2014-09-27,19000.0,1,40,top40,medium,16,True,False,True,False,,False,False
+Decemberists,"What A Terrible World, What A Beautiful World",2,580,5.6,2015-01-19,580,40,2015-02-07,2015-02-07,70000.0,1,9,top40,low,19,True,False,True,False,-70.0,False,False
+Deftones,Gore,3,643,7.8,2016-04-12,643,40,2016-04-23,2016-04-23,110000.0,1,5,top40,high,11,True,False,True,False,-7.272727272727273,False,False
+Deftones,Ohms,1,876,7.6,2020-10-01,876,10,2020-10-10,2020-10-10,78000.0,1,9,top10,medium,9,True,False,True,False,,False,False
+Demi Lovato,Tell Me You Love Me,2,720,7.2,2017-10-04,720,10,2017-10-14,2017-10-14,127000.0,1,2,top10,medium,10,True,False,True,False,,False,False
+Depeche Mode,Delta Machine,11,485,5.0,2013-03-28,485,40,2013-04-13,2013-04-13,348000.0,1,2,top40,low,16,True,False,True,False,0.0,False,False
+Depeche Mode,Memento Mori,2,1006,7.1,2023-03-23,1006,10,2023-04-08,2023-04-08,223000.0,1,3,top10,medium,16,True,False,True,False,-68.16143497757848,False,False
+Depeche Mode,Playing The Angel,11,97,7.0,2005-10-19,97,40,2005-11-05,2005-11-05,,1,1,top40,medium,17,True,False,True,False,-18.032786885245898,False,False
+Depeche Mode,Remixes 2 ... 81-11,2,391,4.3,2011-06-08,391,40,2011-06-25,2011-06-25,49000.0,1,17,top40,low,17,True,False,True,False,-34.69387755102041,False,False
+Depeche Mode,Remixes 81-04,3,46,5.9,2004-11-04,46,40,2004-11-13,2004-11-13,,1,13,top40,medium,9,True,False,True,False,,False,False
+Depeche Mode,Sounds Of The Universe,9,280,6.3,2009-04-22,280,40,2009-05-09,2009-05-09,319000.0,1,1,top40,medium,17,True,False,True,False,-0.3134796238244508,False,False
+Depeche Mode,Spirit,2,692,6.8,2017-03-18,692,10,2017-04-01,2017-04-01,233000.0,1,3,top10,medium,14,True,False,True,False,-60.08583690987125,False,False
+Diddy Dirty Money,Last Train To Paris,1,366,7.6,2021-07-25,366,40,2011-01-01,2010-01-01,102000.0,1,29,top40,medium,-3858,False,False,False,False,,False,False
+Dido,Still On My Mind,1,795,6.6,2019-03-13,795,10,2019-03-23,2019-03-23,63000.0,1,8,top10,medium,10,True,False,True,False,,False,False
+Dirty Pretty Things,Waterloo To Anywhere,1,126,7.0,2006-05-14,126,40,2006-05-27,2006-05-27,60000.0,1,31,top40,medium,13,True,False,True,False,,False,False
+Disclosure,Caracal,3,615,6.6,2015-09-25,615,40,2015-10-10,2015-10-10,78000.0,1,5,top40,medium,15,True,False,True,False,-11.538461538461537,False,False
+Disclosure,Settle,3,495,9.1,2013-06-04,495,40,2013-06-22,2013-06-22,64000.0,1,6,top40,high,18,True,False,True,False,-45.3125,False,False
+Dizzee Rascal,Tongue'n'Cheek,1,302,7.5,2009-10-15,302,40,2009-10-10,2009-10-10,54000.0,1,22,top40,medium,-5,False,False,False,False,,False,False
+Djo,Decide,2,1151,6.8,2022-09-22,1151,20,2026-01-17,2026-01-17,58000.0,1,13,top20,medium,1213,True,False,True,False,-3.448275862068968,False,False
+Doja Cat,Planet Her,37,915,7.8,2021-06-25,915,10,2021-07-10,2021-07-10,147000.0,1,4,top10,high,15,True,False,True,False,9.523809523809526,False,False
+Don Toliver,Life Of A Don,1,930,7.2,2021-10-13,930,10,2021-10-23,2021-10-23,89000.0,1,3,top10,medium,10,True,False,True,False,,False,False
+Doves,Kingdom Of Rust,1,278,7.2,2009-04-15,278,40,2009-04-25,2009-04-25,57000.0,1,20,top40,medium,10,True,False,True,False,,False,False
+Doves,Some Cities,1,63,7.8,2005-02-28,63,40,2005-03-12,2005-03-12,,1,28,top40,high,12,True,False,True,False,,False,False
+Dr. Dre,Compton,8,608,8.8,2015-08-11,608,40,2015-08-22,2015-08-22,421000.0,1,1,top40,high,11,True,False,True,False,9.026128266033254,False,False
+Drake,Care Package,2,816,8.1,2019-08-06,816,10,2019-08-17,2019-08-17,143000.0,1,4,top10,high,11,True,False,True,False,-68.53146853146853,False,False
+Drake,Certified Lover Boy,20,925,6.6,2021-09-07,925,10,2021-09-18,2021-09-18,813000.0,1,1,top10,medium,11,True,False,True,False,0.24600246002459958,False,False
+Drake,Dark Lane Demo Tapes,6,855,6.8,2020-05-05,855,10,2020-05-16,2020-05-16,325000.0,1,2,top10,medium,11,True,False,True,False,-1.5384615384615365,False,False
+Drake,"Honestly, Nevermind",8,966,6.6,2022-06-22,966,10,2022-07-02,2022-07-02,291000.0,1,2,top10,medium,10,True,False,True,False,-1.718213058419245,False,False
+Drake,If You're Reading This It's Too Late,14,583,8.3,2015-02-17,583,40,2015-02-28,2015-02-28,559000.0,1,1,top40,high,11,True,False,True,False,-0.17889087656529545,False,False
+Drake,More Life,14,692,7.8,2017-03-22,692,10,2017-04-01,2017-04-01,689000.0,1,1,top10,high,10,True,False,True,False,-0.2902757619738754,False,False
+Drake,Nothing Was The Same,17,511,8.6,2013-09-23,511,40,2013-10-12,2013-10-12,794000.0,1,1,top40,high,19,True,False,True,False,5.541561712846349,False,False
+Drake,Scorpion,25,759,6.9,2018-07-02,759,10,2018-07-14,2018-07-14,957000.0,1,1,top10,medium,12,True,False,True,False,-0.2089864158829675,False,False
+Drake,So Far Gone,1,301,7.4,2009-06-29,301,40,2009-10-03,2009-10-03,76000.0,1,15,top40,medium,96,True,False,True,False,,False,False
+Drake,Take Care,19,414,8.6,2011-11-14,414,40,2011-12-03,2011-12-03,726000.0,1,1,top40,high,19,True,False,True,False,8.953168044077136,False,False
+Drake,Thank Me Later,14,340,8.4,2010-06-15,340,40,2010-07-03,2010-07-03,497000.0,1,1,top40,high,18,True,False,True,False,0.40241448692152915,False,False
+Drake,Views,17,646,6.8,2016-05-02,646,40,2016-05-14,2016-05-14,1109000.0,1,1,top40,medium,12,True,False,True,False,1.0820559062218216,False,False
+Drive-By-Truckers,English Oceans,1,534,6.7,2014-03-05,534,40,2014-03-22,2014-03-22,22000.0,1,37,top40,medium,17,True,False,True,False,,False,False
+Dua Lipa,Future Nostalgia,41,850,7.5,2020-03-27,850,10,2020-04-11,2020-04-11,156000.0,1,5,top10,medium,15,True,False,True,False,7.051282051282051,False,False
+Earl Sweatshirt,Doris,1,506,8.3,2013-08-19,506,40,2013-09-07,2013-09-07,62000.0,1,7,top40,high,19,True,False,True,False,,False,False
+Earl Sweatshirt,"I Don't Like Shit, I Don't Go Outside",1,589,8.0,2015-03-24,589,40,2015-04-11,2015-04-11,33000.0,1,24,top40,high,18,True,False,True,False,,False,False
+Ed Sheeran,Divide,73,690,2.8,2017-03-10,690,10,2017-03-18,2017-03-18,1789000.0,1,1,top10,low,8,True,False,True,False,7.043040804918951,False,False
+Ed Sheeran,Equals,25,933,3.6,2021-11-02,933,10,2021-11-13,2021-11-13,472000.0,1,3,top10,low,11,True,False,True,False,3.8135593220338997,False,False
+Ed Sheeran,No.6 Collaborations Project,21,813,5.3,2019-07-16,813,10,2019-07-27,2019-07-27,504000.0,1,1,top10,low,11,True,False,True,False,0.0,False,False
+Ed Sheeran,Subtract,4,1012,3.8,2023-05-10,1012,10,2023-05-20,2023-05-20,294000.0,1,2,top10,low,10,True,False,True,False,-6.802721088435373,False,False
+Eddie Vedder,Ukulele Songs,4,390,6.4,2011-06-01,390,40,2011-06-18,2011-06-18,99000.0,1,5,top40,medium,17,True,False,True,False,-6.060606060606055,False,False
+Editors,An End Has A Start,2,185,4.9,2007-07-18,185,40,2007-07-14,2007-07-14,78000.0,1,21,top40,low,-4,False,False,False,False,-37.17948717948718,False,False
+Editors,The Back Room,1,110,6.0,2005-08-04,110,40,2006-02-04,2006-02-04,41000.0,1,35,top40,medium,184,True,False,True,False,,False,False
+Edward Sharpe & The Magnetic Zeros,Here,1,442,6.0,2012-05-30,442,40,2012-06-16,2012-06-16,38000.0,1,18,top40,medium,17,True,False,True,False,,False,False
+Eels,End Times,1,319,3.9,2010-01-21,319,40,2010-02-06,2010-02-06,24000.0,1,39,top40,low,16,True,False,True,False,,False,False
+Eels,Hombre Lobo: 12 Songs Of Desire,1,286,4.6,2009-06-05,286,40,2009-06-20,2009-06-20,29000.0,1,33,top40,low,15,True,False,True,False,,False,False
+Eels,Tomorrow Morning,1,350,3.6,2010-09-10,350,40,2010-09-11,2010-09-11,28000.0,1,26,top40,low,1,True,False,True,False,,False,False
+Elbow,Build A Rocket Boys,3,378,6.9,2011-03-18,378,40,2011-03-26,2011-03-26,91000.0,1,11,top40,medium,8,True,False,True,False,-10.989010989010993,False,False
+Elbow,Little Fictions,1,686,7.1,2017-02-09,686,10,2017-02-18,2017-02-18,62000.0,1,7,top10,medium,9,True,False,True,False,,False,False
+Elbow,The Take Off And Landing Of Everything,3,535,6.2,2014-03-13,535,40,2014-03-29,2014-03-29,72000.0,1,7,top40,medium,16,True,False,True,False,-6.944444444444443,False,False
+Ella Mai,Ella Mai,1,774,6.6,2018-10-15,774,10,2018-10-27,2018-10-27,80000.0,1,9,top10,medium,12,True,False,True,False,,False,False
+Ellie Goulding,Delirium,15,621,7.2,2015-11-05,621,40,2015-11-21,2015-11-21,122000.0,1,3,top40,medium,16,True,False,True,False,6.557377049180328,False,False
+Ellie Goulding,Halcyon,17,461,6.6,2012-10-24,461,40,2012-10-27,2012-10-27,84000.0,1,6,top40,medium,3,True,False,True,False,8.333333333333329,False,False
+Ellie Goulding,Lights,2,325,6.8,2010-03-05,325,40,2010-03-20,2010-03-20,38000.0,1,27,top40,medium,15,True,False,True,False,,False,False
+Elliott Smith,From A Basement On The Hill,1,45,7.2,2004-10-17,45,40,2004-11-06,2004-11-06,,1,34,top40,medium,20,True,False,True,False,,False,False
+Elliott Smith,New Moon,1,178,8.7,2007-05-09,178,40,2007-05-26,2007-05-26,38000.0,1,38,top40,high,17,True,False,True,False,,False,False
+Embrace,Out Of Nothing,1,40,7.3,2005-01-17,40,40,2004-10-02,2004-10-02,,1,32,top40,medium,-107,False,False,False,False,,False,False
+Emeli Sandé,Long Live The Angels,1,674,5.4,2016-11-15,674,10,2016-11-26,2016-11-26,72000.0,1,6,top10,low,11,True,False,True,False,,False,False
+Eminem,Curtain Call (The Hits),19,103,6.9,2005-12-05,103,40,2005-12-17,2005-12-17,,1,8,top40,medium,12,True,False,True,False,-0.1953125,False,False
+Eminem,Encore,27,48,6.5,2004-11-11,48,40,2004-11-27,2004-11-27,,1,1,top40,medium,16,True,False,True,False,,False,False
+Eminem,Kamikaze,8,768,5.0,2018-09-06,768,10,2018-09-15,2018-09-15,633000.0,1,1,top10,low,9,True,False,True,False,-1.1058451816745656,False,False
+Eminem,Music To Be Murdered By,9,840,5.5,2020-01-25,840,10,2020-02-01,2020-02-01,415000.0,1,1,top10,low,7,True,False,True,False,-0.7228915662650586,False,False
+Eminem,Recovery,41,341,2.8,2010-06-18,341,40,2010-07-10,2010-07-10,1098000.0,1,1,top40,low,22,True,False,True,False,8.105646630236794,False,False
+Eminem,Relapse,21,284,4.8,2009-05-19,284,40,2009-06-06,2009-06-06,1007000.0,1,1,top40,low,18,True,False,True,False,0.0,False,False
+Eminem,Revival,9,731,5.0,2017-12-19,731,10,2017-12-30,2017-12-30,602000.0,1,1,top10,low,11,True,False,True,False,-0.3322259136212633,False,False
+Eminem,The Marshall Mathers LP 2,27,517,4.7,2013-11-06,517,40,2013-11-23,2013-11-23,1221000.0,1,1,top40,low,17,True,False,True,False,4.258804258804258,False,False
+Empire Of The Sun,Ice On The Dune,2,497,5.6,2013-06-21,497,40,2013-07-06,2013-07-06,27000.0,1,31,top40,low,15,True,False,True,False,-7.407407407407405,False,False
+Enya,Dark Sky Island,11,623,7.1,2015-11-20,623,40,2015-12-05,2015-12-05,148000.0,1,5,top40,medium,15,True,False,True,False,14.86486486486487,False,False
+Eric Church,Desperate Man,1,773,7.6,2018-10-13,773,10,2018-10-20,2018-10-20,123000.0,1,7,top10,medium,7,True,False,True,False,,False,False
+Erykah Badu,But You Caint Use My Phone,1,624,8.1,2015-12-01,624,40,2015-12-12,2015-12-12,31000.0,1,37,top40,high,11,True,False,True,False,,False,False
+Erykah Badu,New Amerykah: Part One (4th World War),3,220,7.8,2008-06-06,220,40,2008-03-15,2008-03-15,127000.0,1,5,top40,high,-83,False,False,False,False,-10.236220472440948,False,False
+Explosions In The Sky,"Take Care, Take Care, Take Care",1,385,7.2,2011-04-25,385,40,2011-05-14,2011-05-14,20000.0,1,38,top40,medium,19,True,False,True,False,,False,False
+F(x),4 Walls,1,620,7.3,2015-11-18,620,40,2015-11-14,2015-11-14,68000.0,1,7,top40,medium,-4,False,False,False,False,,False,False
+FKA Twigs,LP1,1,557,8.8,2014-08-11,557,40,2014-08-30,2014-08-30,23000.0,1,21,top40,high,19,True,False,True,False,,False,False
+Faith No More,Sol Invictus,4,597,6.0,2015-05-19,597,40,2015-06-06,2015-06-06,90000.0,1,2,top40,medium,18,True,False,True,False,-9.999999999999996,False,False
+Fatboy Slim,Palookaville,1,43,4.6,2004-10-05,43,40,2004-10-23,2004-10-23,,1,35,top40,low,18,True,False,True,False,,False,False
+Father John Misty,"I Love You, Honeybear",2,583,8.8,2015-02-09,583,40,2015-02-28,2015-02-28,42000.0,1,17,top40,high,19,True,False,True,False,-59.523809523809526,False,False
+Father John Misty,Pure Comedy,1,695,7.6,2017-04-07,695,10,2017-04-22,2017-04-22,55000.0,1,10,top10,medium,15,True,False,True,False,,False,False
+Feist,Metals,4,408,7.7,2011-10-03,408,40,2011-10-22,2011-10-22,88000.0,1,6,top40,medium,19,True,False,True,False,-6.81818181818182,False,False
+Feist,The Reminder,5,177,8.8,2007-04-30,177,40,2007-05-19,2007-05-19,71000.0,1,16,top40,high,19,True,False,True,False,-2.816901408450711,False,False
+Fetty Wap,Fetty Wap,7,615,7.6,2015-09-30,615,40,2015-10-10,2015-10-10,90000.0,1,2,top40,medium,10,True,False,True,False,-1.1111111111111107,False,False
+Fifth Harmony,7/27,2,650,6.2,2016-06-03,650,40,2016-06-11,2016-06-11,91000.0,1,4,top40,medium,8,True,False,True,False,-63.73626373626374,False,False
+Fifth Harmony,Fifth Harmony,1,715,5.3,2017-09-08,715,10,2017-09-09,2017-09-09,73000.0,1,7,top10,low,1,True,False,True,False,,False,False
+Fifth Harmony,Reflection,1,582,7.2,2015-02-11,582,40,2015-02-21,2015-02-21,69000.0,1,8,top40,medium,10,True,False,True,False,,False,False
+Finn Brothers,Everyone Is Here,1,37,6.7,2004-11-23,37,40,2004-09-11,2004-09-11,,1,32,top40,medium,-73,False,False,False,False,,False,False
+Fiona Apple,Fetch The Bolt Cutters,1,853,10.0,2020-04-17,853,10,2020-05-02,2020-05-02,59000.0,1,8,top10,high,15,True,False,True,False,,False,False
+First Aid Kit,Stay Gold,2,548,7.3,2014-06-12,548,40,2014-06-28,2014-06-28,40000.0,1,18,top40,medium,16,True,False,True,False,-50.0,False,False
+Flatbush Zombies,3001: A Laced Odyssey,1,639,7.2,2016-03-16,639,40,2016-03-26,2016-03-26,27000.0,1,20,top40,medium,10,True,False,True,False,,False,False
+Fleet Foxes,Crack Up,1,705,8.7,2017-06-15,705,10,2017-07-01,2017-07-01,63000.0,1,10,top10,high,16,True,False,True,False,,False,False
+Fleet Foxes,Fleet Foxes,2,267,9.0,2008-06-06,267,40,2009-02-07,2009-02-07,27000.0,1,39,top40,high,246,True,False,True,False,,False,False
+Fleet Foxes,Helplessness Blues,5,386,8.8,2011-05-02,386,40,2011-05-21,2011-05-21,166000.0,1,3,top40,high,19,True,False,True,False,-6.0240963855421725,False,False
+Fleetwood Mac,Rumours,8,386,10.0,2013-02-08,386,40,2011-05-21,2011-05-21,33000.0,1,28,top40,high,-629,False,False,False,False,12.121212121212125,False,False
+Flight Of The Conchords,Flight Of The Conchords,1,228,7.2,2008-04-22,228,40,2008-05-10,2008-05-10,55000.0,1,14,top40,medium,18,True,False,True,False,,False,False
+Flume,Skin,2,650,6.4,2016-06-02,650,40,2016-06-11,2016-06-11,54000.0,1,11,top40,medium,9,True,False,True,False,-68.51851851851852,False,False
+Flying Lotus,You're Dead!,1,565,8.3,2014-10-06,565,40,2014-10-25,2014-10-25,32000.0,1,20,top40,high,19,True,False,True,False,,False,False
+Foals,What Went Down,3,611,6.7,2015-09-02,611,40,2015-09-12,2015-09-12,59000.0,1,6,top40,medium,10,True,False,True,False,-13.559322033898304,False,False
+Foo Fighters,But Here We Are,1,1016,7.0,2023-06-05,1016,10,2023-06-17,2023-06-17,148000.0,1,2,top10,medium,12,True,False,True,False,,False,False
+Foo Fighters,Concrete And Gold,3,718,6.5,2017-09-18,718,10,2017-09-30,2017-09-30,277000.0,1,2,top10,medium,12,True,False,True,False,-8.664259927797833,False,False
+Foo Fighters,Greatest Hits,12,308,7.0,2009-11-03,308,40,2009-11-21,2009-11-21,152000.0,1,5,top40,medium,18,True,False,True,False,12.5,False,False
+Foo Fighters,In Your Honor,14,79,6.8,2005-06-15,79,40,2005-07-02,2005-07-02,,1,2,top40,medium,17,True,False,True,False,,False,False
+Foo Fighters,Medicine At Midnight,2,895,4.7,2021-02-08,895,10,2021-02-20,2021-02-20,208000.0,1,1,top10,low,12,True,False,True,False,-66.82692307692308,False,False
+Foo Fighters,Skin And Bones,1,152,3.8,2006-12-08,152,40,2006-11-25,2006-11-25,67000.0,1,30,top40,low,-13,False,False,False,False,,False,False
+Foo Fighters,Sonic Highways,11,570,5.6,2014-11-10,570,40,2014-11-29,2014-11-29,416000.0,1,3,top40,low,19,True,False,True,False,1.2019230769230766,False,False
+Foo Fighters,Wasting Light,25,383,6.4,2011-04-15,383,40,2011-04-30,2011-04-30,505000.0,1,1,top40,medium,15,True,False,True,False,5.148514851485148,False,False
+Foster The People,Torches,27,389,6.2,2011-07-12,389,40,2011-06-11,2011-06-11,42000.0,1,16,top40,medium,-31,False,False,False,False,14.285714285714292,False,False
+Frank Ocean,Channel Orange,10,448,9.5,2012-07-12,448,40,2012-07-28,2012-07-28,161000.0,1,2,top40,high,16,True,False,True,False,2.484472049689442,False,False
+Franz Ferdinand,Franz Ferdinand,34,9,9.1,2004-03-08,9,40,2004-02-28,2004-02-28,,1,35,top40,high,-9,False,False,False,False,,False,False
+Franz Ferdinand,"Right Thoughts, Right Words, Right Action",3,507,5.4,2013-08-26,507,40,2013-09-14,2013-09-14,70000.0,1,9,top40,low,19,True,False,True,False,-12.857142857142854,False,False
+Fratellis,Costello Music,4,144,5.5,2007-04-19,144,40,2006-09-30,2006-09-30,72000.0,1,20,top40,low,-201,False,False,False,False,-11.111111111111114,False,False
+French Montana,Excuse My French,1,493,3.5,2013-06-05,493,40,2013-06-08,2013-06-08,60000.0,1,16,top40,low,3,True,False,True,False,,False,False
+French Montana,Jungle Rules,1,709,6.5,2017-07-19,709,10,2017-07-29,2017-07-29,70000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Future,Evol,2,634,7.3,2016-02-11,634,40,2016-02-20,2016-02-20,113000.0,1,5,top40,medium,9,True,False,True,False,-78.76106194690266,False,False
+Future,Future,1,688,7.3,2017-02-23,688,10,2017-03-04,2017-03-04,163000.0,1,2,top10,medium,9,True,False,True,False,,False,False
+Future,Future Hndrxx Presents: The Wizrd,2,788,7.0,2019-01-24,788,10,2019-02-02,2019-02-02,154000.0,1,1,top10,medium,9,True,False,True,False,-56.493506493506494,False,False
+Future,High Off Life,2,857,7.1,2020-05-23,857,10,2020-05-30,2020-05-30,190000.0,1,1,top10,medium,7,True,False,True,False,-59.473684210526315,False,False
+Future,Hndrxx,1,689,7.8,2017-03-03,689,10,2017-03-11,2017-03-11,142000.0,1,1,top10,high,8,True,False,True,False,,False,False
+Future,Honest,2,541,8.1,2014-04-22,541,40,2014-05-10,2014-05-10,59000.0,1,6,top40,high,18,True,False,True,False,-61.016949152542374,False,False
+Future,I Never Liked You,8,959,6.0,2022-05-03,959,10,2022-05-14,2022-05-14,275000.0,1,1,top10,medium,11,True,False,True,False,-2.1818181818181834,False,False
+Future,Pluto,1,436,7.8,2012-04-27,436,40,2012-05-05,2012-05-05,41000.0,1,14,top40,high,8,True,False,True,False,,False,False
+G-Dragon,Coup D'etat,4,509,6.1,2013-09-20,509,40,2013-09-28,2013-09-28,36000.0,1,25,top40,medium,8,True,False,True,False,16.666666666666657,False,False
+G-Eazy,The Beautiful & Damned,2,731,5.1,2017-12-21,731,10,2017-12-30,2017-12-30,146000.0,1,6,top10,low,9,True,False,True,False,,False,False
+G-Eazy,These Things Happen,1,550,6.1,2014-07-10,550,40,2014-07-12,2014-07-12,48000.0,1,11,top40,medium,2,True,False,True,False,,False,False
+G-Eazy,When It's Dark Out,4,625,6.7,2015-12-10,625,40,2015-12-19,2015-12-19,125000.0,1,10,top40,medium,9,True,False,True,False,-8.0,False,False
+Garbage,Bleed Like Me,6,70,4.5,2005-04-10,70,40,2005-04-30,2005-04-30,,1,3,top40,low,20,True,False,True,False,,False,False
+Garbage,Not Your Kind Of People,2,440,6.4,2012-05-17,440,40,2012-06-02,2012-06-02,54000.0,1,14,top40,medium,16,True,False,True,False,-22.22222222222223,False,False
+Gaslight Anthem,American Slang,2,340,7.3,2010-06-16,340,40,2010-07-03,2010-07-03,44000.0,1,21,top40,medium,17,True,False,True,False,-31.818181818181813,False,False
+Gaslight Anthem,Get Hurt,2,557,3.0,2014-08-13,557,40,2014-08-30,2014-08-30,66000.0,1,5,top40,low,17,True,False,True,False,-68.18181818181819,False,False
+Gaslight Anthem,Handwritten,4,450,5.7,2012-07-26,450,40,2012-08-11,2012-08-11,91000.0,1,2,top40,low,16,True,False,True,False,-5.494505494505496,False,False
+Ghost,Meliora,3,610,6.2,2015-08-21,610,40,2015-09-05,2015-09-05,53000.0,1,6,top40,medium,15,True,False,True,False,-7.547169811320753,False,False
+Ghost,Prequelle,1,755,6.1,2018-06-07,755,10,2018-06-16,2018-06-16,118000.0,1,7,top10,medium,9,True,False,True,False,,False,False
+Ghostface,The Pretty Toney Album,1,19,8.2,2004-05-04,19,40,2004-05-08,2004-05-08,,1,29,top40,high,4,True,False,True,False,,False,False
+Ghostface Killah,FishScale,1,120,9.0,2006-03-27,120,40,2006-04-15,2006-04-15,110000.0,1,17,top40,high,19,True,False,True,False,,False,False
+Giorgio Moroder,Deja Vu,1,601,2.5,2015-06-18,601,40,2015-07-04,2015-07-04,23000.0,1,32,top40,low,16,True,False,True,False,,False,False
+Girls' Generation,Forever 1,1,974,7.2,2022-08-12,974,10,2022-08-27,2022-08-27,84000.0,1,8,top10,medium,15,True,False,True,False,,False,False
+Glass Animals,Dreamland,1,869,5.7,2020-08-10,869,10,2020-08-22,2020-08-22,83000.0,1,7,top10,low,12,True,False,True,False,,False,False
+Gnarls Barkley,St.Elsewhere,23,124,7.7,2006-05-07,124,40,2006-05-13,2006-05-13,96000.0,1,17,top40,medium,6,True,False,True,False,47.916666666666664,False,False
+Gnarls Barkley,The Odd Couple,3,225,7.2,2008-03-26,225,40,2008-04-19,2008-04-19,39000.0,1,38,top40,medium,24,True,False,True,False,-2.564102564102569,False,False
+Gojira,L'enfant Sauvage,1,446,8.1,2012-06-28,446,40,2012-07-14,2012-07-14,29000.0,1,27,top40,high,16,True,False,True,False,,False,False
+Goldfrapp,Head First,1,328,6.6,2010-03-25,328,40,2010-04-10,2010-04-10,48000.0,1,20,top40,medium,16,True,False,True,False,,False,False
+Goldfrapp,Seventh Tree,3,220,4.6,2008-02-25,220,40,2008-03-15,2008-03-15,88000.0,1,8,top40,low,19,True,False,True,False,-13.63636363636364,False,False
+Goldfrapp,Supernature,2,89,7.0,2005-08-31,89,40,2005-09-10,2005-09-10,,1,23,top40,medium,10,True,False,True,False,,False,False
+Goldfrapp,Tales Of Us,1,509,6.1,2013-09-12,509,40,2013-09-28,2013-09-28,42000.0,1,18,top40,medium,16,True,False,True,False,,False,False
+Gorillaz,Cracker Island,1,1002,6.5,2023-02-23,1002,10,2023-03-11,2023-03-11,124000.0,1,4,top10,medium,16,True,False,True,False,,False,False
+Gorillaz,Demon Days,42,76,6.9,2005-05-22,76,40,2005-06-11,2005-06-11,,1,2,top40,medium,20,True,False,True,False,8.24372759856631,False,False
+Gorillaz,Humanz,2,698,6.9,2017-04-28,698,10,2017-05-13,2017-05-13,260000.0,1,1,top10,medium,15,True,False,True,False,-66.15384615384616,False,False
+Gorillaz,Plastic Beach,12,326,8.5,2010-03-10,326,40,2010-03-27,2010-03-27,256000.0,1,1,top40,high,17,True,False,True,False,0.390625,False,False
+Gorillaz,The Fall,2,384,5.8,2011-01-06,384,40,2011-05-07,2011-05-07,44000.0,1,22,top40,medium,121,True,False,True,False,-40.90909090909091,False,False
+Gorillaz,The Now Now,1,759,6.8,2018-06-29,759,10,2018-07-14,2018-07-14,129000.0,1,4,top10,medium,15,True,False,True,False,,False,False
+Gossip,A Joyful Noise,2,440,5.9,2012-06-04,440,40,2012-06-02,2012-06-02,41000.0,1,21,top40,medium,-2,False,False,False,False,-29.268292682926827,False,False
+Gossip,Music For Men,1,289,6.4,2009-06-24,289,40,2009-07-11,2009-07-11,30000.0,1,40,top40,medium,17,True,False,True,False,,False,False
+Gotye,Making Mirrors,37,402,7.7,2011-09-09,402,40,2011-09-10,2011-09-10,40000.0,1,17,top40,medium,1,True,False,True,False,77.5,True,True
+Green Day,21st Century Breakdown,17,283,4.8,2009-05-22,283,40,2009-05-30,2009-05-30,417000.0,1,1,top40,low,8,True,False,True,False,11.270983213429261,False,False
+Green Day,American Idiot,73,41,7.2,2004-09-23,41,40,2004-10-09,2004-10-09,,1,1,top40,medium,16,True,False,True,False,2.127659574468087,False,False
+Green Day,Bullet In A Bible,11,101,3.0,2005-11-16,101,40,2005-12-03,2005-12-03,,1,3,top40,low,17,True,False,True,False,-1.7857142857142847,False,False
+Green Day,Revolution Radio,2,669,5.1,2016-10-10,669,10,2016-10-22,2016-10-22,206000.0,1,1,top10,low,12,True,False,True,False,-69.41747572815534,False,False
+Gregory Porter,Take Me To The Alley,3,647,6.7,2016-05-11,647,40,2016-05-21,2016-05-21,47000.0,1,11,top40,medium,10,True,False,True,False,-14.893617021276597,False,False
+Greta Van Fleet,Anthem Of The Peaceful Army,1,775,1.6,2018-10-23,775,10,2018-11-03,2018-11-03,138000.0,1,3,top10,low,11,True,False,True,False,,False,False
+Grizzly Bear,Shields,2,458,9.1,2012-09-17,458,40,2012-10-06,2012-10-06,62000.0,1,13,top40,high,19,True,False,True,False,-56.45161290322581,False,False
+Grizzly Bear,Veckatimest,1,285,9.0,2009-05-26,285,40,2009-06-13,2009-06-13,45000.0,1,16,top40,high,18,True,False,True,False,,False,False
+Gucci Mane,Mr. Davis,1,722,7.4,2017-10-19,722,10,2017-10-28,2017-10-28,78000.0,1,4,top10,medium,9,True,False,True,False,,False,False
+Gunna,A Gift & A Curse,2,1018,5.9,2023-06-22,1018,10,2023-07-01,2023-07-01,106000.0,1,5,top10,medium,9,True,False,True,False,-33.9622641509434,False,False
+Gunna,DS4Ever,8,943,5.0,2022-01-13,943,10,2022-01-22,2022-01-22,188000.0,1,3,top10,low,9,True,False,True,False,-1.0638297872340488,False,False
+Gunna,Drip Or Drown 2,1,793,6.7,2019-02-27,793,10,2019-03-09,2019-03-09,104000.0,1,7,top10,medium,10,True,False,True,False,,False,False
+Gunna,Wunna,3,858,7.2,2020-05-28,858,10,2020-06-06,2020-06-06,142000.0,1,3,top10,medium,9,True,False,True,False,-51.40845070422535,False,False
+Guns n' Roses,Appetite For Destruction,1,759,10.0,2017-07-16,759,10,2018-07-14,2018-07-14,89000.0,1,7,top10,high,363,True,False,True,False,,False,False
+Guns n' Roses,Chinese Democracy,11,258,5.8,2008-12-01,258,40,2008-12-06,2008-12-06,72000.0,1,23,top40,medium,5,True,False,True,True,788.8888888888889,True,True
+Gwen Stefani,"Love, Angel, Music, Baby",48,50,5.1,2004-11-23,50,40,2004-12-11,2004-12-11,,1,6,top40,low,18,True,False,True,False,,False,False
+Gwen Stefani,The Sweet Escape,30,156,6.5,2006-12-07,156,40,2006-12-23,2006-12-23,354000.0,1,6,top40,medium,16,True,False,True,False,18.926553672316388,False,False
+Gwen Stefani,This Is What The Truth Feels Like,3,640,5.9,2016-03-21,640,40,2016-04-02,2016-04-02,102000.0,1,3,top40,medium,12,True,False,True,False,-10.784313725490193,False,False
+Haim,Days Are Gone,5,512,8.3,2013-09-30,512,40,2013-10-19,2013-10-19,89000.0,1,7,top40,high,19,True,False,True,False,-13.483146067415731,False,False
+Haim,Something To Tell You,1,708,7.8,2017-07-07,708,10,2017-07-22,2017-07-22,63000.0,1,10,top10,high,15,True,False,True,False,,False,False
+Haim,Women In Music Pt.III,1,863,8.6,2020-06-25,863,10,2020-07-11,2020-07-11,61000.0,1,9,top10,high,16,True,False,True,False,,False,False
+Halsey,Badlands,7,611,4.9,2015-09-02,611,40,2015-09-12,2015-09-12,141000.0,1,2,top40,low,10,True,False,True,False,-2.836879432624114,False,False
+Halsey,Hopeless Fountain Kingdom,1,703,6.5,2017-06-07,703,10,2017-06-17,2017-06-17,146000.0,1,1,top10,medium,10,True,False,True,False,,False,False
+Halsey,Manic,4,840,6.5,2020-01-23,840,10,2020-02-01,2020-02-01,295000.0,1,2,top10,medium,9,True,False,True,False,-5.084745762711865,False,False
+Hard-Fi,Once Upon A Time In The West,1,195,4.2,2007-10-26,195,40,2007-09-22,2007-09-22,61000.0,1,21,top40,low,-34,False,False,False,False,,False,False
+Hard-Fi,Stars Of CCTV,2,110,7.3,2005-09-01,110,40,2006-02-04,2006-02-04,52000.0,1,29,top40,medium,156,True,False,True,False,-5.769230769230774,False,False
+Harry Styles,Fine Line,39,835,6.0,2019-12-13,835,10,2019-12-28,2019-12-28,631000.0,1,1,top10,medium,15,True,False,True,False,1.267828843106182,False,False
+Harry Styles,Harry Styles,5,700,6.8,2017-05-16,700,10,2017-05-27,2017-05-27,394000.0,1,1,top10,medium,11,True,False,True,False,-1.5228426395939092,False,False
+Hole,Nobody's Daughter,1,333,2.9,2010-04-27,333,40,2010-05-15,2010-05-15,30000.0,1,24,top40,low,18,True,False,True,False,,False,False
+Hot Chip,In Our Heads,1,444,8.0,2012-06-11,444,40,2012-06-30,2012-06-30,29000.0,1,27,top40,high,19,True,False,True,False,,False,False
+Hot Chip,Made In The Dark,1,217,7.0,2008-02-05,217,40,2008-02-23,2008-02-23,44000.0,1,26,top40,medium,18,True,False,True,False,,False,False
+Hot Chip,Why Make Sense?,1,597,7.3,2015-05-20,597,40,2015-06-06,2015-06-06,21000.0,1,37,top40,medium,17,True,False,True,False,,False,False
+Hozier,"Wasteland, Baby!",1,794,4.8,2019-03-06,794,10,2019-03-16,2019-03-16,119000.0,1,3,top10,low,10,True,False,True,False,,False,False
+Ice Cube,"Laugh Now, Cry Later",3,130,3.8,2006-07-24,130,40,2006-06-24,2006-06-24,152000.0,1,4,top40,low,-30,False,False,False,False,-15.789473684210527,False,False
+Iggy Pop,Post Pop Depression,3,640,6.9,2016-03-10,640,40,2016-04-02,2016-04-02,69000.0,1,5,top40,medium,23,True,False,True,False,-13.043478260869563,False,False
+Imagine Dragons,Mercury - Act 1,1,925,4.4,2021-09-08,925,10,2021-09-18,2021-09-18,76000.0,1,9,top10,low,10,True,False,True,False,,False,False
+Imagine Dragons,Origins,4,778,5.3,2018-11-14,778,10,2018-11-24,2018-11-24,187000.0,1,2,top10,low,10,True,False,True,False,-6.417112299465245,False,False
+In Flames,A Sense Of Purpose,1,226,7.0,2008-04-04,226,40,2008-04-26,2008-04-26,42000.0,1,23,top40,medium,22,True,False,True,False,,False,False
+In Flames,Come Clarity,1,113,7.3,2006-02-14,113,40,2006-02-25,2006-02-25,67000.0,1,26,top40,medium,11,True,False,True,False,,False,False
+Interpol,Antics,2,42,8.5,2004-09-26,42,40,2004-10-16,2004-10-16,,1,15,top40,high,20,True,False,True,False,,False,False
+Interpol,El Pintor,2,561,5.9,2014-09-08,561,40,2014-09-27,2014-09-27,66000.0,1,11,top40,medium,19,True,False,True,False,-62.121212121212125,False,False
+Interpol,Interpol,3,352,4.6,2010-09-14,352,40,2010-09-25,2010-09-25,59000.0,1,11,top40,low,11,True,False,True,False,-23.728813559322035,False,False
+Interpol,Our Love To Admire,5,187,6.0,2007-07-10,187,40,2007-07-28,2007-07-28,154000.0,1,5,top40,medium,18,True,False,True,False,-6.493506493506494,False,False
+Iron & Wine,Kiss Each Other Clean,2,372,7.7,2011-01-25,372,40,2011-02-12,2011-02-12,52000.0,1,9,top40,medium,18,True,False,True,False,-55.76923076923077,False,False
+Iron Maiden,Senjutsu,2,925,7.4,2021-09-03,925,10,2021-09-18,2021-09-18,191000.0,1,3,top10,medium,15,True,False,True,False,-64.39790575916231,False,False
+Itzy,Guess Who,2,907,5.5,2021-05-06,907,10,2021-05-15,2021-05-15,87000.0,1,4,top10,low,9,True,False,True,False,59.77011494252875,True,True
+J.Cole,2014 Forest Hills Drive,11,574,6.9,2014-12-11,574,40,2014-12-27,2014-12-27,387000.0,1,2,top40,medium,16,True,False,True,False,1.2919896640826876,False,False
+J.Cole,4 Your Eyez Only,1,678,6.7,2016-12-14,678,10,2016-12-24,2016-12-24,417000.0,1,1,top10,medium,10,True,False,True,False,,False,False
+J.Cole,Born Sinner,7,497,6.0,2013-06-21,497,40,2013-07-06,2013-07-06,324000.0,1,2,top40,medium,15,True,False,True,False,-1.2345679012345672,False,False
+J.Cole,Cole World: The Sideline Story,4,407,6.1,2011-09-30,407,40,2011-10-15,2011-10-15,233000.0,1,3,top40,medium,15,True,False,True,False,-3.8626609442060094,False,False
+J.Cole,KOD,5,749,6.3,2018-04-24,749,10,2018-05-05,2018-05-05,477000.0,1,1,top10,medium,11,True,False,True,False,-3.354297693920337,False,False
+J.Cole,The Off-Season,4,909,6.5,2021-05-18,909,10,2021-05-29,2021-05-29,348000.0,1,2,top10,medium,11,True,False,True,False,-6.03448275862069,False,False
+Jack Garratt,Phase,1,636,5.6,2016-02-18,636,40,2016-03-05,2016-03-05,33000.0,1,19,top40,low,16,True,False,True,False,,False,False
+Jack Harlow,Come Home The Kids Miss You,3,960,2.9,2022-05-10,960,10,2022-05-21,2022-05-21,157000.0,1,3,top10,low,11,True,False,True,False,-12.738853503184714,False,False
+Jack White,Acoustic Recordings: 1998-2016,1,665,8.0,2016-09-12,665,10,2016-09-24,2016-09-24,52000.0,1,8,top10,high,12,True,False,True,False,,False,False
+Jack White,Blunderbuss,9,437,7.8,2012-04-23,437,40,2012-05-12,2012-05-12,254000.0,1,1,top40,high,19,True,False,True,False,-0.78740157480315,False,False
+Jack White,Boarding House Reach,1,745,4.7,2018-03-23,745,10,2018-04-07,2018-04-07,172000.0,1,2,top10,low,15,True,False,True,False,,False,False
+Jack White,Fear Of The Dawn,1,956,6.5,2022-04-07,956,10,2022-04-23,2022-04-23,57000.0,1,10,top10,medium,16,True,False,True,False,,False,False
+Jack White,Lazaretto,10,548,7.1,2014-06-09,548,40,2014-06-28,2014-06-28,227000.0,1,1,top40,medium,19,True,False,True,False,-0.44052863436123246,False,False
+Jadakiss,The Last Kiss,3,278,5.2,2009-04-15,278,40,2009-04-25,2009-04-25,136000.0,1,4,top40,low,10,True,False,True,False,-11.02941176470588,False,False
+Jadakiss,Top 5 Dead Or Alive,1,623,5.5,2015-12-02,623,40,2015-12-05,2015-12-05,61000.0,1,11,top40,low,3,True,False,True,False,,False,False
+James Blake,James Blake,1,374,9.0,2011-02-09,374,40,2011-02-26,2011-02-26,35000.0,1,17,top40,high,17,True,False,True,False,,False,False
+James Blake,Overgrown,2,487,8.0,2013-04-09,487,40,2013-04-27,2013-04-27,56000.0,1,15,top40,high,18,True,False,True,False,-53.57142857142857,False,False
+James Blake,The Colour In Anything,1,647,8.2,2016-05-10,647,40,2016-05-21,2016-05-21,26000.0,1,24,top40,high,11,True,False,True,False,,False,False
+Jamie XX,In Colour,4,599,9.3,2015-06-01,599,40,2015-06-20,2015-06-20,65000.0,1,5,top40,high,19,True,False,True,False,-6.153846153846153,False,False
+Jamiroquai,Automaton,1,694,7.0,2017-04-04,694,10,2017-04-15,2017-04-15,86000.0,1,4,top10,medium,11,True,False,True,False,,False,False
+Janelle Monáe,Dirty Computer,1,750,7.7,2018-05-01,750,10,2018-05-12,2018-05-12,73000.0,1,7,top10,medium,11,True,False,True,False,,False,False
+Janelle Monáe,The Electric Lady,2,509,8.3,2013-09-10,509,40,2013-09-28,2013-09-28,64000.0,1,7,top40,high,18,True,False,True,False,-59.375,False,False
+Janet Jackson,Damita Jo,6,16,7.8,2019-03-31,16,40,2004-04-17,2004-04-17,,1,3,top40,high,-5461,False,False,False,False,,False,False
+Janet Jackson,Unbreakable,5,616,8.0,2015-10-06,616,40,2015-10-17,2015-10-17,144000.0,1,1,top40,high,11,True,False,True,False,1.3888888888888893,False,False
+Jason DeRulo,Everything Is 4,4,599,6.6,2015-06-10,599,40,2015-06-20,2015-06-20,46000.0,1,10,top40,medium,10,True,False,True,False,-8.69565217391304,False,False
+Jason Isbell,Something More Than Free,2,605,5.8,2015-07-14,605,40,2015-08-01,2015-08-01,54000.0,1,6,top40,medium,18,True,False,True,False,,False,False
+Jay-Z,4:44,2,708,8.4,2017-07-05,708,10,2017-07-22,2017-07-22,311000.0,1,1,top10,high,17,True,False,True,False,-64.30868167202573,False,False
+Jay-Z,American Gangster,4,204,8.6,2007-11-08,204,40,2007-11-24,2007-11-24,457000.0,1,2,top40,high,16,True,False,True,False,-8.971553610503284,False,False
+Jay-Z,Kingdom Come,6,154,5.0,2006-11-20,154,40,2006-12-09,2006-12-09,695000.0,1,2,top40,low,19,True,False,True,False,-6.618705035971223,False,False
+Jay-Z,Magna Carta... Holy Grail,13,500,5.8,2013-07-08,500,40,2013-07-27,2013-07-27,632000.0,1,1,top40,medium,19,True,False,True,False,-0.31645569620253244,False,False
+Jay-Z,The Black Album,6,1,8.0,2003-11-16,1,40,2004-01-03,2004-01-03,,5,40,top40,high,48,True,True,True,False,,False,True
+Jay-Z,The Blueprint 3,2,300,4.5,2009-09-14,300,40,2009-09-26,2009-09-26,489000.0,1,1,top40,low,12,True,False,True,False,-24.539877300613497,False,False
+Jazmine Sullivan,Reality Show,1,579,8.1,2015-01-30,579,40,2015-01-31,2015-01-31,30000.0,1,21,top40,high,1,True,False,True,False,,False,False
+Jean Michel Jarre,Electronica 1: The Time Machine,2,618,4.0,2015-10-19,618,40,2015-10-31,2015-10-31,42000.0,1,7,top40,low,12,True,False,True,False,-47.61904761904762,False,False
+Jean Michel Jarre,Electronica 2: The Heart Of Noise,1,647,4.9,2016-05-12,647,40,2016-05-21,2016-05-21,31000.0,1,17,top40,low,9,True,False,True,False,,False,False
+Jeezy,Church In These Streets,2,622,6.0,2015-11-20,622,40,2015-11-28,2015-11-28,99000.0,1,7,top40,medium,8,True,False,True,False,-74.74747474747474,False,False
+Jeezy,Seen It All: The Autobiography,3,560,6.0,2014-09-05,560,40,2014-09-20,2014-09-20,124000.0,1,3,top40,medium,15,True,False,True,False,-8.870967741935484,False,False
+Jeezy,Trap Or Die 3,1,672,6.0,2016-11-08,672,10,2016-11-12,2016-11-12,74000.0,1,7,top10,medium,4,True,False,True,False,,False,False
+Jeff Buckley,You And I,1,639,5.8,2016-03-16,639,40,2016-03-26,2016-03-26,30000.0,1,16,top40,medium,10,True,False,True,False,,False,False
+Jessie J,Who You Are,25,377,2.0,2011-03-25,377,40,2011-03-19,2011-03-19,108000.0,1,6,top40,low,-6,False,False,False,False,5.555555555555557,False,False
+Jet,Get Born,15,10,3.7,2003-10-30,10,40,2004-03-06,2004-03-06,,1,40,top40,low,128,True,False,True,False,,False,False
+Jet,Shine On,2,147,0.0,2006-10-02,147,40,2006-10-21,2006-10-21,118000.0,1,13,top40,low,19,True,False,True,False,-45.76271186440678,False,False
+Jhene Aiko,Sail Out EP,1,518,6.1,2013-11-22,518,40,2013-11-30,2013-11-30,34000.0,1,26,top40,medium,8,True,False,True,False,,False,False
+Jhene Aiko,Souled Out,2,561,6.5,2014-09-12,561,40,2014-09-27,2014-09-27,76000.0,1,5,top40,medium,15,True,False,True,False,-68.42105263157895,False,False
+Jhené Aiko,Chilombo,1,847,6.3,2020-03-12,847,10,2020-03-21,2020-03-21,164000.0,1,4,top10,medium,9,True,False,True,False,,False,False
+Jill Scott,Woman,4,606,7.1,2015-08-05,606,40,2015-08-08,2015-08-08,63000.0,1,4,top40,medium,3,True,False,True,False,-6.349206349206348,False,False
+Jimmy Eat World,Futures,1,45,3.0,2004-10-19,45,40,2004-11-06,2004-11-06,,1,15,top40,low,18,True,False,True,False,,False,False
+Joanna Newsom,Divers,1,619,8.5,2015-10-19,619,40,2015-11-07,2015-11-07,31000.0,1,18,top40,high,19,True,False,True,False,,False,False
+Joey Bada$$,All-Amerikkkan Bada$$,1,695,6.4,2017-04-10,695,10,2017-04-22,2017-04-22,67000.0,1,7,top10,medium,12,True,False,True,False,,False,False
+Joey Bada$$,B4.Da.$$,2,580,7.0,2015-02-03,580,40,2015-02-07,2015-02-07,64000.0,1,11,top40,medium,4,True,False,True,False,-73.4375,False,False
+John Legend,Get Lifted,18,55,8.8,2022-03-06,55,40,2005-01-15,2005-01-15,,1,19,top40,high,-6259,False,False,False,False,,False,False
+John Mayer,Sob Rock,1,918,6.1,2021-07-16,918,10,2021-07-31,2021-07-31,121000.0,1,3,top10,medium,15,True,False,True,False,,False,False
+John Mayer,The Search For Everything,1,696,4.9,2017-04-19,696,10,2017-04-29,2017-04-29,188000.0,1,3,top10,low,10,True,False,True,False,,False,False
+John Prine,The Tree Of Forgiveness,1,748,7.6,2018-04-13,748,10,2018-04-28,2018-04-28,55000.0,1,10,top10,medium,15,True,False,True,False,,False,False
+Johnny Cash,American V (A Hundred Highways),8,134,7.8,2006-07-06,134,40,2006-07-22,2006-07-22,160000.0,1,4,top40,high,16,True,False,True,False,-4.375,False,False
+Johnny Cash,Out Among The Stars,7,537,7.4,2014-03-27,537,40,2014-04-12,2014-04-12,95000.0,1,5,top40,medium,16,True,False,True,False,-3.157894736842106,False,False
+Joji,Ballads 1,1,776,6.7,2018-10-31,776,10,2018-11-10,2018-11-10,68000.0,1,7,top10,medium,10,True,False,True,False,,False,False
+Jonas Brothers,Happiness Begins,3,808,6.2,2019-06-14,808,10,2019-06-22,2019-06-22,487000.0,1,1,top10,medium,8,True,False,True,False,-3.4907597535934283,False,False
+Joni Mitchell,Shine,1,198,8.0,2020-04-11,198,40,2007-10-13,2007-10-13,60000.0,1,24,top40,high,-4564,False,False,False,False,,False,False
+Juelz Santana,What The Game's Been Missing!,1,102,6.9,2005-12-08,102,40,2005-12-10,2005-12-10,,1,17,top40,medium,2,True,False,True,False,,False,False
+Juice WRLD,Death Race For Love,5,795,6.8,2019-03-13,795,10,2019-03-23,2019-03-23,204000.0,1,2,top10,medium,10,True,False,True,False,-7.352941176470587,False,False
+Juice WRLD,Fighting Demons,4,939,6.5,2021-12-20,939,10,2021-12-25,2021-12-25,160000.0,1,3,top10,medium,5,True,False,True,False,-3.75,False,False
+Juice WRLD,Goodbye & Good Riddance,1,763,6.4,2018-06-01,763,10,2018-08-11,2018-08-11,52000.0,2,10,top10,medium,71,True,True,True,False,,False,True
+Juice WRLD,Legends Never Die,21,865,7.1,2020-07-16,865,10,2020-07-25,2020-07-25,594000.0,1,1,top10,medium,9,True,False,True,False,4.545454545454547,False,False
+Jungle,Jungle,1,553,6.2,2014-07-14,553,40,2014-08-02,2014-08-02,24000.0,1,30,top40,medium,19,True,False,True,False,,False,False
+Jurassic 5,Feedback,1,137,4.1,2006-07-28,137,40,2006-08-12,2006-08-12,47000.0,1,34,top40,low,15,True,False,True,False,,False,False
+Justice,Audio Video Disco,1,411,5.3,2011-10-25,411,40,2011-11-12,2011-11-12,36000.0,1,19,top40,low,18,True,False,True,False,,False,False
+Justin Bieber,Changes,7,844,4.5,2020-02-18,844,10,2020-02-29,2020-02-29,365000.0,1,1,top10,low,11,True,False,True,False,-3.2876712328767113,False,False
+Justin Bieber,Justice,16,901,7.2,2021-03-23,901,10,2021-04-03,2021-04-03,277000.0,1,1,top10,medium,11,True,False,True,False,-0.3610108303249113,False,False
+Justin Bieber,Purpose,32,622,6.2,2015-11-17,622,40,2015-11-28,2015-11-28,863000.0,1,1,top40,medium,11,True,False,True,False,10.776361529548083,False,False
+Justin Timberlake,FutureSex / LoveSounds,65,144,8.1,2006-09-13,144,40,2006-09-30,2006-09-30,932000.0,1,1,top40,high,17,True,False,True,False,15.879828326180256,False,False
+Justin Timberlake,Man Of The Woods,5,738,3.8,2018-02-02,738,10,2018-02-17,2018-02-17,403000.0,1,1,top10,low,15,True,False,True,False,-1.9851116625310183,False,False
+Justin Timberlake,The 20/20 Experience,28,484,8.4,2013-03-19,484,40,2013-04-06,2013-04-06,1290000.0,1,1,top40,high,18,True,False,True,False,2.093023255813953,False,False
+Juvenile,Reality Check,2,117,7.9,2006-03-26,117,40,2006-03-25,2006-03-25,179000.0,1,4,top40,high,-1,False,False,False,False,-56.42458100558659,False,False
+Jónsi,Go,2,330,8.1,2010-04-05,330,40,2010-04-24,2010-04-24,35000.0,1,19,top40,high,19,True,False,True,False,-34.28571428571429,False,False
+K. Michelle,More Issues Than Vogue,1,641,7.9,2016-04-11,641,40,2016-04-09,2016-04-09,54000.0,1,8,top40,high,-2,False,False,False,False,,False,False
+Kacey Musgraves,Pageant Material,2,602,8.0,2015-06-24,602,40,2015-07-11,2015-07-11,67000.0,1,6,top40,high,17,True,False,True,False,-44.776119402985074,False,False
+Kacey Musgraves,Star-Crossed,1,926,7.7,2021-09-09,926,10,2021-09-25,2021-09-25,96000.0,1,5,top10,medium,16,True,False,True,False,,False,False
+Kaiser Chiefs,Employment,4,65,6.7,2005-03-15,65,40,2005-03-26,2005-03-26,,1,25,top40,medium,11,True,False,True,False,-7.843137254901961,False,False
+Kaiser Chiefs,Off With Their Heads,2,254,6.8,2008-10-28,254,40,2008-11-08,2008-11-08,60000.0,1,14,top40,medium,11,True,False,True,False,-31.66666666666667,False,False
+Kaiser Chiefs,"Yours Truly, Angry Mob",9,168,5.0,2007-03-01,168,40,2007-03-17,2007-03-17,204000.0,1,4,top40,low,16,True,False,True,False,4.901960784313729,False,False
+Kali Uchis,Red Moon In Venus,1,1003,8.2,2023-03-03,1003,10,2023-03-18,2023-03-18,61000.0,1,8,top10,high,15,True,False,True,False,,False,False
+Kanye West,Donda,6,924,6.0,2021-08-31,924,10,2021-09-11,2021-09-11,423000.0,1,2,top10,medium,11,True,False,True,False,-4.491725768321512,False,False
+Kanye West,Graduation,12,196,8.7,2007-09-11,196,40,2007-09-29,2007-09-29,1153000.0,1,1,top40,high,18,True,False,True,False,-0.26019080659149996,False,False
+Kanye West,Jesus Is King,3,828,7.2,2019-10-29,828,10,2019-11-09,2019-11-09,343000.0,1,1,top10,medium,11,True,False,True,False,-11.953352769679299,False,False
+Kanye West,Late Registration,22,90,9.5,2005-08-28,90,40,2005-09-17,2005-09-17,,1,1,top40,high,20,True,False,True,False,-0.6211180124223574,False,False
+Kanye West,My Beautiful Dark Twisted Fantasy,14,363,10.0,2010-11-22,363,40,2010-12-11,2010-12-11,581000.0,1,1,top40,high,19,True,False,True,False,6.196213425129088,False,False
+Kanye West,The College Dropout,28,9,8.2,2004-02-20,9,40,2004-02-28,2004-02-28,,1,2,top40,high,8,True,False,True,False,,False,False
+Kanye West,The Life Of Pablo,2,642,9.0,2016-02-15,642,40,2016-04-16,2016-04-16,40000.0,1,14,top40,high,61,True,False,True,False,-60.0,False,False
+Kanye West,Ye,2,755,7.1,2018-06-04,755,10,2018-06-16,2018-06-16,283000.0,1,3,top10,medium,12,True,False,True,False,-61.130742049469966,False,False
+Kanye West,Yeezus,7,497,9.5,2013-06-18,497,40,2013-07-06,2013-07-06,414000.0,1,1,top40,high,18,True,False,True,False,-1.44927536231884,False,False
+Kasabian,West Ryder Pauper Lunatic Asylum,4,287,4.9,2009-06-08,287,40,2009-06-27,2009-06-27,116000.0,1,7,top40,low,19,True,False,True,False,-3.4482758620689644,False,False
+Kate Bush,50 Words For Snow,2,415,8.5,2011-11-21,415,40,2011-12-10,2011-12-10,99000.0,1,16,top40,high,19,True,False,True,False,-49.494949494949495,False,False
+Kate Bush,Aerial,5,100,6.4,2005-11-09,100,40,2005-11-26,2005-11-26,,1,6,top40,medium,17,True,False,True,False,,False,False
+Kate Bush,Director's Cut,3,388,7.3,2011-05-19,388,40,2011-06-04,2011-06-04,55000.0,1,7,top40,medium,16,True,False,True,False,-18.18181818181818,False,False
+Kate Nash,Made Of Bricks,2,191,5.5,2007-09-11,191,40,2007-08-25,2007-08-25,59000.0,1,23,top40,low,-17,False,False,False,False,,False,False
+Kate Nash,My Best Friend Is You,2,332,7.8,2010-04-29,332,40,2010-05-08,2010-05-08,26000.0,1,34,top40,high,9,True,False,True,False,0.0,False,False
+Katy B,Little Red,1,531,7.8,2014-02-10,531,40,2014-03-01,2014-03-01,24000.0,1,30,top40,high,19,True,False,True,False,,False,False
+Katy B,On A Mission,1,382,8.1,2011-03-29,382,40,2011-04-23,2011-04-23,44000.0,1,15,top40,high,25,True,False,True,False,,False,False
+Katy Perry,Smile,1,872,5.7,2020-08-28,872,10,2020-09-12,2020-09-12,99000.0,1,6,top10,low,15,True,False,True,False,,False,False
+Katy Perry,Teenage Dream,98,350,6.8,2021-02-21,350,40,2010-09-11,2010-09-11,239000.0,1,2,top40,medium,-3816,False,False,False,False,29.7071129707113,False,False
+Katy Perry,Witness,2,704,4.8,2017-06-14,704,10,2017-06-24,2017-06-24,288000.0,1,1,top10,low,10,True,False,True,False,-72.22222222222223,False,False
+Keane,Hopes And Fears,63,22,2.8,2004-08-08,22,40,2004-05-29,2004-05-29,,1,9,top40,low,-71,False,False,False,False,,False,False
+Keane,Perfect Symmetry,4,253,4.5,2008-10-15,253,40,2008-11-01,2008-11-01,155000.0,1,3,top40,low,17,True,False,True,False,-3.225806451612904,False,False
+Keane,Under The Iron Sea,13,131,4.1,2006-06-19,131,40,2006-07-01,2006-07-01,335000.0,1,2,top40,low,12,True,False,True,False,-0.5970149253731343,False,False
+Kehlani,SweetSexySavage,1,685,7.0,2017-01-30,685,10,2017-02-11,2017-02-11,70000.0,1,8,top10,medium,12,True,False,True,False,,False,False
+Kelis,Kelis Was Here,1,141,7.5,2006-08-30,141,40,2006-09-09,2006-09-09,59000.0,1,25,top40,medium,10,True,False,True,False,,False,False
+Kelly Clarkson,Breakaway,92,51,7.6,2022-05-15,51,40,2004-12-18,2004-12-18,,1,11,top40,medium,-6357,False,False,False,False,10.81081081081081,False,False
+Kendrick Lamar,Damn.,24,696,9.2,2017-04-18,696,10,2017-04-29,2017-04-29,731000.0,1,1,top10,high,11,True,False,True,False,0.9575923392612857,False,False
+Kendrick Lamar,Good Kid M.a.a.d. City,10,463,9.5,2012-10-23,463,40,2012-11-10,2012-11-10,266000.0,1,2,top40,high,18,True,False,True,False,5.263157894736839,False,False
+Kendrick Lamar,Mr.Morale & The Big Steppers,8,961,7.6,2022-05-16,961,10,2022-05-28,2022-05-28,372000.0,1,2,top10,medium,12,True,False,True,False,-2.419354838709676,False,False
+Kendrick Lamar,To Pimp A Butterfly,13,588,9.3,2015-03-19,588,40,2015-04-04,2015-04-04,415000.0,1,1,top40,high,16,True,False,True,False,0.0,False,False
+Kendrick Lamar,Untitled / Unmastered,4,638,8.6,2016-03-08,638,40,2016-03-19,2016-03-19,187000.0,1,1,top40,high,11,True,False,True,False,-3.2085561497326207,False,False
+Kevin Gates,Islah,4,633,8.5,2016-02-04,633,40,2016-02-13,2016-02-13,95000.0,1,8,top40,high,9,True,False,True,False,-3.157894736842106,False,False
+Kevin Gates,Luca Brasi 3,1,772,6.9,2018-10-04,772,10,2018-10-13,2018-10-13,79000.0,1,7,top10,medium,9,True,False,True,False,,False,False
+Keyshia Cole,The Way It Is,2,80,7.3,2022-12-18,80,40,2005-07-09,2005-07-09,,1,21,top40,medium,-6371,False,False,False,False,,False,False
+Khalid,Free Spirit,7,799,4.7,2019-04-10,799,10,2019-04-20,2019-04-20,273000.0,1,1,top10,low,10,True,False,True,False,-1.46520146520146,False,False
+Kid Cudi,Indicud,3,488,4.0,2013-05-09,488,40,2013-05-04,2013-05-04,152000.0,1,3,top40,low,-5,False,False,False,False,-11.184210526315788,False,False
+Kid Cudi,Man On The Moon III: The Chosen,1,887,4.9,2020-12-16,887,10,2020-12-26,2020-12-26,184000.0,1,3,top10,low,10,True,False,True,False,,False,False
+Kid Cudi,Man On The Moon: The End Of Day,1,301,4.1,2009-10-01,301,40,2009-10-03,2009-10-03,111000.0,1,6,top40,low,2,True,False,True,False,,False,False
+Kid Cudi,Satellite Flight: The Journey To Mother Moon,1,533,6.0,2014-03-18,533,40,2014-03-15,2014-03-15,94000.0,1,4,top40,medium,-3,False,False,False,False,,False,False
+Killers,Pressure Machine,1,922,6.6,2021-08-13,922,10,2021-08-28,2021-08-28,69000.0,1,8,top10,medium,15,True,False,True,False,,False,False
+Kings Of Leon,Aha Shake Heartbreak,1,47,4.9,2004-11-30,47,40,2004-11-20,2004-11-20,,1,32,top40,low,-10,False,False,False,False,,False,False
+Kings Of Leon,Because Of The Times,5,173,5.4,2007-04-05,173,40,2007-04-21,2007-04-21,134000.0,1,9,top40,low,16,True,False,True,False,-4.477611940298509,False,False
+Kings Of Leon,Come Around Sundown,19,358,3.6,2010-11-05,358,40,2010-11-06,2010-11-06,515000.0,1,1,top40,low,1,True,False,True,False,6.601941747572813,False,False
+Kings Of Leon,Only By The Night,69,250,3.8,2008-09-16,250,40,2008-10-11,2008-10-11,366000.0,1,2,top40,low,25,True,False,True,False,22.131147540983605,False,False
+Kings Of Leon,Walls,2,670,4.5,2016-10-20,670,10,2016-10-29,2016-10-29,165000.0,1,2,top10,low,9,True,False,True,False,-65.45454545454545,False,False
+Kings Of Leon,When You See Yourself,1,899,4.8,2021-03-09,899,10,2021-03-20,2021-03-20,87000.0,1,5,top10,low,11,True,False,True,False,,False,False
+Klaxons,Myths Of The Near Future,1,164,7.5,2007-04-18,164,40,2007-02-17,2007-02-17,70000.0,1,17,top40,medium,-60,False,False,False,False,,False,False
+Kodak Black,Project Baby 2,1,714,6.0,2017-08-29,714,10,2017-09-02,2017-09-02,51000.0,1,8,top10,medium,4,True,False,True,False,,False,False
+Kyary Pamyu Pamyu,Nanda Collection,3,498,6.6,2013-08-02,498,40,2013-07-13,2013-07-13,126000.0,1,2,top40,medium,-20,False,False,False,False,-19.047619047619047,False,False
+Kylie Minogue,Disco,1,882,5.6,2020-11-16,882,10,2020-11-21,2020-11-21,115000.0,1,5,top10,low,5,True,False,True,False,,False,False
+Kylie Minogue,Golden,1,747,5.4,2018-04-06,747,10,2018-04-21,2018-04-21,101000.0,1,7,top10,low,15,True,False,True,False,,False,False
+Kylie Minogue,X,5,207,6.6,2007-11-30,207,40,2007-12-15,2007-12-15,141000.0,1,9,top40,medium,15,True,False,True,False,27.659574468085104,False,False
+LCD Soundsystem,American Dream,1,716,8.5,2017-09-01,716,10,2017-09-16,2017-09-16,122000.0,1,1,top10,high,15,True,False,True,False,,False,False
+LCD Soundsystem,This Is Happening,2,336,9.2,2010-05-17,336,40,2010-06-05,2010-06-05,61000.0,1,11,top40,high,19,True,False,True,False,-55.73770491803279,False,False
+La Roux,La Roux,2,290,7.0,2009-09-18,290,40,2009-07-18,2009-07-18,66000.0,1,21,top40,medium,-62,False,False,False,False,-45.45454545454545,False,False
+La Roux,Trouble In Paradise,1,554,6.5,2014-07-23,554,40,2014-08-09,2014-08-09,34000.0,1,16,top40,medium,17,True,False,True,False,,False,False
+Lady GaGa,Artpop,14,517,7.3,2022-08-14,517,40,2013-11-23,2013-11-23,58000.0,1,11,top40,medium,-3186,False,False,False,True,853.448275862069,True,True
+Lady GaGa,Chromatica,7,859,7.3,2020-06-01,859,10,2020-06-13,2020-06-13,487000.0,1,2,top10,medium,12,True,False,True,False,-0.821355236139631,False,False
+Lady GaGa,Joanne,5,671,6.9,2016-10-25,671,10,2016-11-05,2016-11-05,314000.0,1,1,top10,medium,11,True,False,True,False,-12.101910828025478,False,False
+Lady GaGa,The Fame (Monster),97,311,7.8,2010-01-13,311,40,2009-12-12,2009-12-12,318000.0,48,2,top40,high,-32,False,True,False,False,33.33333333333334,False,True
+Lamb Of God,Resolution,2,424,3.9,2012-01-24,424,40,2012-02-11,2012-02-11,82000.0,1,3,top40,low,18,True,False,True,False,-67.07317073170731,False,False
+Lamb Of God,VII: Sturm Und Drang,3,606,7.8,2015-07-27,606,40,2015-08-08,2015-08-08,80000.0,1,2,top40,high,12,True,False,True,False,-13.75,False,False
+Lana Del Rey,Blue Banisters,1,932,7.7,2021-10-22,932,10,2021-11-06,2021-11-06,87000.0,1,6,top10,medium,15,True,False,True,False,,False,False
+Lana Del Rey,Born To Die,41,425,5.5,2012-01-30,425,40,2012-02-18,2012-02-18,327000.0,1,1,top40,low,19,True,False,True,False,5.504587155963302,False,False
+Lana Del Rey,Chemtrails Over The Country Club,1,901,7.5,2021-03-19,901,10,2021-04-03,2021-04-03,185000.0,1,4,top10,medium,15,True,False,True,False,,False,False
+Lana Del Rey,Honeymoon,8,614,7.5,2015-09-21,614,40,2015-10-03,2015-10-03,206000.0,1,3,top40,medium,12,True,False,True,False,-0.9708737864077666,False,False
+Lana Del Rey,Lust For Life,4,710,7.7,2017-07-25,710,10,2017-08-05,2017-08-05,194000.0,1,3,top10,medium,11,True,False,True,False,-6.185567010309278,False,False
+Lana Del Rey,Norman Fucking Rockwell!!,3,820,9.4,2019-09-03,820,10,2019-09-14,2019-09-14,198000.0,1,4,top10,high,11,True,False,True,False,-13.131313131313128,False,False
+Lana Del Rey,Ultraviolence,16,549,7.1,2014-06-16,549,40,2014-07-05,2014-07-05,356000.0,1,1,top40,medium,19,True,False,True,False,0.0,False,False
+Last Shadow Puppets,Everything You've Come To Expect,3,642,5.6,2016-04-05,642,40,2016-04-16,2016-04-16,68000.0,1,5,top40,low,11,True,False,True,False,-10.294117647058822,False,False
+Last Shadow Puppets,The Age Of The Understatement,4,228,7.7,2008-04-22,228,40,2008-05-10,2008-05-10,76000.0,1,8,top40,medium,18,True,False,True,False,-3.947368421052623,False,False
+Laura Marling,A Creature I Don't Know,1,405,7.6,2011-09-13,405,40,2011-10-01,2011-10-01,37000.0,1,21,top40,medium,18,True,False,True,False,,False,False
+Laura Marling,I Speak Because I Can,1,328,8.1,2010-04-02,328,40,2010-04-10,2010-04-10,29000.0,1,38,top40,high,8,True,False,True,False,,False,False
+Laura Marling,Once I Was An Eagle,1,494,8.1,2013-06-03,494,40,2013-06-15,2013-06-15,34000.0,1,25,top40,high,12,True,False,True,False,,False,False
+Laura Marling,Short Movie,1,589,7.4,2015-03-27,589,40,2015-04-11,2015-04-11,19000.0,1,38,top40,medium,15,True,False,True,False,,False,False
+Led Zeppelin,Mothership,15,205,7.0,2007-11-12,205,40,2007-12-01,2007-12-01,275000.0,1,5,top40,medium,19,True,False,True,False,40.727272727272734,False,False
+Leon Bridges,Coming Home,2,602,7.0,2015-06-24,602,40,2015-07-11,2015-07-11,55000.0,1,8,top40,medium,17,True,False,True,False,-50.90909090909091,False,False
+Leon Bridges,Good Thing,1,751,7.2,2018-05-08,751,10,2018-05-19,2018-05-19,78000.0,1,6,top10,medium,11,True,False,True,False,,False,False
+Leonard Cohen,Dear Heather,2,46,8.0,2004-11-03,46,40,2004-11-13,2004-11-13,,1,18,top40,high,10,True,False,True,False,,False,False
+Leonard Cohen,Old Ideas,11,425,7.4,2012-02-01,425,40,2012-02-18,2012-02-18,190000.0,1,3,top40,medium,17,True,False,True,False,-1.05263157894737,False,False
+Leonard Cohen,Popular Problems,7,563,7.6,2014-09-24,563,40,2014-10-11,2014-10-11,123000.0,1,5,top40,medium,17,True,False,True,False,-3.2520325203252014,False,False
+Leonard Cohen,You Want It Darker,7,671,8.5,2016-10-24,671,10,2016-11-05,2016-11-05,115000.0,1,3,top10,high,12,True,False,True,False,-1.7391304347826093,False,False
+Lewis Capaldi,Broken By Desire To Be Heavenly Sent,1,1014,4.0,2023-05-19,1014,10,2023-06-03,2023-06-03,178000.0,1,3,top10,low,15,True,False,True,False,,False,False
+Liam Gallagher,As You Were,1,721,4.9,2017-10-05,721,10,2017-10-21,2017-10-21,152000.0,1,3,top10,low,16,True,False,True,False,,False,False
+Liam Gallagher,Why Me? Why Not.,1,823,6.3,2019-09-24,823,10,2019-10-05,2019-10-05,107000.0,1,6,top10,medium,11,True,False,True,False,,False,False
+Lianne La Havas,Blood,2,607,7.7,2015-07-28,607,40,2015-08-15,2015-08-15,37000.0,1,9,top40,medium,18,True,False,True,False,-59.45945945945946,False,False
+Libertines,Anthems For Doomed Youth,1,613,7.7,2015-09-07,613,40,2015-09-26,2015-09-26,44000.0,1,10,top40,medium,19,True,False,True,False,,False,False
+Lil Baby,Harder Than Ever,1,753,6.6,2018-05-23,753,10,2018-06-02,2018-06-02,74000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Lil Baby,My Turn,18,846,6.6,2020-03-04,846,10,2020-03-14,2020-03-14,229000.0,1,2,top10,medium,10,True,False,True,False,3.4934497816593897,False,False
+Lil Durk,7220,4,952,6.3,2022-03-16,952,10,2022-03-26,2022-03-26,144000.0,1,2,top10,medium,10,True,False,True,False,-10.416666666666664,False,False
+Lil Durk,Almost Healed,2,1015,6.3,2023-06-03,1015,10,2023-06-10,2023-06-10,148000.0,1,4,top10,medium,7,True,False,True,False,-43.91891891891892,False,False
+Lil Durk,Love Songs 4 The Streets 2,1,816,6.9,2019-08-02,816,10,2019-08-17,2019-08-17,49000.0,1,9,top10,medium,15,True,False,True,False,,False,False
+Lil Nas X,Montero,6,927,7.1,2021-09-20,927,10,2021-10-02,2021-10-02,185000.0,1,4,top10,medium,12,True,False,True,False,0.0,False,False
+Lil Pump,Harverd Dropout,1,793,3.8,2019-02-28,793,10,2019-03-09,2019-03-09,67000.0,1,9,top10,low,9,True,False,True,False,,False,False
+Lil Tecca,We Love You Tecca,3,820,5.6,2019-09-10,820,10,2019-09-14,2019-09-14,89000.0,1,6,top10,low,4,True,False,True,False,-1.1235955056179847,False,False
+Lil Uzi Vert,Eternal Atake,9,847,8.4,2020-03-10,847,10,2020-03-21,2020-03-21,353000.0,1,1,top10,high,11,True,False,True,False,-1.4164305949008522,False,False
+Lil Uzi Vert,Luv Is Rage 2,5,715,7.7,2017-08-30,715,10,2017-09-09,2017-09-09,157000.0,1,3,top10,medium,10,True,False,True,False,-3.8216560509554114,False,False
+Lil Uzi Vert,Pink Tape,2,1020,5.7,2023-07-08,1020,10,2023-07-15,2023-07-15,197000.0,1,2,top10,low,7,True,False,True,False,-61.421319796954315,False,False
+Lil Wayne,Funeral,1,842,7.3,2020-02-04,842,10,2020-02-15,2020-02-15,148000.0,1,1,top10,medium,11,True,False,True,False,,False,False
+Lil Wayne,I Am Not A Human Being,13,355,6.7,2010-10-05,355,40,2010-10-16,2010-10-16,110000.0,1,6,top40,medium,11,True,False,True,False,97.27272727272727,True,True
+Lil Wayne,Rebirth,7,321,4.5,2010-02-04,321,40,2010-02-20,2010-02-20,192000.0,1,4,top40,low,16,True,False,True,False,-2.083333333333332,False,False
+Lil Wayne,Tha Carter II,2,104,8.1,2006-01-12,104,40,2005-12-24,2005-12-24,,1,11,top40,high,-19,False,False,False,False,,False,False
+Lil Wayne,Tha Carter III,20,235,8.7,2008-06-12,235,40,2008-06-28,2008-06-28,1049000.0,1,1,top40,high,16,True,False,True,False,0.0953288846520497,False,False
+Lil Wayne,Tha Carter IV,13,403,6.2,2011-08-30,403,40,2011-09-17,2011-09-17,1028000.0,1,1,top40,medium,18,True,False,True,False,-0.09727626459143934,False,False
+Lil Wayne,Tha Carter V,5,772,7.4,2018-10-01,772,10,2018-10-13,2018-10-13,544000.0,1,1,top10,medium,12,True,False,True,False,-2.7573529411764692,False,False
+Lil Yachty,Lil Boat 2,1,743,5.8,2018-03-09,743,10,2018-03-24,2018-03-24,76000.0,1,10,top10,medium,15,True,False,True,False,,False,False
+Lil' Kim,The Naked Truth,1,94,7.8,2005-11-21,94,40,2005-10-15,2005-10-15,,1,23,top40,high,-37,False,False,False,False,,False,False
+Lily Allen,Alright Still,9,136,8.3,2006-07-18,136,40,2006-08-05,2006-08-05,68000.0,1,17,top40,high,18,True,False,True,False,4.411764705882362,False,False
+Lily Allen,"It's Not Me, It's You",26,270,6.6,2009-02-11,270,40,2009-02-28,2009-02-28,230000.0,1,1,top40,medium,17,True,False,True,False,1.7391304347826075,False,False
+Lily Allen,Sheezus,3,543,5.4,2014-05-08,543,40,2014-05-24,2014-05-24,77000.0,1,3,top40,low,16,True,False,True,False,-14.285714285714288,False,False
+Lizzo,Cuz I Love You,4,815,6.5,2019-04-22,815,10,2019-08-10,2019-08-10,43000.0,1,10,top10,medium,110,True,False,True,False,34.883720930232556,False,False
+Lizzo,Special,1,970,6.4,2022-07-21,970,10,2022-07-30,2022-07-30,103000.0,1,6,top10,medium,9,True,False,True,False,,False,False
+Lloyd,King Of Hearts,1,395,7.9,2011-08-05,395,40,2011-07-23,2011-07-23,27000.0,1,28,top40,high,-13,False,False,False,False,,False,False
+Local Natives,Hummingbird,1,477,8.1,2013-01-28,477,40,2013-02-16,2013-02-16,30000.0,1,27,top40,high,19,True,False,True,False,,False,False
+Logic,Bobby Tarantino II,2,743,6.7,2018-03-15,743,10,2018-03-24,2018-03-24,145000.0,1,3,top10,medium,9,True,False,True,False,-53.793103448275865,False,False
+Logic,Everybody,1,699,5.2,2017-05-12,699,10,2017-05-20,2017-05-20,265000.0,1,1,top10,low,8,True,False,True,False,,False,False
+Logic,The Incredible True Story,1,622,6.1,2015-11-18,622,40,2015-11-28,2015-11-28,124000.0,1,5,top40,medium,10,True,False,True,False,,False,False
+London Grammar,Californian Soil,1,905,6.2,2021-04-16,905,10,2021-05-01,2021-05-01,64000.0,1,9,top10,medium,15,True,False,True,False,,False,False
+London Grammar,If You Wait,20,509,7.1,2013-09-17,509,40,2013-09-28,2013-09-28,47000.0,1,15,top40,medium,11,True,False,True,False,10.638297872340424,False,False
+Lorde,Melodrama,2,705,8.8,2017-06-16,705,10,2017-07-01,2017-07-01,185000.0,1,1,top10,high,15,True,False,True,False,-62.7027027027027,False,False
+Lorde,Pure Heroine,46,512,7.3,2013-10-03,512,40,2013-10-19,2013-10-19,171000.0,1,3,top40,medium,16,True,False,True,False,22.807017543859644,False,False
+Lorde,Solar Power,1,923,6.8,2021-08-20,923,10,2021-09-04,2021-09-04,101000.0,1,6,top10,medium,15,True,False,True,False,,False,False
+Loretta Lynn,Full Circle,1,638,8.0,2016-03-03,638,40,2016-03-19,2016-03-19,21000.0,1,31,top40,high,16,True,False,True,False,,False,False
+Louis Tomlinson,Walls,1,842,4.8,2020-02-05,842,10,2020-02-15,2020-02-15,76000.0,1,7,top10,low,10,True,False,True,False,,False,False
+Lucinda Williams,Blessed,1,377,5.4,2011-03-16,377,40,2011-03-19,2011-03-19,30000.0,1,31,top40,low,3,True,False,True,False,,False,False
+Lucinda Williams,Little Honey,1,253,5.7,2008-10-17,253,40,2008-11-01,2008-11-01,42000.0,1,25,top40,low,15,True,False,True,False,,False,False
+Lucinda Williams,The Ghosts Of Highway 20,1,634,8.0,2016-02-01,634,40,2016-02-20,2016-02-20,20000.0,1,33,top40,high,19,True,False,True,False,,False,False
+Lucinda Williams,West,2,166,3.5,2007-02-19,166,40,2007-03-03,2007-03-03,69000.0,1,26,top40,low,12,True,False,True,False,-31.8840579710145,False,False
+Ludacris,Ludaversal,2,590,5.3,2015-04-03,590,40,2015-04-18,2015-04-18,65000.0,1,12,top40,low,15,True,False,True,False,-67.6923076923077,False,False
+Ludacris,Release Therapy,6,146,5.8,2006-10-02,146,40,2006-10-14,2006-10-14,315000.0,1,3,top40,medium,12,True,False,True,False,-0.3174603174603199,False,False
+Ludacris,Theater Of The Mind,2,259,5.3,2009-01-05,259,40,2008-12-13,2008-12-13,217000.0,1,10,top40,low,-23,False,False,False,False,-69.12442396313364,False,False
+Lupe Fiasco,Lasers,4,378,3.0,2011-03-16,378,40,2011-03-26,2011-03-26,222000.0,1,4,top40,low,10,True,False,True,False,-2.7027027027027017,False,False
+Lupe Fiasco,Tetsuo & Youth,1,580,7.2,2015-01-22,580,40,2015-02-07,2015-02-07,44000.0,1,17,top40,medium,16,True,False,True,False,,False,False
+Lykke Li,I Never Learn,1,543,8.4,2014-05-05,543,40,2014-05-24,2014-05-24,25000.0,1,20,top40,high,19,True,False,True,False,,False,False
+M.I.A.,Kala,1,193,8.9,2007-08-21,193,40,2007-09-08,2007-09-08,45000.0,1,22,top40,high,18,True,False,True,False,,False,False
+M83,"Hurry Up, We're Dreaming",1,410,9.1,2011-10-17,410,40,2011-11-05,2011-11-05,30000.0,1,32,top40,high,19,True,False,True,False,,False,False
+M83,Junk,1,643,6.8,2016-04-11,643,40,2016-04-23,2016-04-23,24000.0,1,24,top40,medium,12,True,False,True,False,,False,False
+MGMT,Congratulations,4,331,6.8,2010-04-12,331,40,2010-05-01,2010-05-01,120000.0,1,4,top40,medium,19,True,False,True,False,-6.666666666666668,False,False
+MGMT,MGMT,1,510,6.2,2013-09-16,510,40,2013-10-05,2013-10-05,37000.0,1,17,top40,medium,19,True,False,True,False,,False,False
+MGMT,Oracular Spectacular,8,264,6.8,2007-10-22,264,40,2009-01-17,2009-01-17,42000.0,1,39,top40,medium,453,True,False,True,False,4.761904761904759,False,False
+Mac DeMarco,Another One,1,608,7.3,2015-08-04,608,40,2015-08-22,2015-08-22,19000.0,1,27,top40,medium,18,True,False,True,False,,False,False
+Mac Miller,Blue Slide Park,2,413,1.0,2011-12-08,413,40,2011-11-26,2011-11-26,150000.0,1,8,top40,low,-12,False,False,False,False,-78.66666666666667,False,False
+Mac Miller,Circles,2,840,7.4,2020-01-17,840,10,2020-02-01,2020-02-01,209000.0,1,4,top10,medium,15,True,False,True,False,-67.46411483253588,False,False
+Mac Miller,Faces,1,931,7.3,2014-05-22,931,10,2021-10-30,2021-10-30,79000.0,1,8,top10,medium,2718,True,False,True,False,,False,False
+Mac Miller,Go:od Am,1,614,7.3,2015-10-08,614,40,2015-10-03,2015-10-03,83000.0,1,6,top40,medium,-5,False,False,False,False,,False,False
+Mac Miller,Swimming,2,764,7.5,2018-08-03,764,10,2018-08-18,2018-08-18,85000.0,1,6,top10,medium,15,True,False,True,False,,False,False
+Mac Miller,Watching Movies With The Sound Off,2,497,7.0,2013-06-24,497,40,2013-07-06,2013-07-06,117000.0,1,5,top40,medium,12,True,False,True,False,-75.21367521367522,False,False
+Machine Gun Kelly,Mainstream Sellout,2,954,5.8,2022-04-02,954,10,2022-04-09,2022-04-09,156000.0,1,3,top10,medium,7,True,False,True,False,-58.333333333333336,False,False
+Machine Gun Kelly,Tickets To My Downfall,3,876,6.7,2020-09-30,876,10,2020-10-10,2020-10-10,157000.0,1,5,top10,medium,10,True,False,True,False,-15.923566878980893,False,False
+Machine Head,Unto The Locust,2,407,7.7,2011-10-26,407,40,2011-10-15,2011-10-15,50000.0,1,20,top40,medium,-11,False,False,False,False,-46.0,False,False
+Macklemore,Gemini,1,719,5.4,2017-09-26,719,10,2017-10-07,2017-10-07,95000.0,1,3,top10,low,11,True,False,True,False,,False,False
+Madonna,Celebration,9,302,5.7,2009-10-19,302,40,2009-10-10,2009-10-10,189000.0,1,4,top40,low,-9,False,False,False,False,70.89947089947091,True,True
+Madonna,Confessions On A Dance Floor,37,101,6.2,2005-11-14,101,40,2005-12-03,2005-12-03,,1,1,top40,medium,19,True,False,True,False,2.028081123244931,False,False
+Madonna,Finally Enough Love,1,975,6.5,2022-06-28,975,10,2022-09-03,2022-09-03,69000.0,1,7,top10,medium,67,True,False,True,False,,False,False
+Madonna,Hard Candy,24,228,5.3,2008-04-28,228,40,2008-05-10,2008-05-10,44000.0,1,17,top40,low,12,True,False,True,True,1622.7272727272727,True,True
+Madonna,I'm Going To Tell You A Secret,7,132,3.3,2006-07-07,132,40,2006-07-08,2006-07-08,119000.0,1,8,top40,low,1,True,False,True,False,10.084033613445378,False,False
+Madonna,Madame X,2,809,4.8,2019-06-18,809,10,2019-06-29,2019-06-29,216000.0,1,2,top10,low,11,True,False,True,False,-74.07407407407408,False,False
+Madonna,Mdna,10,433,4.5,2012-03-26,433,40,2012-04-14,2012-04-14,740000.0,1,1,top40,low,19,True,False,True,False,-0.5405405405405408,False,False
+Madonna,Ray Of Light,1,433,8.1,2017-08-16,433,40,2012-04-14,2012-04-14,25000.0,1,40,top40,high,-1950,False,False,False,False,,False,False
+Madonna,Rebel Heart,9,587,5.1,2015-03-13,587,40,2015-03-28,2015-03-28,315000.0,1,1,top40,low,15,True,False,True,False,-0.3174603174603172,False,False
+Madonna,The Confessions Tour,10,164,4.2,2007-02-23,164,40,2007-02-17,2007-02-17,195000.0,1,2,top40,low,-6,False,False,False,False,8.205128205128204,False,False
+Maggie Rogers,Heard It In A Past Life,1,788,5.9,2019-01-22,788,10,2019-02-02,2019-02-02,58000.0,1,8,top10,medium,11,True,False,True,False,,False,False
+Major Lazer,Free The Universe,1,488,5.7,2013-04-16,488,40,2013-05-04,2013-05-04,31000.0,1,26,top40,low,18,True,False,True,False,,False,False
+Major Lazer,Peace Is The Mission,2,599,7.4,2015-06-03,599,40,2015-06-20,2015-06-20,45000.0,1,11,top40,medium,17,True,False,True,False,-48.888888888888886,False,False
+Manchester Orchestra,Cope,1,538,5.6,2014-04-01,538,40,2014-04-19,2014-04-19,21000.0,1,40,top40,low,18,True,False,True,False,,False,False
+Manic Street Preachers,Journal For Plague Lovers,1,284,7.8,2009-06-01,284,40,2009-06-06,2009-06-06,41000.0,1,20,top40,high,5,True,False,True,False,,False,False
+Manic Street Preachers,Postcards From A Young Man,1,354,7.5,2010-09-27,354,40,2010-10-09,2010-10-09,49000.0,1,17,top40,medium,12,True,False,True,False,,False,False
+Manu Chao,La Radiolina,6,195,7.5,2007-09-06,195,40,2007-09-22,2007-09-22,142000.0,1,2,top40,medium,16,True,False,True,False,-6.3380281690140805,False,False
+Mariah Carey,"Me, I Am Mariah... The Elusive Chanteuse",3,546,7.7,2014-06-16,546,40,2014-06-14,2014-06-14,95000.0,1,5,top40,medium,-2,False,False,False,False,-14.736842105263158,False,False
+Marilyn Manson,Heaven Upside Down,1,721,5.9,2017-10-11,721,10,2017-10-21,2017-10-21,79000.0,1,6,top10,medium,10,True,False,True,False,,False,False
+Mark Lanegan Band,Blues Funeral,1,426,5.9,2012-02-07,426,40,2012-02-25,2012-02-25,25000.0,1,39,top40,medium,18,True,False,True,False,,False,False
+Mark Ronson,Uptown Special,6,579,6.0,2015-01-21,579,40,2015-01-31,2015-01-31,43000.0,1,13,top40,medium,10,True,False,True,False,58.13953488372093,True,True
+Mark Ronson,Version,2,175,3.3,2007-06-11,175,40,2007-05-05,2007-05-05,45000.0,1,29,top40,low,-37,False,False,False,False,,False,False
+Maroon 5,Jordi,1,913,4.7,2021-06-16,913,10,2021-06-26,2021-06-26,63000.0,1,9,top10,low,10,True,False,True,False,,False,False
+Maroon 5,Red Pill Blues,3,725,4.8,2017-11-08,725,10,2017-11-18,2017-11-18,183000.0,1,4,top10,low,10,True,False,True,False,-2.185792349726782,False,False
+Mars Volta,Octahedron,1,289,6.0,2009-06-30,289,40,2009-07-11,2009-07-11,41000.0,1,24,top40,medium,11,True,False,True,False,,False,False
+Mary J.Blige,Strength Of A Woman,1,698,7.7,2017-05-01,698,10,2017-05-13,2017-05-13,81000.0,1,7,top10,medium,12,True,False,True,False,,False,False
+Mary J.Blige,The London Sessions,1,573,7.0,2014-12-09,573,40,2014-12-20,2014-12-20,61000.0,1,19,top40,medium,11,True,False,True,False,,False,False
+Massive Attack,Heligoland,6,322,5.0,2010-02-09,322,40,2010-02-27,2010-02-27,118000.0,1,8,top40,low,18,True,False,True,False,-5.932203389830512,False,False
+Mastodon,Crack The Skye,1,276,8.0,2009-04-01,276,40,2009-04-11,2009-04-11,55000.0,1,19,top40,high,10,True,False,True,False,,False,False
+Mastodon,Emperor Of Sand,1,694,7.6,2017-04-03,694,10,2017-04-15,2017-04-15,77000.0,1,6,top10,medium,12,True,False,True,False,,False,False
+Mastodon,Once More 'Round The Sun,3,550,6.3,2014-06-25,550,40,2014-07-12,2014-07-12,68000.0,1,8,top40,medium,17,True,False,True,False,-10.294117647058826,False,False
+Mastodon,The Hunter,1,407,7.5,2011-09-30,407,40,2011-10-15,2011-10-15,68000.0,1,16,top40,medium,15,True,False,True,False,,False,False
+Matisyahu,Youth,2,117,4.9,2006-03-02,117,40,2006-03-25,2006-03-25,119000.0,1,14,top40,low,23,True,False,True,False,-51.260504201680675,False,False
+Maximo Park,Our Earthly Pleasures,1,173,6.3,2007-04-04,173,40,2007-04-21,2007-04-21,51000.0,1,37,top40,medium,17,True,False,True,False,,False,False
+Maximo Park,Quicken The Heart,1,283,5.5,2009-05-13,283,40,2009-05-30,2009-05-30,26000.0,1,29,top40,low,17,True,False,True,False,,False,False
+Maxwell,Blacksummers'night,9,291,7.8,2009-07-10,291,40,2009-07-25,2009-07-25,321000.0,1,4,top40,high,15,True,False,True,False,0.3115264797507784,False,False
+Meek Mill,Championships,3,781,7.7,2018-12-04,781,10,2018-12-15,2018-12-15,266000.0,1,1,top10,medium,11,True,False,True,False,-17.293233082706763,False,False
+Meek Mill,Dreams And Nightmares,2,464,7.4,2012-10-31,464,40,2012-11-17,2012-11-17,171000.0,1,3,top40,medium,17,True,False,True,False,-73.09941520467837,False,False
+Meek Mill,Dreams Worth More Than Money,4,603,7.4,2015-07-06,603,40,2015-07-18,2015-07-18,278000.0,1,2,top40,medium,12,True,False,True,False,-3.2374100719424463,False,False
+Meek Mill,Expensive Pain,1,929,6.8,2021-10-06,929,10,2021-10-16,2021-10-16,109000.0,1,6,top10,medium,10,True,False,True,False,,False,False
+Megan Thee Stallion,Good News,1,884,7.8,2020-11-24,884,10,2020-12-05,2020-12-05,110000.0,1,5,top10,high,11,True,False,True,False,,False,False
+Memphis Bleek,534,1,75,4.3,2005-06-05,75,40,2005-06-04,2005-06-04,,1,28,top40,low,-1,False,False,False,False,,False,False
+Metallica,72 Seasons,2,1009,6.4,2023-04-13,1009,10,2023-04-29,2023-04-29,309000.0,1,2,top10,medium,16,True,False,True,False,-72.81553398058253,False,False
+Metallica,Death Magnetic,20,248,4.9,2008-09-09,248,40,2008-09-27,2008-09-27,815000.0,1,1,top40,low,18,True,False,True,False,4.049079754601227,False,False
+Metallica,Hardwired...To Self-Destruct,10,675,6.5,2016-11-22,675,10,2016-12-03,2016-12-03,674000.0,1,1,top10,medium,11,True,False,True,False,3.8575667655786354,False,False
+Metric,Synthetica,1,444,7.0,2012-06-11,444,40,2012-06-30,2012-06-30,43000.0,1,15,top40,medium,19,True,False,True,False,,False,False
+Metro Boomin,Heroes & Villains,20,990,7.2,2022-12-08,990,10,2022-12-17,2022-12-17,240000.0,1,3,top10,medium,9,True,False,True,False,1.25,False,False
+Metro Boomin,Not All Heroes Wear Capes,2,777,7.7,2018-11-07,777,10,2018-11-17,2018-11-17,131000.0,1,3,top10,medium,10,True,False,True,False,-45.80152671755725,False,False
+Metronomy,Love Letters,1,535,5.2,2014-03-10,535,40,2014-03-29,2014-03-29,24000.0,1,36,top40,low,19,True,False,True,False,,False,False
+Michael Jackson,Dangerous,11,289,8.6,2016-08-07,289,40,2009-07-11,2009-07-11,43000.0,1,21,top40,high,-2584,False,False,False,True,223.25581395348837,True,True
+Michael Jackson,Off The Wall,13,289,10.0,2016-02-24,289,40,2009-07-11,2009-07-11,59000.0,1,16,top40,high,-2419,False,False,False,False,191.52542372881356,True,True
+Michael Jackson,Xscape,17,544,4.1,2014-05-15,544,40,2014-05-31,2014-05-31,365000.0,1,1,top40,low,16,True,False,True,False,0.27397260273972535,False,False
+Migos,Culture,3,685,8.1,2017-01-31,685,10,2017-02-11,2017-02-11,155000.0,1,2,top10,high,11,True,False,True,False,-7.0967741935483915,False,False
+Migos,Culture II,8,737,6.4,2018-01-30,737,10,2018-02-10,2018-02-10,260000.0,1,2,top10,medium,11,True,False,True,False,-2.6923076923076863,False,False
+Migos,Culture III,2,913,6.9,2021-06-16,913,10,2021-06-26,2021-06-26,161000.0,1,5,top10,medium,10,True,False,True,False,-53.41614906832298,False,False
+Miguel,Kaleidoscope Dream,3,460,8.4,2012-10-04,460,40,2012-10-20,2012-10-20,71000.0,1,9,top40,high,16,True,False,True,False,-11.267605633802816,False,False
+Miguel,Wildheart,1,603,8.9,2015-07-01,603,40,2015-07-18,2015-07-18,61000.0,1,6,top40,high,17,True,False,True,False,,False,False
+Mika,Life In Cartoon Motion,62,165,1.5,2007-04-17,165,40,2007-02-24,2007-02-24,116000.0,1,7,top40,low,-52,False,False,False,False,45.689655172413794,False,False
+Mike Jones,Who Is Mike Jones?,6,71,7.0,2005-05-25,71,40,2005-05-07,2005-05-07,,1,6,top40,medium,-18,False,False,False,False,,False,False
+Miley Cyrus,Endless Summer Vacation,2,1004,6.2,2023-03-14,1004,10,2023-03-25,2023-03-25,197000.0,1,3,top10,medium,11,True,False,True,False,-50.76142131979695,False,False
+Miley Cyrus,Plastic Hearts,1,885,6.4,2020-12-02,885,10,2020-12-12,2020-12-12,119000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Miley Cyrus,She Is Coming EP,1,807,4.6,2019-06-05,807,10,2019-06-15,2019-06-15,60000.0,1,8,top10,low,10,True,False,True,False,,False,False
+Miley Cyrus,Younger Now,1,720,4.7,2017-09-29,720,10,2017-10-14,2017-10-14,93000.0,1,5,top10,low,15,True,False,True,False,,False,False
+Miranda Lambert,Crazy Ex-Girlfriend,1,177,8.0,2020-08-23,177,40,2007-05-19,2007-05-19,53000.0,1,21,top40,high,-4845,False,False,False,False,,False,False
+Miranda Lambert,The Weight Of These Wings,1,675,7.8,2016-12-06,675,10,2016-12-03,2016-12-03,129000.0,1,5,top10,high,-3,False,False,False,False,,False,False
+Missy Elliott,The Cookbook,8,82,6.8,2005-07-06,82,40,2005-07-23,2005-07-23,,1,5,top40,medium,17,True,False,True,False,,False,False
+Mobb Deep,Blood Money,2,125,4.6,2006-06-12,125,40,2006-05-20,2006-05-20,126000.0,1,10,top40,low,-23,False,False,False,False,-56.34920634920635,False,False
+Moby,Destroyed,2,388,3.8,2011-05-16,388,40,2011-06-04,2011-06-04,35000.0,1,21,top40,low,19,True,False,True,False,-25.714285714285708,False,False
+Moby,Hotel,12,66,2.4,2005-03-17,66,40,2005-04-02,2005-04-02,,1,6,top40,low,16,True,False,True,False,,False,False
+Moby,Last Night,4,225,5.2,2008-04-03,225,40,2008-04-19,2008-04-19,76000.0,1,15,top40,low,16,True,False,True,False,-10.526315789473685,False,False
+Moby,Wait For Me,1,290,5.4,2009-07-06,290,40,2009-07-18,2009-07-18,54000.0,1,26,top40,low,12,True,False,True,False,,False,False
+Modest Mouse,No One's First And You're Next,1,295,7.2,2009-08-03,295,40,2009-08-22,2009-08-22,27000.0,1,36,top40,medium,19,True,False,True,False,,False,False
+Modest Mouse,Strangers To Ourselves,2,588,6.4,2015-03-17,588,40,2015-04-04,2015-04-04,85000.0,1,7,top40,medium,18,True,False,True,False,-74.11764705882354,False,False
+Modest Mouse,We Were Dead Before The Ship Even Sank,3,171,7.8,2007-03-19,171,40,2007-04-07,2007-04-07,145000.0,1,4,top40,high,19,True,False,True,False,-5.517241379310349,False,False
+Mogwai,"Hardcore Will Never Die, But You Will",1,375,6.6,2011-02-16,375,40,2011-03-05,2011-03-05,25000.0,1,40,top40,medium,17,True,False,True,False,,False,False
+Mogwai,Rave Tapes,1,528,6.0,2014-01-20,528,40,2014-02-08,2014-02-08,27000.0,1,28,top40,medium,19,True,False,True,False,,False,False
+Morcheeba,The Antidote,1,74,2.7,2005-11-27,74,40,2005-05-28,2005-05-28,,1,40,top40,low,-183,False,False,False,False,,False,False
+Morgan Wallen,Dangerous: The Double Album,52,891,6.9,2021-01-14,891,10,2021-01-23,2021-01-23,288000.0,1,2,top10,medium,9,True,False,True,False,6.944444444444443,False,False
+Morgan Wallen,One Thing At A Time,74,1003,4.1,2023-03-03,1003,10,2023-03-18,2023-03-18,536000.0,1,1,top10,low,15,True,False,True,False,1.67910447761194,False,False
+Morrissey,Low In High School,1,727,5.7,2017-11-21,727,10,2017-12-02,2017-12-02,67000.0,1,9,top10,low,11,True,False,True,False,,False,False
+Morrissey,Ringleader Of The Tormentors,3,121,8.0,2006-04-03,121,40,2006-04-22,2006-04-22,125000.0,1,9,top40,high,19,True,False,True,False,-28.799999999999997,False,False
+Morrissey,World Peace Is None Of Your Business,2,553,5.9,2014-07-14,553,40,2014-08-02,2014-08-02,58000.0,1,9,top40,medium,19,True,False,True,False,-56.89655172413793,False,False
+Morrissey,Years Of Refusal,3,271,8.1,2009-02-03,271,40,2009-03-07,2009-03-07,99000.0,1,6,top40,high,32,True,False,True,False,-16.16161616161616,False,False
+Morrissey,You Are The Quarry,5,23,8.9,2004-05-19,23,40,2004-06-05,2004-06-05,,1,6,top40,high,17,True,False,True,False,,False,False
+Mos Def,The Ecstatic,1,287,8.0,2009-06-10,287,40,2009-06-27,2009-06-27,41000.0,1,22,top40,high,17,True,False,True,False,,False,False
+Mos Def,The New Danger,2,44,5.4,2004-10-18,44,40,2004-10-30,2004-10-30,,1,22,top40,low,12,True,False,True,False,,False,False
+Motörhead,Aftershock,2,515,7.6,2013-10-21,515,40,2013-11-09,2013-11-09,41000.0,1,13,top40,medium,19,True,False,True,False,-43.90243902439025,False,False
+Motörhead,Motörizer,1,247,7.2,2008-09-04,247,40,2008-09-20,2008-09-20,29000.0,1,34,top40,medium,16,True,False,True,False,,False,False
+Mumford & Sons,Delta,1,779,5.8,2018-11-20,779,10,2018-12-01,2018-12-01,350000.0,1,2,top10,medium,11,True,False,True,False,,False,False
+Mumford & Sons,Sigh No More,93,320,2.1,2010-02-19,320,40,2010-02-13,2010-02-13,24000.0,1,40,top40,low,-6,False,False,False,False,516.6666666666666,True,True
+Mumford & Sons,Wilder Mind,19,595,2.0,2015-05-07,595,40,2015-05-23,2015-05-23,441000.0,1,1,top40,low,16,True,False,True,False,1.8140589569160994,False,False
+Muse,Drones,14,600,4.5,2015-06-09,600,40,2015-06-27,2015-06-27,359000.0,1,1,top40,low,18,True,False,True,False,1.6713091922005603,False,False
+Muse,Simulation Theory,2,778,6.0,2018-11-15,778,10,2018-11-24,2018-11-24,190000.0,1,1,top10,medium,9,True,False,True,False,-56.31578947368421,False,False
+Muse,The 2nd Law,20,460,5.5,2012-10-02,460,40,2012-10-20,2012-10-20,475000.0,1,1,top40,low,18,True,False,True,False,6.105263157894738,False,False
+Muse,The Resistance,48,301,5.9,2009-09-15,301,40,2009-10-03,2009-10-03,479000.0,1,1,top40,medium,18,True,False,True,False,1.252609603340293,False,False
+Muse,Will Of The People,1,976,3.7,2022-08-31,976,10,2022-09-10,2022-09-10,141000.0,1,4,top10,low,10,True,False,True,False,,False,False
+My Chemical Romance,Three Cheers For Sweet Revenge,1,1121,8.2,2019-12-08,1121,20,2025-06-21,2025-06-21,51000.0,1,17,top20,high,2022,True,False,True,False,,False,False
+My Morning Jacket,Circuital,2,390,7.2,2011-05-31,390,40,2011-06-18,2011-06-18,58000.0,1,11,top40,medium,18,True,False,True,False,-55.172413793103445,False,False
+My Morning Jacket,Evil Urges,1,235,4.7,2008-06-09,235,40,2008-06-28,2008-06-28,51000.0,1,22,top40,low,19,True,False,True,False,,False,False
+My Morning Jacket,The Waterfall,1,595,7.9,2015-04-30,595,40,2015-05-23,2015-05-23,40000.0,1,14,top40,high,23,True,False,True,False,,False,False
+Måneskin,Rush!,1,997,2.0,2023-02-07,997,10,2023-02-04,2023-02-04,76000.0,1,5,top10,low,-3,False,False,False,False,,False,False
+N.E.R.D.,Fly Or Die,7,15,3.1,2004-03-25,15,40,2004-04-10,2004-04-10,,1,4,top40,low,16,True,False,True,False,,False,False
+N.E.R.D.,Nothing,1,360,4.1,2010-11-05,360,40,2010-11-20,2010-11-20,27000.0,1,38,top40,low,15,True,False,True,False,,False,False
+N.E.R.D.,Seeing Sounds,2,235,4.6,2008-06-13,235,40,2008-06-28,2008-06-28,103000.0,1,9,top40,low,15,True,False,True,False,-60.19417475728155,False,False
+NAV,Bad Habits,1,797,4.6,2019-03-28,797,10,2019-04-06,2019-04-06,98000.0,1,3,top10,low,9,True,False,True,False,,False,False
+NAV,Demons Protected By Angels,1,978,6.2,2022-09-15,978,10,2022-09-24,2022-09-24,83000.0,1,6,top10,medium,9,True,False,True,False,,False,False
+NF,The Search,3,815,4.0,2019-08-10,815,10,2019-08-10,2019-08-10,158000.0,1,3,top10,low,0,False,False,False,False,-8.22784810126582,False,False
+Namie Amuro,_Genic,2,600,6.7,2015-06-17,600,40,2015-06-27,2015-06-27,160000.0,1,2,top40,medium,10,True,False,True,False,-81.875,False,False
+Nas,Hip Hop Is Dead,4,158,7.8,2006-12-15,158,40,2007-01-06,2007-01-06,398000.0,1,7,top40,high,22,True,False,True,False,-4.271356783919597,False,False
+Nas,Life Is Good,5,449,8.3,2012-07-20,449,40,2012-08-04,2012-08-04,176000.0,1,2,top40,high,15,True,False,True,False,-2.8409090909090917,False,False
+Nas,Nasir,1,757,6.1,2018-06-20,757,10,2018-06-30,2018-06-30,99000.0,1,6,top10,medium,10,True,False,True,False,,False,False
+Nas,Street's Disciple,1,51,7.2,2004-12-05,51,40,2004-12-18,2004-12-18,,1,10,top40,medium,13,True,False,True,False,,False,False
+Nate Ruess,Grand Romantic,1,601,5.5,2015-06-23,601,40,2015-07-04,2015-07-04,32000.0,1,16,top40,low,11,True,False,True,False,,False,False
+Nav,Good Intentions,1,856,5.8,2020-05-14,856,10,2020-05-23,2020-05-23,157000.0,1,1,top10,medium,9,True,False,True,False,,False,False
+Ne-Yo,Non-Fiction,3,581,6.4,2015-02-10,581,40,2015-02-14,2015-02-14,54000.0,1,7,top40,medium,4,True,False,True,False,-59.25925925925926,False,False
+Neil Diamond,12 Songs,3,100,4.1,2005-11-21,100,40,2005-11-26,2005-11-26,,1,22,top40,low,5,True,False,True,False,-9.836065573770497,False,False
+Neil Young,A Letter Home,2,546,6.3,2014-05-02,546,40,2014-06-14,2014-06-14,39000.0,1,14,top40,medium,43,True,False,True,False,-41.02564102564103,False,False
+Neil Young,Chrome Dreams II,2,202,5.6,2007-10-17,202,40,2007-11-10,2007-11-10,98000.0,1,9,top40,low,24,True,False,True,False,-40.816326530612244,False,False
+Neil Young,Greatest Hits,1,49,8.0,2004-11-29,49,40,2004-12-04,2004-12-04,,1,32,top40,high,5,True,False,True,False,,False,False
+Neil Young,Homegrown,1,862,8.8,2020-06-24,862,10,2020-07-04,2020-07-04,74000.0,1,6,top10,high,10,True,False,True,False,,False,False
+Neil Young,Le Noise,3,355,7.6,2010-10-01,355,40,2010-10-16,2010-10-16,67000.0,1,12,top40,medium,15,True,False,True,False,-16.417910447761194,False,False
+Neil Young,Living With War,5,126,7.6,2006-04-30,126,40,2006-05-27,2006-05-27,73000.0,1,23,top40,medium,27,True,False,True,False,16.438356164383563,False,False
+Neil Young,Prairie Wind,5,94,5.8,2005-09-28,94,40,2005-10-15,2005-10-15,,1,20,top40,medium,17,True,False,True,False,,False,False
+Neil Young,Storytone,1,569,4.8,2014-11-04,569,40,2014-11-22,2014-11-22,32000.0,1,23,top40,low,18,True,False,True,False,,False,False
+Neko Case,Middle Cyclone,1,273,7.9,2009-03-03,273,40,2009-03-21,2009-03-21,47000.0,1,21,top40,high,18,True,False,True,False,,False,False
+Neko Case,"The Worse Things Get, The Harder I Fight",1,508,8.2,2013-09-05,508,40,2013-09-21,2013-09-21,36000.0,1,25,top40,high,16,True,False,True,False,,False,False
+Nelly Furtado,Loose,64,131,6.4,2006-06-23,131,40,2006-07-01,2006-07-01,99000.0,1,12,top40,medium,8,True,False,True,True,236.36363636363637,True,True
+New Order,Music Complete,3,615,7.2,2015-09-22,615,40,2015-10-10,2015-10-10,57000.0,1,11,top40,medium,18,True,False,True,False,-10.526315789473689,False,False
+New Order,Waiting For The Sirens' Call,4,68,7.9,2005-03-29,68,40,2005-04-16,2005-04-16,,1,21,top40,high,18,True,False,True,False,,False,False
+New Pornographers,Together,1,334,7.3,2010-05-05,334,40,2010-05-22,2010-05-22,27000.0,1,34,top40,medium,17,True,False,True,False,,False,False
+Niall Horan,Heartbreak Weather,1,848,4.7,2020-03-20,848,10,2020-03-28,2020-03-28,113000.0,1,4,top10,low,8,True,False,True,False,,False,False
+Nick Cave & The Bad Seeds,Dig Lazarus Dig,2,221,8.4,2008-04-07,221,40,2008-03-22,2008-03-22,80000.0,1,10,top40,high,-16,False,False,False,False,-32.5,False,False
+Nick Cave & The Bad Seeds,Push The Sky Away,5,480,8.0,2013-02-15,480,40,2013-03-09,2013-03-09,101000.0,1,3,top40,high,22,True,False,True,False,-6.930693069306933,False,False
+Nick Cave & The Bad Seeds,Skeleton Tree,2,665,9.0,2016-09-14,665,10,2016-09-24,2016-09-24,95000.0,1,3,top10,high,10,True,False,True,False,-55.78947368421053,False,False
+Nick Jonas,Last Year Was Complicated,1,652,6.3,2016-06-16,652,10,2016-06-25,2016-06-25,59000.0,1,5,top10,medium,9,True,False,True,False,,False,False
+Nicki Minaj,Pink Friday,25,363,6.5,2010-11-24,363,40,2010-12-11,2010-12-11,399000.0,1,3,top40,medium,17,True,False,True,False,10.025062656641605,False,False
+Nicki Minaj,Pink Friday: Roman Reloaded,19,434,6.7,2012-04-06,434,40,2012-04-21,2012-04-21,346000.0,1,1,top40,medium,15,True,False,True,False,0.28901734104046284,False,False
+Nicki Minaj,Queen,4,765,7.6,2018-08-14,765,10,2018-08-25,2018-08-25,234000.0,1,2,top10,medium,11,True,False,True,False,-9.4017094017094,False,False
+Nicki Minaj,The Pinkprint,11,575,7.5,2014-12-16,575,40,2015-01-03,2015-01-03,245000.0,1,6,top40,medium,18,True,False,True,False,0.0,False,False
+Nine Inch Nails,Ghosts I-IV,1,226,5.0,2008-04-02,226,40,2008-04-26,2008-04-26,37000.0,1,32,top40,low,24,True,False,True,False,,False,False
+Nine Inch Nails,Hesitation Marks,3,508,7.0,2013-09-03,508,40,2013-09-21,2013-09-21,173000.0,1,1,top40,medium,18,True,False,True,False,-10.98265895953757,False,False
+Nine Inch Nails,The Slip,2,241,7.5,2008-05-13,241,40,2008-08-09,2008-08-09,36000.0,1,23,top40,medium,88,True,False,True,False,-25.0,False,False
+Nine Inch Nails,With Teeth,6,73,6.5,2005-05-10,73,40,2005-05-21,2005-05-21,,1,1,top40,medium,11,True,False,True,False,,False,False
+Nine Inch Nails,Year Zero,6,175,6.7,2007-04-17,175,40,2007-05-05,2007-05-05,294000.0,1,2,top40,medium,18,True,False,True,False,-2.0408163265306136,False,False
+Nipsey Hussle,Victory Lap,4,740,7.8,2018-02-24,740,10,2018-03-03,2018-03-03,56000.0,1,9,top10,high,7,True,False,True,False,-5.357142857142861,False,False
+Nirvana,With The Lights Out,2,50,6.3,2004-11-23,50,40,2004-12-11,2004-12-11,,1,25,top40,medium,18,True,False,True,False,,False,False
+Norah Jones,Day Breaks,2,669,6.9,2016-10-11,669,10,2016-10-22,2016-10-22,108000.0,1,3,top10,medium,11,True,False,True,False,-48.148148148148145,False,False
+Oasis,(What's The Story) Morning Glory?,2,564,8.9,2014-09-29,564,40,2014-10-18,2014-10-18,29000.0,1,24,top40,high,19,True,False,True,False,,False,False
+Oasis,Dig Out Your Soul,6,251,4.9,2008-10-13,251,40,2008-10-18,2008-10-18,72000.0,1,17,top40,low,5,True,False,True,True,384.72222222222223,True,True
+Oasis,Don't Believe The Truth,10,76,4.7,2005-05-31,76,40,2005-06-11,2005-06-11,,1,19,top40,low,11,True,False,True,False,,False,False
+Oasis,Stop The Clocks,9,153,6.5,2006-12-01,153,40,2006-12-02,2006-12-02,87000.0,1,24,top40,medium,1,True,False,True,True,244.82758620689657,True,True
+Odesza,A Moment Apart,1,717,5.8,2017-09-12,717,10,2017-09-23,2017-09-23,68000.0,1,7,top10,medium,11,True,False,True,False,,False,False
+Offset,Father Of 4,1,793,6.9,2019-02-27,793,10,2019-03-09,2019-03-09,113000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Olivia Rodrigo,Sour,85,910,7.0,2021-05-21,910,10,2021-06-05,2021-06-05,411000.0,1,2,top10,medium,15,True,False,True,False,22.38442822384428,False,False
+Opeth,Heritage,1,406,6.9,2011-09-27,406,40,2011-10-08,2011-10-08,50000.0,1,15,top40,medium,11,True,False,True,False,,False,False
+Opeth,Pale Communion,2,559,4.3,2014-08-28,559,40,2014-09-13,2014-09-13,45000.0,1,12,top40,low,16,True,False,True,False,-57.77777777777778,False,False
+Opeth,Sorceress,1,668,6.7,2016-10-08,668,10,2016-10-15,2016-10-15,52000.0,1,8,top10,medium,7,True,False,True,False,,False,False
+Opeth,Watershed,1,234,7.5,2008-06-04,234,40,2008-06-21,2008-06-21,49000.0,1,22,top40,medium,17,True,False,True,False,,False,False
+Outkast,Idlewild,4,141,6.7,2006-08-21,141,40,2006-09-09,2006-09-09,260000.0,1,3,top40,medium,19,True,False,True,False,-10.0,False,False
+Outkast,Speakerboxxx / The Love Below,32,1,8.0,2003-09-22,1,40,2004-01-03,2004-01-03,,13,8,top40,high,103,True,True,True,False,,False,True
+Ozzy Osbourne,Ordinary Man,1,845,6.5,2020-03-03,845,10,2020-03-07,2020-03-07,149000.0,1,3,top10,medium,4,True,False,True,False,,False,False
+PJ Harvey,Let England Shake,4,375,8.8,2011-02-15,375,40,2011-03-05,2011-03-05,70000.0,1,13,top40,high,18,True,False,True,False,-9.999999999999993,False,False
+PJ Harvey,The Hope Six Demolition Project,2,644,7.6,2016-04-14,644,40,2016-04-30,2016-04-30,55000.0,1,9,top40,medium,16,True,False,True,False,-60.0,False,False
+PJ Harvey,Uh Huh Her,3,25,7.6,2004-05-31,25,40,2004-06-19,2004-06-19,,1,21,top40,medium,19,True,False,True,False,,False,False
+PJ Harvey,White Chalk,1,198,6.8,2007-09-24,198,40,2007-10-13,2007-10-13,41000.0,1,38,top40,medium,19,True,False,True,False,,False,False
+Panic! At The Disco,A Fever You Can't Sweat Out,19,123,1.5,2005-11-28,123,40,2006-05-06,2006-05-06,45000.0,1,40,top40,low,159,True,False,True,False,22.22222222222223,False,False
+Paramore,After Laughter,1,700,7.5,2017-05-15,700,10,2017-05-27,2017-05-27,112000.0,1,7,top10,medium,12,True,False,True,False,,False,False
+Paramore,This Is Why,1,1000,6.3,2023-02-10,1000,10,2023-02-25,2023-02-25,110000.0,1,3,top10,medium,15,True,False,True,False,,False,False
+Paris Hilton,Paris,4,141,5.2,2020-04-04,141,40,2006-09-09,2006-09-09,147000.0,1,6,top40,low,-4956,False,False,False,False,-10.204081632653065,False,False
+PartyNextDoor,Partymobile,1,850,4.9,2020-04-02,850,10,2020-04-11,2020-04-11,74000.0,1,8,top10,low,9,True,False,True,False,,False,False
+Partynextdoor,Partynextdoor Two,1,555,6.8,2014-08-08,555,40,2014-08-16,2014-08-16,19000.0,1,36,top40,medium,8,True,False,True,False,,False,False
+Passion Pit,Gossamer,1,450,8.4,2012-07-23,450,40,2012-08-11,2012-08-11,42000.0,1,14,top40,high,19,True,False,True,False,,False,False
+Passion Pit,Kindred,1,593,6.8,2015-04-22,593,40,2015-05-09,2015-05-09,22000.0,1,29,top40,medium,17,True,False,True,False,,False,False
+Patti Smith,Banga,1,443,7.1,2012-06-06,443,40,2012-06-23,2012-06-23,31000.0,1,25,top40,medium,17,True,False,True,False,,False,False
+Patti Smith,Twelve,1,176,2.7,2007-04-20,176,40,2007-05-12,2007-05-12,38000.0,1,33,top40,low,22,True,False,True,False,,False,False
+Paul McCartney,Egypt Station,2,769,5.8,2018-09-11,769,10,2018-09-22,2018-09-22,247000.0,1,2,top10,medium,11,True,False,True,False,-65.9919028340081,False,False
+Paul McCartney,McCartney III,1,888,7.2,2020-12-23,888,10,2021-01-02,2020-01-02,252000.0,1,2,top10,medium,10,True,False,False,False,,False,False
+Paul McCartney,Memory Almost Full,9,182,6.4,2007-06-04,182,40,2007-06-23,2007-06-23,250000.0,1,3,top40,medium,19,True,False,True,False,-1.1999999999999993,False,False
+Paul McCartney,New,5,514,7.8,2013-10-16,514,40,2013-11-02,2013-11-02,165000.0,1,3,top40,high,17,True,False,True,False,0.0,False,False
+Paul Simon,So Beautiful Or So What,7,383,6.7,2011-04-15,383,40,2011-04-30,2011-04-30,87000.0,1,6,top40,medium,15,True,False,True,False,-3.448275862068961,False,False
+Paul Simon,Stranger To Stranger,2,651,7.2,2016-06-09,651,40,2016-06-18,2016-06-18,112000.0,1,2,top40,medium,9,True,False,True,False,-63.392857142857146,False,False
+Paul Simon,Surprise,4,126,5.1,2006-05-10,126,40,2006-05-27,2006-05-27,77000.0,1,20,top40,low,17,True,False,True,False,16.883116883116884,False,False
+Paul Weller,22 Dreams,3,234,7.9,2008-07-22,234,40,2008-06-21,2008-06-21,64000.0,1,16,top40,high,-31,False,False,False,False,-3.125,False,False
+Paul Weller,Sonik Kicks,1,432,6.5,2012-03-26,432,40,2012-04-07,2012-04-07,31000.0,1,28,top40,medium,12,True,False,True,False,,False,False
+Paul Weller,Wake Up The Nation,2,332,7.7,2010-05-10,332,40,2010-05-08,2010-05-08,60000.0,1,9,top40,medium,-2,False,False,False,False,-55.0,False,False
+Pearl Jam,Backspacer,5,302,4.6,2009-09-22,302,40,2009-10-10,2009-10-10,303000.0,1,2,top40,low,18,True,False,True,False,-5.280528052805282,False,False
+Pearl Jam,Gigaton,1,850,6.2,2020-03-28,850,10,2020-04-11,2020-04-11,121000.0,1,6,top10,medium,14,True,False,True,False,,False,False
+Pearl Jam,Lightning Bolt,7,514,5.0,2013-10-15,514,40,2013-11-02,2013-11-02,281000.0,1,2,top40,low,18,True,False,True,False,-2.1352313167259798,False,False
+Pearl Jam,Pearl Jam,8,125,5.5,2006-05-02,125,40,2006-05-20,2006-05-20,439000.0,1,2,top40,low,18,True,False,True,False,-2.5056947608200453,False,False
+Pearl Jam,Rearviewmirror (Greatest Hits 1991-2003),3,49,5.9,2004-11-16,49,40,2004-12-04,2004-12-04,,1,33,top40,medium,18,True,False,True,False,,False,False
+Pet Shop Boys,Electric,3,501,7.0,2013-07-23,501,40,2013-08-03,2013-08-03,60000.0,1,7,top40,medium,11,True,False,True,False,-15.0,False,False
+Pet Shop Boys,Elysium,1,457,5.4,2012-09-25,457,40,2012-09-29,2012-09-29,40000.0,1,20,top40,low,4,True,False,True,False,,False,False
+Pet Shop Boys,Fundamental,2,128,6.5,2006-05-30,128,40,2006-06-10,2006-06-10,84000.0,1,18,top40,medium,11,True,False,True,False,-27.38095238095238,False,False
+Pet Shop Boys,Hotspot,1,841,6.1,2020-01-30,841,10,2020-02-08,2020-02-08,57000.0,1,10,top10,medium,9,True,False,True,False,,False,False
+Pet Shop Boys,Super,2,642,6.9,2016-04-04,642,40,2016-04-16,2016-04-16,60000.0,1,9,top40,medium,12,True,False,True,False,-68.33333333333333,False,False
+Pet Shop Boys,Yes,4,276,4.9,2009-04-23,276,40,2009-04-11,2009-04-11,62000.0,1,16,top40,low,-12,False,False,False,False,-17.741935483870968,False,False
+Peter Doherty,Grace / Wastelands,1,275,5.7,2009-03-24,275,40,2009-04-04,2009-04-04,34000.0,1,37,top40,low,11,True,False,True,False,,False,False
+Peter Gabriel,Scratch My Back,5,323,4.5,2010-02-16,323,40,2010-03-06,2010-03-06,63000.0,1,14,top40,low,18,True,False,True,False,12.698412698412696,False,False
+Phantogram,Voices,1,532,6.0,2014-02-18,532,40,2014-03-08,2014-03-08,21000.0,1,33,top40,medium,18,True,False,True,False,,False,False
+Pharrell Williams,G I R L,27,534,6.2,2014-03-07,534,40,2014-03-22,2014-03-22,318000.0,1,1,top40,medium,15,True,False,True,False,3.144654088050313,False,False
+Phoenix,Bankrupt!,2,489,7.5,2013-04-22,489,40,2013-05-11,2013-05-11,93000.0,1,5,top40,medium,19,True,False,True,False,-63.44086021505376,False,False
+Phoenix,Wolfgang Amadeus Phoenix,2,285,8.5,2009-05-27,285,40,2009-06-13,2009-06-13,33000.0,1,25,top40,high,17,True,False,True,False,-30.303030303030297,False,False
+Pink Floyd,The Endless River,16,569,5.7,2014-11-13,569,40,2014-11-22,2014-11-22,30000.0,1,27,top40,low,9,True,False,True,True,2093.3333333333335,True,True
+Placebo,Battle For The Sun,5,287,3.4,2009-06-10,287,40,2009-06-27,2009-06-27,105000.0,1,9,top40,low,17,True,False,True,False,-2.857142857142854,False,False
+Placebo,Meds,6,118,5.1,2006-05-04,118,40,2006-04-01,2006-04-01,163000.0,1,5,top40,low,-33,False,False,False,False,-6.134969325153371,False,False
+Playboi Carti,Die Lit,1,752,8.5,2018-05-16,752,10,2018-05-26,2018-05-26,71000.0,1,9,top10,high,10,True,False,True,False,,False,False
+Playboi Carti,Whole Lotta Red,1,889,8.3,2021-01-05,889,10,2021-01-09,2021-01-09,124000.0,1,3,top10,high,4,True,False,True,False,,False,False
+Polo G,Hall Of Fame,6,913,7.0,2021-06-18,913,10,2021-06-26,2021-06-26,173000.0,1,4,top10,medium,8,True,False,True,False,-4.624277456647398,False,False
+Polo G,The Goat,2,857,7.7,2020-05-21,857,10,2020-05-30,2020-05-30,122000.0,1,3,top10,medium,9,True,False,True,False,-45.08196721311475,False,False
+Pooh Shiesty,Shiesty Season,1,895,7.0,2021-02-10,895,10,2021-02-20,2021-02-20,65000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Pop Smoke,Faith,2,918,3.8,2021-07-21,918,10,2021-07-31,2021-07-31,135000.0,1,2,top10,low,10,True,False,True,False,-54.074074074074076,False,False
+Pop Smoke,"Shoot For The Stars, Aim For The Moon",42,864,6.5,2020-07-07,864,10,2020-07-18,2020-07-18,349000.0,1,1,top10,medium,11,True,False,True,False,8.882521489971346,False,False
+Portishead,Third,6,229,8.8,2008-04-28,229,40,2008-05-17,2008-05-17,204000.0,1,2,top40,high,19,True,False,True,False,-3.431372549019608,False,False
+Post Malone,Beerbongs & Bentleys,35,750,5.6,2018-05-03,750,10,2018-05-12,2018-05-12,603000.0,1,1,top10,low,9,True,False,True,False,0.33167495854062956,False,False
+Post Malone,Stoney,13,721,4.5,2016-12-15,721,10,2017-10-21,2017-10-21,61000.0,1,7,top10,low,310,True,False,True,False,3.278688524590166,False,False
+Post Malone,Twelve Carat Toothache,5,964,6.6,2022-06-08,964,10,2022-06-18,2022-06-18,179000.0,1,4,top10,medium,10,True,False,True,False,-1.6759776536312856,False,False
+Primal Scream,Riot City Blues,1,130,2.3,2006-06-06,130,40,2006-06-24,2006-06-24,50000.0,1,33,top40,low,18,True,False,True,False,,False,False
+Prince,1999,4,645,10.0,2019-12-02,645,40,2016-05-07,2016-05-07,42000.0,1,12,top40,high,-1304,False,False,False,False,-2.3809523809523796,False,False
+Prince,3121,6,119,6.0,2006-03-20,119,40,2006-04-08,2006-04-08,285000.0,1,2,top40,medium,19,True,False,True,False,-6.315789473684209,False,False
+Prince,HITnRUN: Phase One,3,613,4.5,2015-09-10,613,40,2015-09-26,2015-09-26,16000.0,1,39,top40,low,16,True,False,True,False,6.25,False,False
+Prince,HITnRUN: Phase Two,2,646,4.7,2016-01-08,646,40,2016-05-14,2016-05-14,32000.0,1,18,top40,low,127,True,False,True,False,-21.875,False,False
+Prince,Musicology,21,19,5.8,2004-04-28,19,40,2004-05-08,2004-05-08,,1,2,top40,medium,10,True,False,True,False,,False,False
+Prince,Piano & A Microphone 1983,1,771,8.5,2018-09-25,771,10,2018-10-06,2018-10-06,59000.0,1,9,top10,high,11,True,False,True,False,,False,False
+Prince,Planet Earth,6,189,4.8,2007-07-23,189,40,2007-08-11,2007-08-11,163000.0,1,3,top40,low,19,True,False,True,False,-6.134969325153374,False,False
+Prince,Purple Rain,9,644,10.0,2016-04-29,644,40,2016-04-30,2016-04-30,69000.0,1,5,top40,high,1,True,False,True,True,150.7246376811594,True,True
+Prince,Sign O' The Times,1,645,10.0,2020-10-03,645,40,2016-05-07,2016-05-07,34000.0,1,17,top40,high,-1610,False,False,False,False,,False,False
+Prince,Welcome 2 America,1,920,6.2,2021-08-04,920,10,2021-08-14,2021-08-14,107000.0,1,4,top10,medium,10,True,False,True,False,,False,False
+Prodigy,"Always Outnumbered, Never Outgunned",5,37,3.9,2004-08-25,37,40,2004-09-11,2004-09-11,,1,9,top40,low,17,True,False,True,False,,False,False
+Prodigy,The Day Is My Enemy,5,590,6.0,2015-03-30,590,40,2015-04-18,2015-04-18,99000.0,1,3,top40,medium,19,True,False,True,False,-3.0303030303030276,False,False
+Prophets Of Rage,Prophets Of Rage,1,718,4.6,2017-09-19,718,10,2017-09-30,2017-09-30,49000.0,1,9,top10,low,11,True,False,True,False,,False,False
+Purity Ring,Another Eternity,1,586,6.6,2015-03-02,586,40,2015-03-21,2015-03-21,22000.0,1,38,top40,medium,19,True,False,True,False,,False,False
+Pusha T,Daytona,1,754,8.3,2018-05-25,754,10,2018-06-09,2018-06-09,96000.0,1,6,top10,high,15,True,False,True,False,,False,False
+Pusha T.,My Name Is My Name,2,513,8.0,2013-10-09,513,40,2013-10-26,2013-10-26,81000.0,1,8,top40,high,17,True,False,True,False,-72.8395061728395,False,False
+Q-Tip,The Renaissance,1,256,8.4,2008-11-11,256,40,2008-11-22,2008-11-22,35000.0,1,39,top40,high,11,True,False,True,False,,False,False
+Quavo,Quavo Huncho,1,774,5.9,2018-10-18,774,10,2018-10-27,2018-10-27,129000.0,1,2,top10,medium,9,True,False,True,False,,False,False
+Queens Of The Stone Age,...Like Clockwork,9,495,7.3,2013-06-03,495,40,2013-06-22,2013-06-22,196000.0,1,2,top40,medium,19,True,False,True,False,-0.5102040816326525,False,False
+Queens Of The Stone Age,Era Vulgaris,4,183,6.2,2007-06-11,183,40,2007-06-30,2007-06-30,149000.0,1,9,top40,medium,19,True,False,True,False,-9.395973154362416,False,False
+Queens Of The Stone Age,In Times New Roman...,1,1018,6.8,2023-06-16,1018,10,2023-07-01,2023-07-01,79000.0,1,8,top10,medium,15,True,False,True,False,,False,False
+Queens Of The Stone Age,Lullabies To Paralyze,7,67,7.5,2005-03-20,67,40,2005-04-09,2005-04-09,,1,2,top40,medium,20,True,False,True,False,,False,False
+Queens Of The Stone Age,Villains,2,715,6.9,2017-08-28,715,10,2017-09-09,2017-09-09,186000.0,1,1,top10,medium,12,True,False,True,False,-67.74193548387098,False,False
+R.E.M.,Accelerate,9,225,6.7,2008-03-31,225,40,2008-04-19,2008-04-19,298000.0,1,1,top40,medium,19,True,False,True,False,-2.348993288590604,False,False
+R.E.M.,Around The Sun,6,43,5.2,2004-10-04,43,40,2004-10-23,2004-10-23,,1,3,top40,low,19,True,False,True,False,,False,False
+R.E.M.,Collapse Into Now,6,378,6.8,2011-03-09,378,40,2011-03-26,2011-03-26,155000.0,1,5,top40,medium,17,True,False,True,False,-4.516129032258064,False,False
+R.E.M.,Live,2,201,5.8,2007-10-16,201,40,2007-11-03,2007-11-03,65000.0,1,20,top40,medium,18,True,False,True,False,-29.230769230769226,False,False
+R.E.M.,Part Lies Part Heart Part Truth Part Garbage 1982-2011,1,414,9.4,2011-11-15,414,40,2011-12-03,2011-12-03,44000.0,1,22,top40,high,18,True,False,True,False,,False,False
+R.Kelly,Black Panties,4,522,6.8,2013-12-10,522,40,2013-12-28,2013-12-28,133000.0,1,10,top40,medium,18,True,False,True,False,-10.526315789473683,False,False
+R.Kelly,Double Up,6,181,6.7,2007-06-05,181,40,2007-06-16,2007-06-16,413000.0,1,1,top40,medium,11,True,False,True,False,-0.7263922518159802,False,False
+R.Kelly,Love Letter,5,366,8.2,2011-01-07,366,40,2011-01-01,2010-01-01,161000.0,1,15,top40,high,-6,False,False,False,False,-4.968944099378884,False,False
+R.Kelly,Untitled,1,312,4.8,2010-01-04,312,40,2009-12-19,2009-12-19,115000.0,1,16,top40,low,-16,False,False,False,False,,False,False
+R.Kelly,Write Me Back,2,446,6.5,2012-07-02,446,40,2012-07-14,2012-07-14,68000.0,1,10,top40,medium,12,True,False,True,False,-52.94117647058823,False,False
+Raconteurs,Broken Boy Soldiers,7,127,7.3,2006-05-14,127,40,2006-06-03,2006-06-03,158000.0,1,4,top40,medium,20,True,False,True,False,-1.2658227848101262,False,False
+Radiohead,A Moon Shaped Pool,10,647,9.1,2016-05-11,647,40,2016-05-21,2016-05-21,303000.0,1,1,top40,high,10,True,False,True,False,-1.3201320132013201,False,False
+Radiohead,In Rainbows,11,212,9.3,2007-10-15,212,40,2008-01-19,2008-01-19,316000.0,1,1,top40,high,96,True,False,True,False,-1.5822784810126578,False,False
+Radiohead,OK Computer (OKNOTOK 1997 2017),1,706,10.0,2017-06-22,706,10,2017-07-08,2017-07-08,69000.0,1,6,top10,high,16,True,False,True,False,,False,False
+Rae Sremmurd,SremmLife,1,578,7.8,2015-01-16,578,40,2015-01-24,2015-01-24,36000.0,1,15,top40,high,8,True,False,True,False,,False,False
+Raekwon,Shaolin vs. Wu-Tang,1,378,7.9,2011-03-15,378,40,2011-03-26,2011-03-26,30000.0,1,34,top40,high,11,True,False,True,False,,False,False
+Ratatat,Magnifique,1,605,5.0,2015-07-16,605,40,2015-08-01,2015-08-01,15000.0,1,40,top40,low,16,True,False,True,False,,False,False
+Razorlight,Razorlight,3,136,2.8,2006-07-21,136,40,2006-08-05,2006-08-05,111000.0,1,9,top40,low,15,True,False,True,False,-18.01801801801802,False,False
+Red Hot Chili Peppers,I'm With You,12,403,4.0,2011-09-01,403,40,2011-09-17,2011-09-17,594000.0,1,2,top40,low,16,True,False,True,False,-0.3367003367003374,False,False
+Red Hot Chili Peppers,Return Of The Dream Canteen,1,983,6.3,2022-10-19,983,10,2022-10-29,2022-10-29,121000.0,1,4,top10,medium,10,True,False,True,False,,False,False
+Red Hot Chili Peppers,Stadium Arcadium,39,126,4.7,2006-05-09,126,40,2006-05-27,2006-05-27,1108000.0,1,1,top40,low,18,True,False,True,False,4.963898916967509,False,False
+Red Hot Chili Peppers,The Getaway,10,653,5.4,2016-06-20,653,10,2016-07-02,2016-07-02,342000.0,1,1,top10,low,12,True,False,True,False,-0.8771929824561404,False,False
+Red Hot Chili Peppers,Unlimited Love,3,955,6.2,2022-03-31,955,10,2022-04-16,2022-04-16,208000.0,1,2,top10,medium,16,True,False,True,False,-11.057692307692307,False,False
+Red Velvet,Queendom,1,923,6.7,2021-08-20,923,10,2021-09-04,2021-09-04,206000.0,1,3,top10,medium,15,True,False,True,False,,False,False
+Red Velvet,The ReVe Festival 2022 ~ Feel My Rhythm,1,954,7.4,2022-04-04,954,10,2022-04-09,2022-04-09,203000.0,1,1,top10,medium,5,True,False,True,False,,False,False
+Redman,Red Gone Wild,1,172,5.5,2007-04-05,172,40,2007-04-14,2007-04-14,46000.0,1,31,top40,low,9,True,False,True,False,,False,False
+Regina Spektor,What We Saw From The Cheap Seats,3,442,6.3,2012-05-30,442,40,2012-06-16,2012-06-16,61000.0,1,7,top40,medium,17,True,False,True,False,-59.01639344262295,False,False
+Rex Orange County,Pony,1,828,5.0,2019-10-25,828,10,2019-11-09,2019-11-09,96000.0,1,6,top10,low,15,True,False,True,False,,False,False
+Rich Boy,Rich Boy,2,170,7.5,2007-03-30,170,40,2007-03-31,2007-03-31,112000.0,1,14,top40,medium,1,True,False,True,False,-55.357142857142854,False,False
+Rich The Kid,The World Is Yours,1,746,6.6,2018-04-09,746,10,2018-04-14,2018-04-14,80000.0,1,6,top10,medium,5,True,False,True,False,,False,False
+Rich The Kid,The World Is Yours 2,1,797,5.6,2019-03-29,797,10,2019-04-06,2019-04-06,54000.0,1,8,top10,low,8,True,False,True,False,,False,False
+Richard Ashcroft,Keys To The World,3,111,2.0,2006-01-30,111,40,2006-02-11,2006-02-11,102000.0,1,13,top40,low,12,True,False,True,False,-7.843137254901961,False,False
+Richard Ashcroft,These People,1,649,5.1,2016-05-21,649,40,2016-06-04,2016-06-04,25000.0,1,23,top40,low,14,True,False,True,False,,False,False
+Richard Hawley,Standing At The Sky's Edge,1,439,5.1,2012-06-29,439,40,2012-05-26,2012-05-26,20000.0,1,39,top40,low,-34,False,False,False,False,,False,False
+Rick Ross,Black Market,1,625,7.0,2015-12-10,625,40,2015-12-19,2015-12-19,55000.0,1,27,top40,medium,9,True,False,True,False,,False,False
+Rick Ross,"God Forgives, I Don't",6,451,6.8,2012-07-30,451,40,2012-08-18,2012-08-18,239000.0,1,1,top40,medium,19,True,False,True,False,-2.0920502092050217,False,False
+Rick Ross,Mastermind,3,534,5.8,2014-03-06,534,40,2014-03-22,2014-03-22,200000.0,1,3,top40,medium,16,True,False,True,False,-12.0,False,False
+Rick Ross,Port Of Miami,4,139,5.4,2006-08-11,139,40,2006-08-26,2006-08-26,190000.0,1,1,top40,low,15,True,False,True,False,-8.421052631578949,False,False
+Rick Ross,Port Of Miami 2,1,817,6.6,2019-08-14,817,10,2019-08-24,2019-08-24,91000.0,1,3,top10,medium,10,True,False,True,False,,False,False
+Rick Ross,Rather You Than Me,1,692,6.9,2017-04-01,692,10,2017-04-01,2017-04-01,113000.0,1,6,top10,medium,0,False,False,False,False,,False,False
+Rick Ross,Teflon Don,5,345,8.0,2010-08-03,345,40,2010-08-07,2010-08-07,178000.0,1,3,top40,high,4,True,False,True,False,-3.3707865168539346,False,False
+Rick Ross,Trilla,5,222,2.4,2008-03-28,222,40,2008-03-29,2008-03-29,201000.0,1,2,top40,low,1,True,False,True,False,-3.4825870646766184,False,False
+Rihanna,Anti,19,633,7.7,2016-02-01,633,40,2016-02-13,2016-02-13,193000.0,1,2,top40,medium,12,True,False,True,False,1.5544041450777222,False,False
+Rihanna,Good Girl Gone Bad,91,182,7.4,2007-06-15,182,40,2007-06-23,2007-06-23,278000.0,1,1,top40,medium,8,True,False,True,False,24.460431654676256,False,False
+Rihanna,Loud,55,362,7.6,2010-11-24,362,40,2010-12-04,2010-12-04,406000.0,1,3,top40,medium,10,True,False,True,False,32.266009852216754,False,False
+Rihanna,Rated R,37,311,6.1,2009-12-02,311,40,2009-12-12,2009-12-12,293000.0,1,3,top40,medium,10,True,False,True,False,14.334470989761094,False,False
+Rihanna,Talk That Talk,37,415,6.0,2011-11-23,415,40,2011-12-10,2011-12-10,504000.0,1,1,top40,medium,17,True,False,True,False,19.246031746031747,False,False
+Rihanna,Unapologetic,28,467,4.5,2012-11-26,467,40,2012-12-08,2012-12-08,492000.0,1,1,top40,low,12,True,False,True,False,9.349593495934954,False,False
+Rilo Kiley,Under The Blacklight,1,193,5.1,2007-08-22,193,40,2007-09-08,2007-09-08,35000.0,1,37,top40,low,17,True,False,True,False,,False,False
+Robert Plant,Lullaby And...The Ceaseless Roar,6,561,7.0,2014-09-09,561,40,2014-09-27,2014-09-27,96000.0,1,3,top40,medium,18,True,False,True,False,-4.166666666666668,False,False
+Rod Wave,Beautiful Mind,2,974,6.9,2022-08-17,974,10,2022-08-27,2022-08-27,119000.0,1,5,top10,medium,10,True,False,True,False,-50.42016806722689,False,False
+Rod Wave,Pray 4 Love,2,851,7.3,2020-04-08,851,10,2020-04-18,2020-04-18,72000.0,1,5,top10,medium,10,True,False,True,False,,False,False
+Roddy Ricch,Please Excuse Me For Being Antisocial,14,834,6.9,2019-12-12,834,10,2019-12-21,2019-12-21,116000.0,1,4,top10,medium,9,True,False,True,False,23.275862068965523,False,False
+Roger Waters,Is This The Life We Really Want?,2,703,6.9,2017-05-27,703,10,2017-06-17,2017-06-17,137000.0,1,2,top10,medium,21,True,False,True,False,-56.2043795620438,False,False
+Rolling Stones,Blue & Lonesome,8,677,6.9,2016-12-07,677,10,2016-12-17,2016-12-17,477000.0,1,1,top10,medium,10,True,False,True,False,-0.20964360587002773,False,False
+Rolling Stones,Sticky Fingers,5,600,10.0,2015-06-19,600,40,2015-06-27,2015-06-27,82000.0,1,5,top40,high,8,True,False,True,False,2.439024390243901,False,False
+Royal Blood,Royal Blood,7,559,5.6,2014-09-16,559,40,2014-09-13,2014-09-13,95000.0,1,3,top40,low,-3,False,False,False,False,-5.2631578947368425,False,False
+Rudimental,Home,5,490,6.4,2013-08-12,490,40,2013-05-18,2013-05-18,68000.0,1,8,top40,medium,-86,False,False,False,False,1.4705882352941195,False,False
+Rufus Wainwright,Out Of The Game,2,437,6.8,2012-04-18,437,40,2012-05-12,2012-05-12,29000.0,1,23,top40,medium,24,True,False,True,False,-3.448275862068968,False,False
+Rufus Wainwright,Release The Stars,3,179,6.7,2007-05-17,179,40,2007-06-02,2007-06-02,80000.0,1,14,top40,medium,16,True,False,True,False,-15.0,False,False
+Ryan Adams,1989,2,614,4.0,2015-09-25,614,40,2015-10-03,2015-10-03,62000.0,1,9,top40,low,8,True,False,True,False,-66.12903225806451,False,False
+Ryan Adams,Ashes & Fire,2,409,6.5,2011-10-11,409,40,2011-10-29,2011-10-29,82000.0,1,6,top40,medium,18,True,False,True,False,-64.6341463414634,False,False
+Ryan Adams,Easy Tiger,2,185,6.2,2007-06-25,185,40,2007-07-14,2007-07-14,91000.0,1,18,top40,medium,19,True,False,True,False,-52.747252747252745,False,False
+Ryan Adams,Prisoner,1,688,6.2,2017-02-15,688,10,2017-03-04,2017-03-04,78000.0,1,8,top10,medium,17,True,False,True,False,,False,False
+Röyksopp,The Understanding,1,82,8.1,2005-07-11,82,40,2005-07-23,2005-07-23,,1,38,top40,high,12,True,False,True,False,,False,False
+SZA,Ctrl,1,704,8.4,2017-06-13,704,10,2017-06-24,2017-06-24,68000.0,1,6,top10,high,11,True,False,True,False,,False,False
+SZA,SOS,81,991,8.7,2022-12-09,991,10,2022-12-24,2022-12-24,365000.0,1,1,top10,high,15,True,False,True,False,8.767123287671232,False,False
+Sadé,Soldier Of Love,16,322,7.0,2010-02-12,322,40,2010-02-27,2010-02-27,643000.0,1,1,top40,medium,15,True,False,True,False,0.6220839813374806,False,False
+Sam Fender,Hypersonic Missiles,1,822,6.1,2019-09-13,822,10,2019-09-28,2019-09-28,54000.0,1,10,top10,medium,15,True,False,True,False,,False,False
+Sam Fender,Seventeen Going Under,1,930,6.6,2021-10-13,930,10,2021-10-23,2021-10-23,61000.0,1,9,top10,medium,10,True,False,True,False,,False,False
+Sam Smith,Gloria,1,998,6.2,2023-01-27,998,10,2023-02-11,2023-02-11,87000.0,1,4,top10,medium,15,True,False,True,False,,False,False
+Sam Smith,In The Lonely Hour,90,546,5.5,2014-06-19,546,40,2014-06-14,2014-06-14,128000.0,1,4,top40,low,-5,False,False,False,False,133.59375,True,True
+Sam Smith,Love Goes,1,881,6.1,2020-11-05,881,10,2020-11-14,2020-11-14,106000.0,1,4,top10,medium,9,True,False,True,False,,False,False
+Sam Smith,The Thrill Of It All,12,725,5.8,2017-11-07,725,10,2017-11-18,2017-11-18,423000.0,1,1,top10,medium,11,True,False,True,False,10.16548463356974,False,False
+Santigold,Master Of My Make Believe,1,438,6.3,2012-05-02,438,40,2012-05-19,2012-05-19,25000.0,1,32,top40,medium,17,True,False,True,False,,False,False
+Savages,Adore Life,1,632,8.0,2016-01-18,632,40,2016-02-06,2016-02-06,17000.0,1,34,top40,high,19,True,False,True,False,,False,False
+ScHoolboy Q,Blank Face LP,1,656,8.3,2016-07-14,656,10,2016-07-23,2016-07-23,67000.0,1,5,top10,high,9,True,False,True,False,,False,False
+ScHoolboy Q,Oxymoron,3,533,7.8,2014-02-28,533,40,2014-03-15,2014-03-15,157000.0,1,1,top40,high,15,True,False,True,False,-11.464968152866241,False,False
+Schoolboy Q,Crash Talk,1,802,6.7,2019-04-30,802,10,2019-05-11,2019-05-11,106000.0,1,9,top10,medium,11,True,False,True,False,,False,False
+Scissor Sisters,Magic Hour,1,442,5.3,2012-05-29,442,40,2012-06-16,2012-06-16,36000.0,1,20,top40,low,18,True,False,True,False,,False,False
+Scissor Sisters,Night Work,4,342,7.6,2010-07-01,342,40,2010-07-17,2010-07-17,85000.0,1,10,top40,medium,16,True,False,True,False,-10.588235294117645,False,False
+Scissor Sisters,Scissor Sisters,6,29,8.3,2004-03-10,29,40,2004-07-17,2004-07-17,,1,40,top40,high,129,True,False,True,False,,False,False
+Scissor Sisters,Ta-Dah,17,145,7.3,2006-09-25,145,40,2006-10-07,2006-10-07,379000.0,1,2,top40,medium,12,True,False,True,False,13.984168865435358,False,False
+Sean Paul,Dutty Rock,8,3,7.8,2019-08-25,3,40,2004-01-17,2004-01-17,,41,40,top40,high,-5699,False,True,False,False,,False,True
+Selena Gomez,Rare,3,839,6.8,2020-01-14,839,10,2020-01-25,2020-01-25,186000.0,1,1,top10,medium,11,True,False,True,False,-5.913978494623656,False,False
+Shania Twain,Now,1,720,6.6,2017-09-30,720,10,2017-10-14,2017-10-14,254000.0,1,1,top10,medium,14,True,False,True,False,,False,False
+Shania Twain,Queen Of Me,1,999,5.2,2023-02-03,999,10,2023-02-18,2023-02-18,70000.0,1,6,top10,low,15,True,False,True,False,,False,False
+Shawn Mendes,Shawn Mendes,5,754,5.1,2018-05-31,754,10,2018-06-09,2018-06-09,302000.0,1,1,top10,low,9,True,False,True,False,-4.63576158940397,False,False
+Shawn Mendes,Wonder,1,886,5.0,2020-12-09,886,10,2020-12-19,2020-12-19,151000.0,1,6,top10,low,10,True,False,True,False,,False,False
+She & Him,Volume 3,1,491,7.5,2013-05-10,491,40,2013-05-25,2013-05-25,30000.0,1,30,top40,medium,15,True,False,True,False,,False,False
+Shyne,Godfather...Buried Alive,2,35,6.9,2004-09-21,35,40,2004-08-28,2004-08-28,,1,7,top40,medium,-24,False,False,False,False,,False,False
+Sia,This Is Acting,19,633,6.8,2016-01-28,633,40,2016-02-13,2016-02-13,153000.0,1,3,top40,medium,16,True,False,True,False,5.882352941176471,False,False
+Sia,We Are Born,1,341,6.6,2010-06-18,341,40,2010-07-10,2010-07-10,25000.0,1,38,top40,medium,22,True,False,True,False,,False,False
+Sigur Ros,Hvarf / Heim,1,204,7.6,2007-11-07,204,40,2007-11-24,2007-11-24,51000.0,1,36,top40,medium,17,True,False,True,False,,False,False
+Sigur Ros,Takk,2,92,7.8,2005-09-11,92,40,2005-10-01,2005-10-01,,1,20,top40,high,20,True,False,True,False,,False,False
+Sigur Rós,Kveikur,2,497,8.1,2013-06-17,497,40,2013-07-06,2013-07-06,65000.0,1,10,top40,high,19,True,False,True,False,-55.38461538461539,False,False
+Sigur Rós,Valtari,2,442,6.1,2012-05-30,442,40,2012-06-16,2012-06-16,67000.0,1,6,top40,medium,17,True,False,True,False,-52.23880597014925,False,False
+Silversun Pickups,Neck Of The Woods,1,439,4.8,2012-05-15,439,40,2012-05-26,2012-05-26,47000.0,1,14,top40,low,11,True,False,True,False,,False,False
+Silversun Pickups,Swoon,1,279,5.3,2009-04-14,279,40,2009-05-02,2009-05-02,45000.0,1,15,top40,low,18,True,False,True,False,,False,False
+Skepta,Konnichiwa,1,647,7.8,2016-05-14,647,40,2016-05-21,2016-05-21,44000.0,1,12,top40,high,7,True,False,True,False,,False,False
+Skrillex,Recess,5,536,5.7,2014-03-21,536,40,2014-04-05,2014-04-05,88000.0,1,7,top40,low,15,True,False,True,False,-1.1363636363636367,False,False
+Slayer,Repentless,5,613,6.8,2015-09-10,613,40,2015-09-26,2015-09-26,124000.0,1,2,top40,medium,16,True,False,True,False,-4.032258064516128,False,False
+Slayer,World Painted Blood,1,308,7.3,2009-11-09,308,40,2009-11-21,2009-11-21,81000.0,1,12,top40,medium,12,True,False,True,False,,False,False
+Sleater-Kinney,No Cities To Love,1,580,8.7,2015-01-20,580,40,2015-02-07,2015-02-07,33000.0,1,26,top40,high,18,True,False,True,False,,False,False
+Sleigh Bells,Reign Of Terror,1,428,8.2,2012-02-20,428,40,2012-03-10,2012-03-10,32000.0,1,27,top40,high,19,True,False,True,False,,False,False
+Slim Thug,Already Platinum,2,83,7.5,2005-07-12,83,40,2005-07-30,2005-07-30,,1,15,top40,medium,18,True,False,True,False,,False,False
+Slipknot,We Are Not Your Kind,3,817,6.7,2019-08-14,817,10,2019-08-24,2019-08-24,241000.0,1,1,top10,medium,10,True,False,True,False,-11.203319502074688,False,False
+Smashing Pumpkins,Oceania,3,445,6.3,2012-06-19,445,40,2012-07-07,2012-07-07,79000.0,1,8,top40,medium,18,True,False,True,False,-17.72151898734177,False,False
+Smashing Pumpkins,Zeitgeist,7,187,4.9,2007-07-09,187,40,2007-07-28,2007-07-28,244000.0,1,1,top40,low,19,True,False,True,False,-3.2786885245901622,False,False
+Snoop Dogg,Bush,2,596,6.5,2015-05-13,596,40,2015-05-30,2015-05-30,47000.0,1,11,top40,medium,17,True,False,True,False,-48.93617021276596,False,False
+Snoop Dogg,Doggumentary,1,381,5.5,2011-04-08,381,40,2011-04-16,2011-04-16,52000.0,1,16,top40,low,8,True,False,True,False,,False,False
+Snoop Dogg,Ego Trippin',4,222,6.6,2008-03-14,222,40,2008-03-29,2008-03-29,162000.0,1,5,top40,medium,15,True,False,True,False,-0.6172839506172849,False,False
+Snoop Dogg,R&G (Rhythm & Gangsta): The Masterpiece,22,49,2.1,2004-11-17,49,40,2004-12-04,2004-12-04,,1,8,top40,low,17,True,False,True,False,,False,False
+Snoop Dogg,Tha Blue Carpet Treatment,7,154,7.5,2006-11-21,154,40,2006-12-09,2006-12-09,294000.0,1,6,top40,medium,18,True,False,True,False,0.34013605442176775,False,False
+Snoop Lion,Reincarnated,1,489,5.0,2013-04-24,489,40,2013-05-11,2013-05-11,39000.0,1,20,top40,low,17,True,False,True,False,,False,False
+Snow Patrol,A Hundred Million Suns,4,255,4.9,2008-11-05,255,40,2008-11-15,2008-11-15,175000.0,1,4,top40,low,10,True,False,True,False,-3.428571428571427,False,False
+Snow Patrol,Eyes Open,45,125,6.6,2006-05-22,125,40,2006-05-20,2006-05-20,148000.0,1,6,top40,medium,-2,False,False,False,False,61.486486486486484,True,True
+Snow Patrol,Fallen Empires,9,414,4.8,2012-01-19,414,40,2011-12-03,2011-12-03,112000.0,1,9,top40,low,-47,False,False,False,False,13.392857142857146,False,False
+Snow Patrol,Up To Now,8,309,5.1,2009-11-20,309,40,2009-11-28,2009-11-28,80000.0,1,14,top40,low,8,True,False,True,False,48.75,False,False
+Snow Patrol,Wildness,1,754,4.8,2018-06-04,754,10,2018-06-09,2018-06-09,75000.0,1,7,top10,low,5,True,False,True,False,,False,False
+Solange,A Seat At The Table,1,668,8.7,2016-10-05,668,10,2016-10-15,2016-10-15,54000.0,1,7,top10,high,10,True,False,True,False,,False,False
+Sonic Youth,The Eternal,1,287,6.8,2009-06-08,287,40,2009-06-27,2009-06-27,36000.0,1,27,top40,medium,19,True,False,True,False,,False,False
+Soundgarden,King Animal,1,466,5.9,2012-11-16,466,40,2012-12-01,2012-12-01,134000.0,1,6,top40,medium,15,True,False,True,False,,False,False
+Soundgarden,Telephantasm,1,355,5.0,2010-10-04,355,40,2010-10-16,2010-10-16,27000.0,1,34,top40,low,12,True,False,True,False,,False,False
+Spoon,Ga Ga Ga Ga Ga,1,187,8.5,2007-07-11,187,40,2007-07-28,2007-07-28,48000.0,1,30,top40,high,17,True,False,True,False,,False,False
+Spoon,They Want My Soul,1,556,8.6,2014-08-04,556,40,2014-08-23,2014-08-23,42000.0,1,12,top40,high,19,True,False,True,False,,False,False
+Spoon,Transference,1,319,7.8,2010-01-19,319,40,2010-02-06,2010-02-06,56000.0,1,12,top40,high,18,True,False,True,False,,False,False
+St. Vincent,St. Vincent,1,533,8.6,2014-02-24,533,40,2014-03-15,2014-03-15,40000.0,1,22,top40,high,19,True,False,True,False,,False,False
+Stereophonics,Language Sex Violence Other,4,66,4.5,2005-03-31,66,40,2005-04-02,2005-04-02,,1,9,top40,low,2,True,False,True,False,,False,False
+Stereophonics,Pull The Pin,1,201,3.4,2008-10-07,201,40,2007-11-03,2007-11-03,58000.0,1,25,top40,low,-339,False,False,False,False,,False,False
+Steve Lacy,Gemini Rights,1,970,7.1,2022-07-20,970,10,2022-07-30,2022-07-30,60000.0,1,10,top10,medium,10,True,False,True,False,,False,False
+Stevie Wonder,A Time To Love,4,97,7.4,2022-02-27,97,40,2005-11-05,2005-11-05,,1,7,top40,medium,-5958,False,False,False,False,,False,False
+Stromae,Multitude,1,951,8.0,2022-03-09,951,10,2022-03-19,2022-03-19,111000.0,1,2,top10,high,10,True,False,True,False,,False,False
+Sturgill Simpson,A Sailor's Guide To Earth,2,644,8.0,2016-04-19,644,40,2016-04-30,2016-04-30,56000.0,1,8,top40,high,11,True,False,True,False,-69.64285714285714,False,False
+Suede,Night Thoughts,1,632,7.5,2016-01-20,632,40,2016-02-06,2016-02-06,25000.0,1,20,top40,medium,17,True,False,True,False,,False,False
+Sufjan Stevens,Carrie & Lowell,5,590,9.3,2015-03-30,590,40,2015-04-18,2015-04-18,69000.0,1,11,top40,high,19,True,False,True,False,-2.8985507246376834,False,False
+Sufjan Stevens,The Age Of Adz,1,357,8.4,2010-10-12,357,40,2010-10-30,2010-10-30,48000.0,1,15,top40,high,18,True,False,True,False,,False,False
+Summer Walker,Over It,5,825,7.2,2019-10-09,825,10,2019-10-19,2019-10-19,157000.0,1,3,top10,medium,10,True,False,True,False,-7.00636942675159,False,False
+Summer Walker,Still Over It,2,934,6.8,2021-11-10,934,10,2021-11-20,2021-11-20,192000.0,1,5,top10,medium,10,True,False,True,False,-60.9375,False,False
+Swizz Beatz,One Man Band Man,1,193,7.1,2007-09-04,193,40,2007-09-08,2007-09-08,46000.0,1,21,top40,medium,4,True,False,True,False,,False,False
+T.I.,King,9,120,8.4,2006-04-04,120,40,2006-04-15,2006-04-15,526000.0,1,1,top40,high,11,True,False,True,False,-1.330798479087452,False,False
+T.I.,No Mercy,2,365,5.5,2010-12-10,365,40,2010-12-25,2010-12-25,163000.0,1,10,top40,low,15,True,False,True,False,,False,False
+T.I.,Paper Trail,22,251,6.2,2008-10-02,251,40,2008-10-18,2008-10-18,603000.0,1,1,top40,medium,16,True,False,True,False,4.809286898839137,False,False
+T.I.,Paperwork,3,567,7.0,2014-10-24,567,40,2014-11-08,2014-11-08,84000.0,1,5,top40,medium,15,True,False,True,False,-13.095238095238095,False,False
+T.I.,T.I. vs T.I.P.,9,186,6.4,2007-07-05,186,40,2007-07-21,2007-07-21,474000.0,1,1,top40,medium,16,True,False,True,False,-1.0548523206751046,False,False
+T.I.,Trouble Man: Heavy Is The Head,4,471,5.0,2013-01-08,471,40,2013-01-05,2013-01-05,179000.0,1,13,top40,low,-3,False,False,False,False,-6.703910614525141,False,False
+TV On The Radio,Dear Science,1,250,9.2,2008-09-22,250,40,2008-10-11,2008-10-11,44000.0,1,27,top40,high,19,True,False,True,False,,False,False
+TV On The Radio,Nine Types Of Light,1,383,7.7,2011-04-12,383,40,2011-04-30,2011-04-30,37000.0,1,22,top40,medium,18,True,False,True,False,,False,False
+TV On The Radio,Seeds,1,571,7.2,2014-11-17,571,40,2014-12-06,2014-12-06,23000.0,1,37,top40,medium,19,True,False,True,False,,False,False
+Talib Kweli,Eardrum,1,193,7.4,2007-08-29,193,40,2007-09-08,2007-09-08,63000.0,1,16,top40,medium,10,True,False,True,False,,False,False
+Talib Kweli,The Beautiful Struggle,1,42,7.6,2004-09-29,42,40,2004-10-16,2004-10-16,,1,34,top40,medium,17,True,False,True,False,,False,False
+Tame Impala,Currents,7,605,9.3,2015-07-13,605,40,2015-08-01,2015-08-01,96000.0,1,3,top40,high,19,True,False,True,False,0.0,False,False
+Tame Impala,Lonerism,1,461,9.0,2012-10-08,461,40,2012-10-27,2012-10-27,37000.0,1,20,top40,high,19,True,False,True,False,,False,False
+Tame Impala,The Slow Rush,1,844,8.0,2020-02-14,844,10,2020-02-29,2020-02-29,188000.0,1,2,top10,high,15,True,False,True,False,,False,False
+Tatsuro Yamashita,Softly,1,967,7.4,2022-07-14,967,10,2022-07-09,2022-07-09,136000.0,1,3,top10,medium,-5,False,False,False,False,,False,False
+Taylor Swift,1989,79,568,7.7,2019-08-19,568,40,2014-11-15,2014-11-15,1681000.0,1,1,top40,medium,-1738,False,False,False,False,4.461629982153482,False,False
+Taylor Swift,Evermore,12,887,7.9,2020-12-15,887,10,2020-12-26,2020-12-26,445000.0,1,1,top10,high,11,True,False,True,False,0.22471910112359517,False,False
+Taylor Swift,Fearless,77,257,8.1,2019-08-19,257,40,2008-11-29,2008-11-29,619000.0,1,1,top40,high,-3915,False,False,False,False,14.701130856219706,False,False
+Taylor Swift,Folklore,38,867,8.0,2020-07-27,867,10,2020-08-08,2020-08-08,1013000.0,1,1,top10,high,12,True,False,True,False,4.442250740375124,False,False
+Taylor Swift,Lover,69,819,7.1,2019-08-26,819,10,2019-09-07,2019-09-07,1132000.0,1,1,top10,medium,12,True,False,True,False,1.76678445229682,False,False
+Taylor Swift,Midnights,79,984,7.0,2022-10-24,984,10,2022-11-05,2022-11-05,2125000.0,1,1,top10,medium,12,True,False,True,False,11.200000000000001,False,False
+Taylor Swift,Red,34,463,9.0,2019-08-19,463,40,2012-11-10,2012-11-10,1459000.0,1,1,top40,high,-2473,False,False,False,False,4.797806716929404,False,False
+Taylor Swift,Reputation,11,726,6.5,2017-11-13,726,10,2017-11-25,2017-11-25,1619000.0,1,1,top10,medium,12,True,False,True,False,2.4088943792464494,False,False
+Taylor Swift,Speak Now,23,359,8.2,2019-08-19,359,40,2010-11-13,2010-11-13,1149000.0,1,1,top40,high,-3201,False,False,False,False,8.181026979982594,False,False
+Taylor Swift,Taylor Swift,39,188,6.7,2019-08-19,188,40,2007-08-04,2007-08-04,36000.0,1,37,top40,medium,-4398,False,False,False,False,136.1111111111111,True,True
+Tears For Fears,The Tipping Point,1,950,7.5,2022-03-02,950,10,2022-03-12,2022-03-12,73000.0,1,6,top10,medium,10,True,False,True,False,,False,False
+The 1975,A Brief Inquiry Into Online Relationships,1,781,8.5,2018-11-29,781,10,2018-12-15,2018-12-15,141000.0,1,3,top10,high,16,True,False,True,False,,False,False
+The 1975,Being Funny In A Foreign Language,1,983,8.0,2022-10-14,983,10,2022-10-29,2022-10-29,100000.0,1,5,top10,high,15,True,False,True,False,,False,False
+The 1975,Notes On A Conditional Form,1,858,8.0,2020-05-22,858,10,2020-06-06,2020-06-06,108000.0,1,4,top10,high,15,True,False,True,False,,False,False
+The 1975,The 1975,1,508,5.9,2013-09-12,508,40,2013-09-21,2013-09-21,50000.0,1,15,top40,medium,9,True,False,True,False,,False,False
+The Arcs,"Yours, Dreamily",1,612,6.8,2015-09-21,612,40,2015-09-19,2015-09-19,19000.0,1,28,top40,medium,-2,False,False,False,False,,False,False
+The Avett Brothers,The Carpenter,2,457,6.5,2012-09-10,457,40,2012-09-29,2012-09-29,102000.0,1,7,top40,medium,19,True,False,True,False,-68.62745098039215,False,False
+The Avett Brothers,True Sadness,1,654,3.8,2016-06-27,654,10,2016-07-09,2016-07-09,45000.0,1,9,top10,low,12,True,False,True,False,,False,False
+The Beatles,Love,15,154,8.5,2006-11-30,154,40,2006-12-09,2006-12-09,721000.0,1,1,top40,high,9,True,False,True,False,22.884882108183078,False,False
+The Black Keys,Attack & Release,1,225,7.5,2008-04-01,225,40,2008-04-19,2008-04-19,39000.0,1,39,top40,medium,18,True,False,True,False,,False,False
+The Black Keys,Delta Kream,1,909,6.8,2021-05-14,909,10,2021-05-29,2021-05-29,77000.0,1,6,top10,medium,15,True,False,True,False,,False,False
+The Bravery,The Bravery,1,68,5.3,2005-04-18,68,40,2005-04-16,2005-04-16,,1,32,top40,low,-2,False,False,False,False,,False,False
+The Chainsmokers,Memories...Do Not Open,4,695,4.2,2017-04-11,695,10,2017-04-22,2017-04-22,315000.0,1,1,top10,low,11,True,False,True,False,-2.857142857142854,False,False
+The Chicks,Gaslighter,1,866,7.0,2020-07-22,866,10,2020-08-01,2020-08-01,116000.0,1,6,top10,medium,10,True,False,True,False,,False,False
+The Cure,4:13 Dream,2,255,6.7,2008-10-31,255,40,2008-11-15,2008-11-15,62000.0,1,20,top40,medium,15,True,False,True,False,-38.70967741935484,False,False
+The Darkness,Hot Cakes,1,454,5.2,2012-08-16,454,40,2012-09-08,2012-09-08,37000.0,1,16,top40,low,23,True,False,True,False,,False,False
+The Dead Weather,Dodge And Burn,1,615,7.3,2015-09-29,615,40,2015-10-10,2015-10-10,48000.0,1,13,top40,medium,11,True,False,True,False,,False,False
+The Dead Weather,Horehound,2,292,7.5,2009-07-13,292,40,2009-08-01,2009-08-01,75000.0,1,16,top40,medium,19,True,False,True,False,-57.333333333333336,False,False
+The Dead Weather,Sea Of Cowards,1,335,7.8,2010-05-11,335,40,2010-05-29,2010-05-29,61000.0,1,8,top40,high,18,True,False,True,False,,False,False
+The Decemberists,The King Is Dead,4,371,7.2,2011-01-17,371,40,2011-02-05,2011-02-05,112000.0,1,3,top40,medium,19,True,False,True,False,-4.464285714285715,False,False
+The Flaming Lips,At War With The Mystics,2,121,6.7,2006-04-02,121,40,2006-04-22,2006-04-22,90000.0,1,16,top40,medium,20,True,False,True,False,-35.55555555555556,False,False
+The Flaming Lips,Embryonic,1,305,9.0,2009-10-12,305,40,2009-10-31,2009-10-31,39000.0,1,29,top40,high,19,True,False,True,False,,False,False
+The Foals,Holy Fire,2,479,7.6,2013-02-12,479,40,2013-03-02,2013-03-02,68000.0,1,15,top40,medium,18,True,False,True,False,-60.294117647058826,False,False
+The Fratellis,Here We Stand,2,235,3.6,2008-07-28,235,40,2008-06-28,2008-06-28,69000.0,1,17,top40,low,-30,False,False,False,False,-37.68115942028985,False,False
+The Game,Doctor's Advocate,3,153,8.1,2006-11-14,153,40,2006-12-02,2006-12-02,419000.0,1,1,top40,high,18,True,False,True,False,-19.809069212410503,False,False
+The Game,Jesus Piece,1,470,6.0,2012-12-12,470,40,2012-12-29,2012-12-29,99000.0,1,19,top40,medium,17,True,False,True,False,,False,False
+The Game,The Documentary,20,58,8.3,2005-01-18,58,40,2005-02-05,2005-02-05,,1,1,top40,high,18,True,False,True,False,,False,False
+The Game,The Documentary 2,3,617,7.2,2015-10-15,617,40,2015-10-24,2015-10-24,114000.0,1,2,top40,medium,9,True,False,True,False,-12.280701754385964,False,False
+The Hives,Tyrannosaurus Hives,4,32,7.5,2004-07-18,32,40,2004-08-07,2004-08-07,,1,13,top40,medium,20,True,False,True,False,,False,False
+The Killers,Day & Age,17,259,5.9,2008-12-05,259,40,2008-12-13,2008-12-13,486000.0,1,3,top40,medium,8,True,False,True,False,8.02469135802469,False,False
+The Killers,Direct Hits,4,518,6.4,2013-11-21,518,40,2013-11-30,2013-11-30,53000.0,1,11,top40,medium,9,True,False,True,False,-45.283018867924525,False,False
+The Killers,Hot Fuss,40,41,5.2,2004-07-05,41,40,2004-10-09,2004-10-09,,1,40,top40,low,96,True,False,True,False,,False,False
+The Killers,Imploding The Mirage,1,871,7.4,2020-08-21,871,10,2020-09-05,2020-09-05,117000.0,1,5,top10,medium,15,True,False,True,False,,False,False
+The Killers,Sam's Town,19,147,5.9,2006-10-05,147,40,2006-10-21,2006-10-21,706000.0,1,2,top40,medium,16,True,False,True,False,7.648725212464591,False,False
+The Killers,Sawdust,3,205,5.5,2007-11-27,205,40,2007-12-01,2007-12-01,143000.0,1,11,top40,low,4,True,False,True,False,-7.692307692307693,False,False
+The Killers,Wonderful Wonderful,1,719,6.3,2017-09-22,719,10,2017-10-07,2017-10-07,208000.0,1,1,top10,medium,15,True,False,True,False,,False,False
+The Kills,Ash & Ice,1,651,6.2,2016-06-07,651,40,2016-06-18,2016-06-18,29000.0,1,16,top40,medium,11,True,False,True,False,,False,False
+The Kills,Blood Pressures,1,382,6.4,2011-04-06,382,40,2011-04-23,2011-04-23,33000.0,1,23,top40,medium,17,True,False,True,False,,False,False
+The Kooks,Inside In / Inside Out,2,135,5.9,2006-02-22,135,40,2006-07-29,2006-07-29,41000.0,1,40,top40,medium,157,True,False,True,False,,False,False
+The Kooks,Konk,5,227,4.9,2008-04-17,227,40,2008-05-03,2008-05-03,133000.0,1,6,top40,low,16,True,False,True,False,-7.518796992481203,False,False
+The Lonely Island,Incredibad,1,270,7.7,2009-02-19,270,40,2009-02-28,2009-02-28,50000.0,1,27,top40,medium,9,True,False,True,False,,False,False
+The Mars Volta,Amputechture,1,144,3.5,2006-09-12,144,40,2006-09-30,2006-09-30,98000.0,1,13,top40,low,18,True,False,True,False,,False,False
+The Mars Volta,Frances The Mute,3,64,2.0,2005-02-27,64,40,2005-03-19,2005-03-19,,1,8,top40,low,20,True,False,True,False,,False,False
+The Mars Volta,The Bedlam In Goliath,2,216,4.3,2008-02-06,216,40,2008-02-16,2008-02-16,93000.0,1,6,top40,low,10,True,False,True,False,-55.913978494623656,False,False
+The National,First Two Pages Of Frankenstein,1,1011,6.6,2023-04-27,1011,10,2023-05-13,2023-05-13,66000.0,1,7,top10,medium,16,True,False,True,False,,False,False
+The National,High Violet,5,335,8.7,2010-05-10,335,40,2010-05-29,2010-05-29,93000.0,1,4,top40,high,19,True,False,True,False,-5.376344086021504,False,False
+The National,I Am Easy To Find,1,805,7.6,2019-05-16,805,10,2019-06-01,2019-06-01,94000.0,1,6,top10,medium,16,True,False,True,False,,False,False
+The National,Sleep Well Beast,1,717,8.0,2017-09-08,717,10,2017-09-23,2017-09-23,135000.0,1,2,top10,high,15,True,False,True,False,,False,False
+The National,Trouble Will Find Me,5,493,8.4,2013-05-21,493,40,2013-06-08,2013-06-08,147000.0,1,2,top40,high,18,True,False,True,False,-4.081632653061224,False,False
+The New Pornographers,Brill Bruisers,1,559,7.7,2014-08-25,559,40,2014-09-13,2014-09-13,18000.0,1,38,top40,medium,19,True,False,True,False,,False,False
+The Notorious B.I.G.,Duets (The Final Chapter),9,106,4.2,2006-01-03,106,40,2006-01-07,2006-01-07,471000.0,1,8,top40,low,4,True,False,True,False,0.2123142250530794,False,False
+The Prodigy,Invaders Must Die,13,272,5.8,2009-02-25,272,40,2009-03-14,2009-03-14,158000.0,1,1,top40,medium,17,True,False,True,False,0.6329113924050631,False,False
+The Raconteurs,Consolers Of The Lonely,5,224,7.4,2008-04-01,224,40,2008-04-12,2008-04-12,72000.0,1,11,top40,medium,11,True,False,True,False,-11.111111111111107,False,False
+The Raconteurs,Help Us Stranger,1,810,6.4,2019-06-26,810,10,2019-07-06,2019-07-06,123000.0,1,2,top10,medium,10,True,False,True,False,,False,False
+The Roots,Game Theory,1,142,7.7,2006-08-31,142,40,2006-09-16,2006-09-16,72000.0,1,24,top40,medium,16,True,False,True,False,,False,False
+The Roots,How I Got Over,2,341,8.1,2010-06-25,341,40,2010-07-10,2010-07-10,54000.0,1,15,top40,high,15,True,False,True,False,-53.7037037037037,False,False
+The Roots,Rising Down,2,229,7.8,2008-04-29,229,40,2008-05-17,2008-05-17,63000.0,1,11,top40,high,18,True,False,True,False,-57.142857142857146,False,False
+The Shins,Port Of Morrow,4,432,8.4,2012-03-19,432,40,2012-04-07,2012-04-07,106000.0,1,6,top40,high,19,True,False,True,False,-3.7735849056603747,False,False
+The Shins,Wincing The Night Away,4,163,7.0,2007-01-22,163,40,2007-02-10,2007-02-10,138000.0,1,2,top40,medium,19,True,False,True,False,-7.246376811594203,False,False
+The Streets,A Grand Don't Come For Free,8,22,9.1,2004-05-17,22,40,2004-05-29,2004-05-29,,1,11,top40,high,12,True,False,True,False,,False,False
+The Streets,Everything Is Borrowed,1,249,4.8,2008-10-06,249,40,2008-10-04,2008-10-04,27000.0,1,37,top40,low,-2,False,False,False,False,,False,False
+The Streets,The Hardest Way To Make An Easy Living,2,122,7.0,2006-04-10,122,40,2006-04-29,2006-04-29,95000.0,1,20,top40,medium,19,True,False,True,False,,False,False
+The Strokes,Angles,6,380,5.9,2011-03-21,380,40,2011-04-09,2011-04-09,177000.0,1,3,top40,medium,19,True,False,True,False,-2.824858757062149,False,False
+The Strokes,Comedown Machine,3,485,6.1,2013-03-25,485,40,2013-04-13,2013-04-13,96000.0,1,11,top40,medium,19,True,False,True,False,-14.583333333333332,False,False
+The Strokes,The New Abnormal,1,852,5.7,2020-04-10,852,10,2020-04-25,2020-04-25,66000.0,1,8,top10,low,15,True,False,True,False,,False,False
+The Swell Season,Strict Joy,1,307,6.5,2009-10-29,307,40,2009-11-14,2009-11-14,31000.0,1,38,top40,medium,16,True,False,True,False,,False,False
+The Ting Tings,We Started Nothing,11,232,3.8,2008-06-19,232,40,2008-06-07,2008-06-07,54000.0,1,14,top40,low,-12,False,False,False,False,0.0,False,False
+The Vaccines,Come Of Age,2,456,4.2,2012-09-10,456,40,2012-09-22,2012-09-22,54000.0,1,11,top40,low,12,True,False,True,False,-59.25925925925926,False,False
+The Verve,Forth,5,246,5.0,2008-08-28,246,40,2008-09-13,2008-09-13,126000.0,1,5,top40,low,16,True,False,True,False,-6.349206349206344,False,False
+The View,Hats Off To The Buskers,2,163,6.2,2007-03-07,163,40,2007-02-10,2007-02-10,105000.0,1,6,top40,medium,-25,False,False,False,False,-52.38095238095238,False,False
+The War On Drugs,A Deeper Understanding,1,715,8.7,2017-08-25,715,10,2017-09-09,2017-09-09,80000.0,1,6,top10,high,15,True,False,True,False,,False,False
+The Weeknd,After Hours,29,849,7.9,2020-03-24,849,10,2020-04-04,2020-04-04,595000.0,1,1,top10,high,11,True,False,True,False,0.0,False,False
+The Weeknd,Beauty Behind The Madness,34,611,7.2,2015-09-02,611,40,2015-09-12,2015-09-12,449000.0,1,1,top40,medium,10,True,False,True,False,3.7861915367483316,False,False
+The Weeknd,Dawn FM,9,943,8.0,2022-01-10,943,10,2022-01-22,2022-01-22,244000.0,1,2,top10,high,12,True,False,True,False,15.57377049180328,False,False
+The Weeknd,Kiss Land,3,509,6.2,2013-09-09,509,40,2013-09-28,2013-09-28,117000.0,1,2,top40,medium,19,True,False,True,False,-9.4017094017094,False,False
+The Weeknd,"My Dear Melancholy,",5,746,6.5,2018-04-03,746,10,2018-04-14,2018-04-14,241000.0,1,1,top10,medium,11,True,False,True,False,-4.9792531120331915,False,False
+The Weeknd,Starboy,37,676,6.7,2016-11-30,676,10,2016-12-10,2016-12-10,325000.0,1,1,top10,medium,10,True,False,True,False,11.076923076923073,False,False
+The Weeknd,Trilogy,1,466,8.5,2012-11-13,466,40,2012-12-01,2012-12-01,109000.0,1,10,top40,high,18,True,False,True,False,,False,False
+The White Stripes,Get Behind Me Satan,14,78,7.3,2005-06-05,78,40,2005-06-25,2005-06-25,,1,3,top40,medium,20,True,False,True,False,,False,False
+The White Stripes,Icky Thump,11,184,8.0,2007-06-18,184,40,2007-07-07,2007-07-07,402000.0,1,2,top40,high,19,True,False,True,False,-0.49751243781094523,False,False
+The Who,Endless Wire,1,151,4.7,2006-11-02,151,40,2006-11-18,2006-11-18,128000.0,1,11,top40,low,16,True,False,True,False,,False,False
+The Wombats,Glitterbug,1,592,5.7,2015-04-09,592,40,2015-05-02,2015-05-02,27000.0,1,27,top40,low,23,True,False,True,False,,False,False
+The XX,Coexist,7,457,7.5,2012-09-10,457,40,2012-09-29,2012-09-29,210000.0,1,3,top40,medium,19,True,False,True,False,-2.3809523809523814,False,False
+The XX,I See You,2,683,8.4,2017-01-12,683,10,2017-01-28,2017-01-28,141000.0,1,2,top10,high,16,True,False,True,False,-54.60992907801418,False,False
+The XX,XX,3,352,8.7,2009-08-28,352,40,2010-09-25,2010-09-25,37000.0,1,18,top40,high,393,True,False,True,False,-16.21621621621621,False,False
+The-Dream,Love King,2,342,8.6,2010-07-13,342,40,2010-07-17,2010-07-17,58000.0,1,14,top40,high,4,True,False,True,False,-60.3448275862069,False,False
+Them Crooked Vultures,Them Crooked Vultures,6,310,6.2,2009-11-19,310,40,2009-12-05,2009-12-05,144000.0,1,12,top40,medium,16,True,False,True,False,8.333333333333329,False,False
+Thom Yorke,The Eraser,7,135,6.6,2006-07-10,135,40,2006-07-29,2006-07-29,241000.0,1,1,top40,medium,19,True,False,True,False,-0.4149377593360981,False,False
+Three 6 Mafia,Last 2 Walk,2,237,6.7,2008-07-15,237,40,2008-07-12,2008-07-12,77000.0,1,16,top40,medium,-3,False,False,False,False,-51.94805194805195,False,False
+Three 6 Mafia,Most Known Unknown,1,94,8.1,2005-10-19,94,40,2005-10-15,2005-10-15,,1,21,top40,high,-4,False,False,False,False,,False,False
+Tinashe,Aquarius,1,565,7.5,2014-10-09,565,40,2014-10-25,2014-10-25,21000.0,1,39,top40,medium,16,True,False,True,False,,False,False
+Tom Petty,Wildflowers,1,879,8.8,2017-10-10,879,10,2020-10-31,2020-10-31,69000.0,1,8,top10,high,1117,True,False,True,False,,False,False
+Tom Waits,Bad As Me,3,411,8.1,2011-10-24,411,40,2011-11-12,2011-11-12,122000.0,1,5,top40,high,19,True,False,True,False,-18.0327868852459,False,False
+Tom Waits,Real Gone,3,43,8.0,2004-10-03,43,40,2004-10-23,2004-10-23,,1,13,top40,high,20,True,False,True,False,,False,False
+Tool,10.000 Days,11,126,5.9,2006-05-01,126,40,2006-05-27,2006-05-27,274000.0,2,2,top40,medium,26,True,True,True,False,-1.8248175182481745,False,True
+Tool,Fear Inoculum,2,820,5.4,2019-09-05,820,10,2019-09-14,2019-09-14,362000.0,1,2,top10,low,9,True,False,True,False,-79.8342541436464,False,False
+Tory Lanez,Chixtape 5,1,831,5.8,2019-11-27,831,10,2019-11-30,2019-11-30,103000.0,1,4,top10,medium,3,True,False,True,False,,False,False
+Tory Lanez,I Told You,1,662,6.3,2016-08-24,662,10,2016-09-03,2016-09-03,39000.0,1,10,top10,medium,10,True,False,True,False,,False,False
+Tory Lanez,LoVE Me NOw?,1,776,5.0,2018-11-02,776,10,2018-11-10,2018-11-10,68000.0,1,9,top10,low,8,True,False,True,False,,False,False
+Tove Lo,Queen Of The Clouds,1,564,7.2,2014-09-30,564,40,2014-10-18,2014-10-18,27000.0,1,28,top40,medium,18,True,False,True,False,,False,False
+Travis,The Boy With No Name,3,178,5.6,2007-06-29,178,40,2007-05-26,2007-05-26,90000.0,1,12,top40,low,-34,False,False,False,False,-12.222222222222221,False,False
+Travis Scott,Astroworld,16,764,7.8,2018-08-07,764,10,2018-08-18,2018-08-18,650000.0,1,1,top10,high,11,True,False,True,False,-0.1538461538461533,False,False
+Travis Scott,Birds In The Trap Sing McKnight,1,664,7.2,2016-09-08,664,10,2016-09-17,2016-09-17,68000.0,1,4,top10,medium,9,True,False,True,False,,False,False
+Travis Scott,Rodeo,2,612,6.0,2015-09-16,612,40,2015-09-19,2015-09-19,87000.0,1,4,top40,medium,3,True,False,True,False,-78.16091954022988,False,False
+Trippie Redd,!,1,817,5.5,2019-08-13,817,10,2019-08-24,2019-08-24,69000.0,1,5,top10,low,11,True,False,True,False,,False,False
+Trippie Redd,A Love Letter To You 3,1,778,6.6,2018-11-16,778,10,2018-11-24,2018-11-24,99000.0,1,8,top10,medium,8,True,False,True,False,,False,False
+Trippie Redd,Pegasus,1,881,5.6,2020-11-10,881,10,2020-11-14,2020-11-14,69000.0,1,8,top10,low,4,True,False,True,False,,False,False
+Twenty88,Twenty88,1,642,6.5,2016-04-07,642,40,2016-04-16,2016-04-16,43000.0,1,13,top40,medium,9,True,False,True,False,,False,False
+Twice,Taste Of Love,3,913,7.3,2021-06-22,913,10,2021-06-26,2021-06-26,274000.0,1,2,top10,medium,4,True,False,True,False,-33.941605839416056,False,False
+Twista,Adrenaline Rush 2007,1,197,4.4,2007-10-18,197,40,2007-10-06,2007-10-06,41000.0,1,35,top40,low,-12,False,False,False,False,,False,False
+Twista,Kamikaze,10,7,6.4,2004-02-09,7,40,2004-02-14,2004-02-14,,1,1,top40,medium,5,True,False,True,False,,False,False
+Ty Dolla $ign,Free TC,1,622,7.7,2015-11-16,622,40,2015-11-28,2015-11-28,22000.0,1,40,top40,medium,12,True,False,True,False,,False,False
+Tyler The Creator,Goblin,1,387,8.0,2011-05-11,387,40,2011-05-28,2011-05-28,57000.0,1,11,top40,high,17,True,False,True,False,,False,False
+Tyler The Creator,Wolf,2,486,7.8,2013-04-01,486,40,2013-04-20,2013-04-20,108000.0,1,4,top40,high,19,True,False,True,False,-76.85185185185185,False,False
+"Tyler, The Creator",Call Me If You Get Lost,4,915,8.4,2021-06-28,915,10,2021-07-10,2021-07-10,206000.0,1,2,top10,high,12,True,False,True,False,-67.96116504854369,False,False
+"Tyler, The Creator",Flower Boy,1,710,8.5,2017-07-21,710,10,2017-08-05,2017-08-05,131000.0,1,4,top10,high,15,True,False,True,False,,False,False
+"Tyler, The Creator",Igor,2,805,8.0,2019-05-20,805,10,2019-06-01,2019-06-01,210000.0,1,2,top10,high,12,True,False,True,False,-62.857142857142854,False,False
+U2,18 Singles,19,154,7.0,2006-11-29,154,40,2006-12-09,2006-12-09,421000.0,1,3,top40,medium,10,True,False,True,False,21.37767220902613,False,False
+U2,How To Dismantle An Atomic Bomb,41,49,6.9,2004-11-21,49,40,2004-12-04,2004-12-04,,1,39,top40,medium,13,True,False,True,False,,False,False
+U2,No Line On The Horizon,26,272,4.2,2009-03-02,272,40,2009-03-14,2009-03-14,100000.0,1,3,top40,low,12,True,False,True,True,1082.0,True,True
+U2,Songs Of Experience,5,729,5.3,2017-12-04,729,10,2017-12-16,2017-12-16,441000.0,1,1,top10,low,12,True,False,True,False,-4.308390022675738,False,False
+U2,Songs Of Innocence,10,565,4.6,2014-09-12,565,40,2014-10-25,2014-10-25,25000.0,1,31,top40,low,43,True,False,True,True,680.0,True,True
+U2,Songs Of Surrender,1,1005,5.7,2023-03-21,1005,10,2023-04-01,2023-04-01,142000.0,1,2,top10,low,11,True,False,True,False,,False,False
+UGK,UGK 4 Life,1,277,7.9,2009-05-26,277,40,2009-04-18,2009-04-18,76000.0,1,11,top40,high,-38,False,False,False,False,,False,False
+UGK,Underground Kingz,3,191,8.4,2007-08-17,191,40,2007-08-25,2007-08-25,160000.0,1,1,top40,high,8,True,False,True,False,-15.625,False,False
+Underworld,Barbara Barbara We Face A Shining Future,1,640,8.1,2016-03-15,640,40,2016-04-02,2016-04-02,26000.0,1,18,top40,high,18,True,False,True,False,,False,False
+Usher,Confessions,58,15,9.0,2020-11-22,15,40,2004-04-10,2004-04-10,,1,1,top40,high,-6070,False,False,False,False,,False,False
+Usher,Hard II Love,1,666,6.6,2016-09-21,666,10,2016-10-01,2016-10-01,40000.0,1,8,top10,medium,10,True,False,True,False,,False,False
+Usher,Looking 4 Myself,9,444,7.6,2012-06-20,444,40,2012-06-30,2012-06-30,197000.0,1,1,top40,medium,10,True,False,True,False,0.0,False,False
+Vaccines,English Graffiti,1,598,6.3,2015-05-29,598,40,2015-06-13,2015-06-13,19000.0,1,36,top40,medium,15,True,False,True,False,,False,False
+Vaccines,What Did You Expect From The Vaccines,1,379,6.2,2011-05-31,379,40,2011-04-02,2011-04-02,33000.0,1,23,top40,medium,-59,False,False,False,False,,False,False
+Vampire Weekend,Contra,6,318,8.6,2010-01-11,318,40,2010-01-30,2010-01-30,206000.0,1,1,top40,high,19,True,False,True,False,-2.4271844660194173,False,False
+Vampire Weekend,Father Of The Bride,1,803,8.0,2019-05-03,803,10,2019-05-18,2019-05-18,175000.0,1,2,top10,high,15,True,False,True,False,,False,False
+Vampire Weekend,Modern Vampires Of The City,7,492,9.3,2013-05-13,492,40,2013-06-01,2013-06-01,205000.0,1,1,top40,high,19,True,False,True,False,-2.926829268292682,False,False
+Vampire Weekend,Vampire Weekend,1,216,8.8,2008-01-28,216,40,2008-02-16,2008-02-16,37000.0,1,36,top40,high,19,True,False,True,False,,False,False
+Van Morrison,Roll With The Punches,1,719,6.4,2017-09-27,719,10,2017-10-07,2017-10-07,52000.0,1,10,top10,medium,10,True,False,True,False,,False,False
+Various Artists,The Hamilton Mixtape,1,677,4.8,2016-12-10,677,10,2016-12-17,2016-12-17,176000.0,1,2,top10,low,7,True,False,True,False,,False,False
+Waka Flocka Flame,Flockaveli,1,356,8.0,2010-10-28,356,40,2010-10-23,2010-10-23,37000.0,1,23,top40,high,-5,False,False,False,False,,False,False
+Wale,Ambition,3,412,6.7,2011-11-04,412,40,2011-11-19,2011-11-19,165000.0,1,6,top40,medium,15,True,False,True,False,-7.27272727272727,False,False
+Wale,The Album About Nothing,2,590,5.4,2015-04-02,590,40,2015-04-18,2015-04-18,89000.0,1,5,top40,low,16,True,False,True,False,-69.66292134831461,False,False
+Wale,The Gifted,3,498,5.1,2013-06-27,498,40,2013-07-13,2013-07-13,161000.0,1,1,top40,low,16,True,False,True,False,-14.285714285714288,False,False
+Warpaint,Warpaint,1,528,5.7,2014-01-22,528,40,2014-02-08,2014-02-08,29000.0,1,24,top40,low,17,True,False,True,False,,False,False
+Webbie,Savage Life 2,1,220,5.8,2008-04-03,220,40,2008-03-15,2008-03-15,72000.0,1,13,top40,medium,-19,False,False,False,False,,False,False
+Weezer,Everything Will Be Alright In The End,1,565,6.5,2014-10-02,565,40,2014-10-25,2014-10-25,46000.0,1,10,top40,medium,23,True,False,True,False,,False,False
+Weezer,Hurley,1,353,5.0,2010-09-17,353,40,2010-10-02,2010-10-02,56000.0,1,15,top40,low,15,True,False,True,False,,False,False
+Weezer,Make Believe,6,74,0.4,2005-05-08,74,40,2005-05-28,2005-05-28,,1,2,top40,low,20,True,False,True,False,,False,False
+Weezer,Raditude,1,308,4.5,2009-11-04,308,40,2009-11-21,2009-11-21,83000.0,1,11,top40,low,17,True,False,True,False,,False,False
+Weezer,Weezer (Red Album),5,234,4.7,2008-06-02,234,40,2008-06-21,2008-06-21,161000.0,1,4,top40,low,19,True,False,True,False,-8.074534161490682,False,False
+Weezer,Weezer (White Album),2,642,6.2,2016-03-30,642,40,2016-04-16,2016-04-16,61000.0,1,7,top40,medium,17,True,False,True,False,-70.49180327868852,False,False
+Wet Leg,Wet Leg,1,956,7.2,2022-04-08,956,10,2022-04-23,2022-04-23,65000.0,1,9,top10,medium,15,True,False,True,False,,False,False
+White Lies,Ritual,3,371,2.5,2011-01-20,371,40,2011-02-05,2011-02-05,44000.0,1,16,top40,low,16,True,False,True,False,9.090909090909086,False,False
+White Lies,To Lose My Life,1,267,4.0,2009-03-16,267,40,2009-02-07,2009-02-07,30000.0,1,36,top40,low,-37,False,False,False,False,,False,False
+Wilco,A Ghost Is Born,2,28,6.6,2004-06-21,28,40,2004-07-10,2004-07-10,,1,14,top40,medium,19,True,False,True,False,,False,False
+Wilco,Schmilco,1,665,7.0,2016-09-09,665,10,2016-09-24,2016-09-24,46000.0,1,10,top10,medium,15,True,False,True,False,,False,False
+Wilco,Sky Blue Sky,3,179,5.2,2007-05-14,179,40,2007-06-02,2007-06-02,112000.0,1,6,top40,low,19,True,False,True,False,-16.964285714285715,False,False
+Wilco,The Whole Love,3,407,6.9,2011-09-26,407,40,2011-10-15,2011-10-15,119000.0,1,6,top40,medium,19,True,False,True,False,-13.445378151260503,False,False
+Willie Nelson,Band Of Brothers,1,549,7.4,2014-06-20,549,40,2014-07-05,2014-07-05,42000.0,1,12,top40,medium,15,True,False,True,False,,False,False
+Wiz Khalifa,Blacc Hollywood,3,558,5.6,2014-08-29,558,40,2014-09-06,2014-09-06,105000.0,1,1,top40,low,8,True,False,True,False,-18.09523809523809,False,False
+Wiz Khalifa,Khalifa,1,634,5.1,2016-02-12,634,40,2016-02-20,2016-02-20,56000.0,1,9,top40,low,8,True,False,True,False,,False,False
+Wiz Khalifa,O.N.I.F.C.,1,469,4.8,2012-12-13,469,40,2012-12-22,2012-12-22,148000.0,1,10,top40,low,9,True,False,True,False,,False,False
+Wiz Khalifa,Rolling Papers,7,381,7.2,2011-04-08,381,40,2011-04-16,2011-04-16,206000.0,1,3,top40,medium,8,True,False,True,False,-1.4563106796116507,False,False
+Wiz Khalifa,Rolling Papers 2,1,761,4.2,2018-07-26,761,10,2018-07-28,2018-07-28,93000.0,1,4,top10,low,2,True,False,True,False,,False,False
+Wolf Alice,My Love Is Cool,1,602,7.4,2015-06-30,602,40,2015-07-11,2015-07-11,20000.0,1,30,top40,medium,11,True,False,True,False,,False,False
+Wolfmother,Wolfmother,1,125,7.5,2006-04-24,125,40,2006-05-20,2006-05-20,56000.0,1,33,top40,medium,26,True,False,True,False,,False,False
+Wu-Tang Clan,A Better Tomorrow,1,573,5.9,2014-12-03,573,40,2014-12-20,2014-12-20,38000.0,1,33,top40,medium,17,True,False,True,False,,False,False
+XXXTentacion,17,7,715,6.5,2017-08-31,715,10,2017-09-09,2017-09-09,118000.0,1,4,top10,medium,9,True,False,True,False,-7.627118644067792,False,False
+XXXTentacion,Skins,1,782,3.0,2018-12-14,782,10,2018-12-22,2018-12-22,182000.0,1,1,top10,low,8,True,False,True,False,,False,False
+YG,Stay Dangerous,1,764,6.5,2018-08-06,764,10,2018-08-18,2018-08-18,66000.0,1,9,top10,medium,12,True,False,True,False,,False,False
+Yeah Yeah Yeahs,It's Blitz!,3,278,8.1,2009-03-26,278,40,2009-04-25,2009-04-25,42000.0,1,28,top40,high,30,True,False,True,False,-11.904761904761898,False,False
+Yeah Yeah Yeahs,Mosquito,2,488,6.0,2013-04-15,488,40,2013-05-04,2013-05-04,59000.0,1,9,top40,medium,19,True,False,True,False,-66.10169491525423,False,False
+Yeah Yeah Yeahs,Show Your Bones,2,120,6.8,2006-03-26,120,40,2006-04-15,2006-04-15,102000.0,1,19,top40,medium,20,True,False,True,False,-39.21568627450981,False,False
+Years & Years,Communion,8,604,7.4,2015-07-16,604,40,2015-07-25,2015-07-25,92000.0,1,2,top40,medium,9,True,False,True,False,-1.086956521739129,False,False
+YelaWolf,Love Story,3,593,4.9,2015-04-28,593,40,2015-05-09,2015-05-09,70000.0,1,4,top40,low,11,True,False,True,False,-11.42857142857143,False,False
+Ying Yang Twins,U.S.A.: United State Of Atlanta,5,81,7.5,2005-07-10,81,40,2005-07-16,2005-07-16,,1,8,top40,medium,6,True,False,True,False,,False,False
+Yo Gotti,The Art Of Hustle,1,636,6.6,2016-02-23,636,40,2016-03-05,2016-03-05,46000.0,1,11,top40,medium,11,True,False,True,False,,False,False
+Yo La Tengo,Fade,1,475,8.1,2013-01-14,475,40,2013-02-02,2013-02-02,24000.0,1,35,top40,high,19,True,False,True,False,,False,False
+Young Buck,Buck The World,2,172,6.1,2007-04-03,172,40,2007-04-14,2007-04-14,146000.0,1,3,top40,medium,11,True,False,True,False,-60.273972602739725,False,False
+Young Gunz,Brothers From Another,1,76,6.8,2005-06-08,76,40,2005-06-11,2005-06-11,,1,32,top40,medium,3,True,False,True,False,,False,False
+Young Gunz,Tough Luv,2,11,4.1,2004-04-05,11,40,2004-03-13,2004-03-13,,1,13,top40,low,-23,False,False,False,False,,False,False
+Young Money,We Are Young Money,2,315,7.4,2010-01-08,315,40,2010-01-09,2010-01-09,142000.0,1,18,top40,medium,1,True,False,True,False,-69.71830985915493,False,False
+Young Thug,Business Is Business,1,1019,7.0,2023-06-28,1019,10,2023-07-08,2023-07-08,109000.0,1,3,top10,medium,10,True,False,True,False,,False,False
+Young Thug,Punk,1,931,7.1,2021-10-21,931,10,2021-10-30,2021-10-30,108000.0,1,5,top10,medium,9,True,False,True,False,,False,False
+Young Thug,Slime Season 3,1,641,7.9,2016-03-30,641,40,2016-04-09,2016-04-09,23000.0,1,26,top40,high,10,True,False,True,False,,False,False
+Young Thug,So Much Fun,4,818,8.4,2019-08-21,818,10,2019-08-31,2019-08-31,159000.0,1,1,top10,high,10,True,False,True,False,-12.578616352201259,False,False
+YoungBoy Never Broke Again,38 Baby 2,1,854,7.0,2020-04-29,854,10,2020-05-09,2020-05-09,69000.0,1,6,top10,medium,10,True,False,True,False,,False,False
+YoungBoy Never Broke Again,Colors,1,945,6.6,2022-02-02,945,10,2022-02-05,2022-02-05,86000.0,1,5,top10,medium,3,True,False,True,False,,False,False
+YoungBoy Never Broke Again,"Sincerely, Kentrell",1,928,7.1,2021-09-29,928,10,2021-10-09,2021-10-09,145000.0,1,3,top10,medium,10,True,False,True,False,,False,False
+YoungBoy Never Broke Again,The Last Slimeto,1,973,5.8,2022-08-09,973,10,2022-08-20,2022-08-20,115000.0,1,4,top10,medium,11,True,False,True,False,,False,False
+Yung Joc,New Joc City,9,130,3.2,2006-06-26,130,40,2006-06-24,2006-06-24,148000.0,1,5,top40,low,-2,False,False,False,False,0.6756756756756737,False,False
+Zayn,Mind Of Mine,8,641,5.9,2016-03-29,641,40,2016-04-09,2016-04-09,213000.0,1,1,top40,medium,11,True,False,True,False,-1.408450704225352,False,False
+Zedd,True Colors,2,597,4.2,2015-05-21,597,40,2015-06-06,2015-06-06,57000.0,1,9,top40,low,16,True,False,True,False,-66.66666666666666,False,False

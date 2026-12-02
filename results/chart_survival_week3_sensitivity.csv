@@ -1,0 +1,5 @@
+label,outcome,n,rating_or,or_ci_low,or_ci_high,p_value
+primary,survived_w3,1156,0.9939,0.9199,1.0738,0.876086
+exclude_depth_shrink_window,survived_w3,1153,0.9938,0.9199,1.0737,0.874955
+exclude_review_to_entry_gt365d,survived_w3,1151,0.9942,0.9201,1.0742,0.882732
+exclude_entry_year_2004,survived_w3,1119,0.9951,0.9193,1.0772,0.90319

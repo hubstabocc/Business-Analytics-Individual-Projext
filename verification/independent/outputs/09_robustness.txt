@@ -1,0 +1,113 @@
+==============================================================================
+ROBUSTNESS SPECIFICATIONS
+==============================================================================
+four-week sample: 338 albums, 1352 rows
+two-week sample:  601 albums, 1202 rows
+
+two-week sample era distribution:
+era
+top40    441
+top10    159
+top20      1
+
+top20 album in the two-week sample (flagged, not silently collapsed):
+mt_artist mt_album  rating  entry_depth
+      Djo   Decide     6.8           20
+
+==============================================================================
+9.1  TWO-WEEK A/B/C
+==============================================================================
+A = two-week sample, weeks 1-2
+B = four-week sample restricted to weeks 1-2
+C = four-week sample, weeks 1-4 (week-2 coefficient)
+
+Note: the two-week sample contains one top20 album. The binary era control
+cannot represent it, so A is estimated on the 600 top40+top10 albums and the
+album is excluded, with an alternative-coding sensitivity reported below.
+
+A sample: 600 albums, 1200 rows
+
+A: two-week sample: N=1200, G=600, K=604, CR1=2.015103, t df=599
+  score x week2 = -0.03344  se=0.01732  p=0.05398  95% CI=[-0.06746,  0.00057]
+  within R2=0.685037
+
+B: four-week sample, weeks 1-2: N=676, G=338, K=342, CR1=2.026955, t df=337
+  score x week2 = -0.05332  se=0.02612  p=0.04203  95% CI=[-0.10470, -0.00193]
+  within R2=0.641851
+
+C: four-week sample, weeks 1-4: N=1352, G=338, K=350, CR1=1.352304, t df=337
+  score x week2 = -0.05332  se=0.02134  p=0.01294  95% CI=[-0.09529, -0.01135]
+  within R2=0.776498
+
+B vs C identity check (same albums, saturated week specification):
+  beta2(B) = -0.053316433388
+  beta2(C) = -0.053316433388
+  absolute difference = 3.356e-14
+  se ratio B/C = 1.224292 (precision only differs)
+  => the week-2 point estimate is algebraically identical; only precision changes.
+
+A vs B (different samples, same horizon):
+  difference =  0.01988
+
+sensitivity: the single top20 album coded as top10, then as top40 (A only):
+  as top10: beta2=-0.03338, se=0.01732, p=0.0544, G=601
+  as top40: beta2=-0.03338, se=0.01732, p=0.05448, G=601
+
+==============================================================================
+9.2  TOP40-ONLY SPECIFICATION
+==============================================================================
+top40 albums: 253, rows: 1012
+N=1012, G=253, K=262, within params=9, CR1=1.353349, t df=252
+term                estimate        se        t          p                    95% CI
+week2                5.21136   1.30109    4.005  8.153e-05      [ 2.64897,  7.77375]
+week3                4.86463   1.09993    4.423  1.451e-05      [ 2.69841,  7.03085]
+week4                4.59772   1.09236    4.209  3.571e-05      [ 2.44639,  6.74904]
+score_x_week2       -0.06603   0.02502   -2.639   0.008845      [-0.11531, -0.01674]
+score_x_week3       -0.06390   0.02306   -2.771   0.006007      [-0.10932, -0.01848]
+score_x_week4       -0.05019   0.02244   -2.237    0.02615      [-0.09438, -0.00601]
+init_x_week2        -0.44025   0.09769   -4.506   1.01e-05      [-0.63265, -0.24785]
+init_x_week3        -0.44188   0.08329   -5.305  2.467e-07      [-0.60592, -0.27784]
+init_x_week4        -0.44595   0.08336   -5.350  1.979e-07      [-0.61012, -0.28178]
+joint score x week: chi2(3)=6.9577, p=0.07326
+within R2=0.740013
+
+==============================================================================
+9.3  EXCLUDING week2_jump_ge2x
+==============================================================================
+albums with week2_jump_ge2x in the four-week sample: 13
+rows dropped: 52
+remaining albums: 325, rows: 1300
+N=1300, G=325, K=337, CR1=1.353073
+term                estimate        se        t          p                    95% CI
+week2                1.60424   0.37632    4.263   2.65e-05      [ 0.86389,  2.34459]
+week3                2.15023   0.48294    4.452   1.17e-05      [ 1.20014,  3.10031]
+week4                2.20104   0.56977    3.863  0.0001353      [ 1.08012,  3.32195]
+score_x_week2       -0.02404   0.01164   -2.066    0.03965      [-0.04693, -0.00115]
+score_x_week3       -0.02768   0.01460   -1.896    0.05889      [-0.05640,  0.00105]
+score_x_week4       -0.01835   0.01591   -1.153     0.2496      [-0.04965,  0.01295]
+era_x_week2          0.08197   0.04090    2.004    0.04589      [ 0.00151,  0.16243]
+era_x_week3          0.15992   0.05166    3.096   0.002136      [ 0.05829,  0.26156]
+era_x_week4          0.22304   0.05944    3.752  0.0002075      [ 0.10610,  0.33997]
+init_x_week2        -0.18129   0.02924   -6.200  1.716e-09      [-0.23882, -0.12377]
+init_x_week3        -0.24996   0.03755   -6.657  1.198e-10      [-0.32383, -0.17608]
+init_x_week4        -0.27678   0.04444   -6.229   1.46e-09      [-0.36420, -0.18936]
+joint score x week: chi2(3)=3.0530, p=0.3835
+within R2=0.879050
+
+==============================================================================
+9.4  ALBUM-LEVEL FOUR-WEEK RETENTION (HC1, t(n-4))
+==============================================================================
+n=338, parameters=4, residual df=334
+term            estimate    se(HC1)        t          p                    95% CI
+const            4.53200    0.79597    5.694  2.725e-08      [ 2.96626,  6.09774]
+rating          -0.03964    0.01695   -2.338    0.01995      [-0.07298, -0.00629]
+ln_s1           -0.44639    0.06056   -7.372  1.337e-12      [-0.56551, -0.32727]
+era_top10        0.20871    0.05337    3.911  0.0001116      [ 0.10372,  0.31369]
+R2=0.284815, residual df=334
+
+Algebraic identity: the album-level score coefficient equals the panel week-4
+score coefficient (same equation, different SE convention).
+  album-level b(rating) = -0.039635225615
+  panel beta4           = -0.039635225615
+  absolute difference   = 1.313e-13
+  SE: album-level HC1 = 0.01695; panel CR1 = 0.01959

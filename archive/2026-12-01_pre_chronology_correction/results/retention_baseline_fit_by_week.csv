@@ -1,0 +1,9 @@
+era,week,n,observed_mean_log,predicted_mean_log,observed_mean_index,predicted_mean_index,note
+top40,1,230,0.0,0.0,100.0,100.0,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top40,2,230,-0.682238,-0.682238,50.5485,50.5485,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top40,3,230,-1.041437,-1.041437,35.2947,35.2947,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top40,4,230,-1.275186,-1.275186,27.9379,27.9379,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top10,1,77,0.0,0.0,100.0,100.0,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top10,2,77,-0.797013,-0.797013,45.0673,45.0673,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top10,3,77,-1.074227,-1.074227,34.1562,34.1562,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"
+top10,4,77,-1.245061,-1.245061,28.7923,28.7923,"predicted equals observed by construction: the era x week terms are saturated, so residuals sum to zero in each cell; this checks week/era coding, not fit"

@@ -1,0 +1,47 @@
+Four-week: spec=338, original=307, extra=31
+Two-week:  spec=601, original=573, extra=29
+Original four-week is subset of spec four-week: True
+Original two-week is subset of spec two-week: False
+
+=== PRIMARY CONTINUOUS (week-4) ===
+spec 338: N=1352 G=338 beta4=-0.03964 se=0.01959 p=0.0439 joint p=0.0575
+reduced 307: N=1228 G=307 beta4=-0.02991 se=0.01988 p=0.1333 joint p=0.1507
+
+=== CATEGORICAL (week-4 contrasts) ===
+spec 338: N=1352 G=338 joint6 p=0.0404
+   low-medium   est= 0.06349 se=0.09689 p=0.5127
+   high-medium  est=-0.15825 se=0.07619 p=0.0385
+   high-low     est=-0.22175 se=0.09445 p=0.0195
+   curvature    est=-0.09476 se=0.14650 p=0.5182
+reduced 307: N=1228 G=307 joint6 p=0.1745
+   low-medium   est= 0.08070 se=0.09559 p=0.3992
+   high-medium  est=-0.08904 se=0.07426 p=0.2315
+   high-low     est=-0.16974 se=0.09507 p=0.0752
+   curvature    est=-0.00834 se=0.14236 p=0.9533
+
+=== TOP40 ONLY ===
+spec 253: N=1012 G=253 beta4=-0.05019 se=0.02244 p=0.0261 joint p=0.0372
+reduced 230: N=920 G=230 beta4=-0.03771 se=0.02237 p=0.0932 joint p=0.1276
+
+=== EXCLUDE week2_jump_ge2x ===
+spec 338: jumps dropped=13 N=1300 G=325 beta4=-0.01835 se=0.01591 p=0.2496 joint p=0.1366
+reduced 307: jumps dropped=10 N=1188 G=297 beta4=-0.01179 se=0.01633 p=0.4706 joint p=0.2684
+
+=== ALBUM LEVEL (HC1) ===
+spec 338: n=338 rating=-0.039635 se=0.01695 p=0.0200
+reduced 307: n=307 rating=-0.029914 se=0.01719 p=0.0829
+
+=== TWO-WEEK A/B/C (week-2 score coefficient) ===
+A spec 601: N=1202 G=601 beta2=-0.033379 se=0.01732 p=0.0545
+A reduced 573: N=1144 G=572 beta2=-0.027643 se=0.01762 p=0.1172
+B spec 338: N=1352 G=338 beta2=-0.023132 se=0.01098 p=0.0359
+B reduced 307: N=1228 G=307 beta2=-0.021272 se=0.01154 p=0.0663
+C spec 338: N=1352 G=338 beta2=-0.053316 se=0.02134 p=0.0129
+C reduced 307: N=1228 G=307 beta2=-0.045031 se=0.02204 p=0.0419
+
+=== OVERLAP WITH 33 CORRECTED-ONLY ALBUMS ===
+33-list size: 33
+four-week extras: 31; overlap with 33-list: 27
+   extras not on 33-list: [('Harry Styles', 'Fine Line'), ('J.Cole', '2014 Forest Hills Drive'), ('Kylie Minogue', 'X'), ('Roddy Ricch', 'Please Excuse Me For Being Antisocial')]
+two-week extras: 29; overlap with 33-list: 27
+   extras not on 33-list: [('Harry Styles', 'Fine Line'), ('J.Cole', '2014 Forest Hills Drive')]

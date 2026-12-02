@@ -1,0 +1,8 @@
+step,stage,n_at_risk,n_excluded,n_remaining,reason
+0,matched_entities,1293,0,1293,matched review-album entities in analysis_panel.csv
+1,first_week_units,1293,112,1181,"first observed chart week has no weekly_units value. All 112 are 2004-2005 entries, where the source pages contain no unit figures"
+2,at_least_four_rows,1181,776,405,entity has fewer than four chart appearances in total; the album left the chart before a fourth week (or the entity covers a shorter run)
+3,consecutive_first_four,405,71,334,"the first four chart appearances include a calendar gap (chart exit and re-entry), so they are not four consecutive weeks"
+4,positive_units_first_four,334,0,334,weekly_units missing or non-positive in one of the first four weeks (expected to be zero after the entry-units filter)
+5,review_before_entry,334,27,307,review published on or after the first chart date; not a pre-entry review
+6,primary_four_week_sample,307,0,307,approved primary sample: 4 consecutive weeks of consumption

@@ -1,0 +1,234 @@
+==============================================================================
+APPROVED INPUT AUDIT
+==============================================================================
+
+--- mediatraffic_clean.csv ---
+shape: (32840, 16)
+columns: ['chart_date', 'year', 'week', 'rank', 'weeks_on_chart', 'is_new', 'chart_history_raw', 'artist', 'album', 'weekly_units_raw', 'source_url', 'flags', 'weekly_units', 'units_status', 'weeks_on_chart_source', 'cleaning_flags']
+year range: 2004 to 2026
+week range: 1 to 53
+n pages (year,week): 1194
+n rows: 32840
+duplicate (year,week) page groups: 1194
+
+pages per year (n distinct weeks):
+year_i
+2004    53
+2005    52
+2006    52
+2007    52
+2008    53
+2009    52
+2010    52
+2011    52
+2012    52
+2013    52
+2014    52
+2015    53
+2016    52
+2017    52
+2018    52
+2019    52
+2020    53
+2021    52
+2022    52
+2023    52
+2024    52
+2025    52
+2026    46
+
+week continuity within year:
+  2004: min=1 max=53 n=53 missing_inside=[]
+  2005: min=1 max=52 n=52 missing_inside=[]
+  2006: min=1 max=52 n=52 missing_inside=[]
+  2007: min=1 max=52 n=52 missing_inside=[]
+  2008: min=1 max=53 n=53 missing_inside=[]
+  2009: min=1 max=52 n=52 missing_inside=[]
+  2010: min=1 max=52 n=52 missing_inside=[]
+  2011: min=1 max=52 n=52 missing_inside=[]
+  2012: min=1 max=52 n=52 missing_inside=[]
+  2013: min=1 max=52 n=52 missing_inside=[]
+  2014: min=1 max=52 n=52 missing_inside=[]
+  2015: min=1 max=53 n=53 missing_inside=[]
+  2016: min=1 max=52 n=52 missing_inside=[]
+  2017: min=1 max=52 n=52 missing_inside=[]
+  2018: min=1 max=52 n=52 missing_inside=[]
+  2019: min=1 max=52 n=52 missing_inside=[]
+  2020: min=1 max=53 n=53 missing_inside=[]
+  2021: min=1 max=52 n=52 missing_inside=[]
+  2022: min=1 max=52 n=52 missing_inside=[]
+  2023: min=1 max=52 n=52 missing_inside=[]
+  2024: min=1 max=52 n=52 missing_inside=[]
+  2025: min=1 max=52 n=52 missing_inside=[]
+  2026: min=1 max=46 n=46 missing_inside=[]
+years with missing internal weeks: 0
+
+depth distribution across pages:
+rank_i
+10    406
+20    137
+40    651
+pages with depth not in {10,20,40}: 0
+pages where min rank != 1: 0
+pages where max rank != size: 0
+pages where nunique != size: 0
+
+chart_date parse failures: 0
+date min/max: 2004-01-01 00:00:00 2026-11-14 00:00:00
+weekday distribution:
+chart_date
+Saturday    32620
+Friday        130
+Thursday       90
+
+--- analysis_panel.csv ---
+shape: (8936, 33)
+columns: ['chart_date', 'year', 'week', 'rank', 'weeks_on_chart', 'weeks_on_chart_source', 'is_new', 'weekly_units', 'weekly_units_raw', 'units_status', 'mt_artist', 'mt_album', 'source_url', 'mt_flags', 'cleaning_flags', 'rv_artist', 'rv_album', 'rating', 'score_category', 'reviewed', 'reviewer', 'genre', 'label', 'year_released', 'match_rule', 'match_flags', 'n_reviews_for_pair', 'chart_week_index', 'review_week_index', 'review_week_date', 'week0_rule', 'relative_week', 'days_since_review']
+year range: 2004 to 2026
+n rows: 8936
+n unique (mt_artist, mt_album): 1293
+n unique pages: 1164
+duplicate (entity,page) groups: 0
+panel pages not in chart pages: 0
+chart pages with no panel rows: 30
+
+weekly_units missing: 1065
+weekly_units <= 0: 0
+weekly_units == 0: 0
+units_status counts:
+units_status
+reported         7871
+not_in_source    1065
+
+rating missing: 0
+rating min/max: 0.0 10.0
+ratings off the 0.1 grid: 0
+distinct off-grid values: []
+ratings strictly between 5.7 and 5.8: 0
+distinct ratings count: 84
+rating value counts (head/tail):
+rating_i
+0.0       2
+0.4       6
+1.0       2
+1.3       5
+1.5      81
+1.6       2
+1.9       3
+2.0      51
+2.1     115
+2.3       1
+2.4      26
+2.5      15
+2.7       3
+2.8     181
+2.9       4
+3.0      19
+3.1       7
+3.2       9
+3.3       9
+3.4       8
+3.5       5
+3.6      48
+3.7      16
+3.8     104
+3.9       8
+4.0      41
+4.1     112
+4.2      55
+4.3       8
+4.4      35
+4.5     113
+4.6      32
+4.7      99
+4.8     106
+4.9     147
+5.0      86
+5.1     102
+5.2      74
+5.3      67
+5.4      50
+5.5     195
+5.6      87
+5.7     117
+5.8     135
+5.9     160
+6.0     153
+6.1      64
+6.2     243
+6.3      63
+6.4     283
+6.5     228
+6.6     196
+6.7     188
+6.8     310
+6.9     310
+7.0     424
+7.1     190
+7.2     320
+7.3     201
+7.4     226
+7.5     139
+7.6     250
+7.7     247
+7.8     276
+7.9      84
+8.0     269
+8.1     197
+8.2     235
+8.3     112
+8.4     245
+8.5     105
+8.6      88
+8.7     140
+8.8     127
+8.9      11
+9.0     127
+9.1      66
+9.2      42
+9.3      53
+9.4       4
+9.5      68
+9.6       1
+9.7       6
+10.0     94
+
+score_category mismatches vs fixed cutoffs: 0
+score_category distribution (rows):
+score_category
+medium    4330
+high      2350
+low       2256
+fixed distribution (rows):
+rating_i
+medium    4330
+high      2350
+low       2256
+
+entities with >1 distinct rating: 0
+entities with >1 distinct reviewed date: 0
+
+weeks_on_chart at first appearance (value counts):
+woc
+1     1284
+2        2
+5        1
+6        2
+13       1
+41       1
+48       1
+64       1
+first-appearance woc > 1: 9
+first-appearance woc missing: 0
+
+is_new at first appearance:
+is_new
+1    1284
+0       9
+
+rows per entity: min=1 median=2.0 max=154
+entities with >=2 rows: 776
+entities with >=4 rows: 469
+
+reviewed parse failures: 0
+reviewed range: 2002-09-08 00:00:00 2023-07-20 00:00:00

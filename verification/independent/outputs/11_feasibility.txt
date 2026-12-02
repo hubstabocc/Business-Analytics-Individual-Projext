@@ -1,0 +1,29 @@
+==============================================================================
+FEASIBILITY COUNTS FOR THE STAGE 0 MEMO
+==============================================================================
+Source: approved analysis_panel.csv + reconstructed page dates.
+
+matched entities: 1293
+entities with >=1 chart week before the review date: 124 (9.6%)
+entities with >=2 chart weeks before the review date: 53 (4.1%)
+entities with >=4 chart weeks before the review date: 29 (2.2%)
+entities whose review precedes their first chart week: 1169 (90.4%)
+
+balanced before/after window (>=x weeks before and >=x weeks after):
+  >= 1 before and >= 1 after: 46 entities
+  >= 2 before and >= 2 after: 15 entities
+  >= 4 before and >= 4 after: 5 entities
+
+stricter: >=4 consecutive chart weeks before the review date
+  entities with >=4 consecutive pre-review weeks: 28
+  entities with >=2 consecutive pre-review weeks: 51
+
+revised-design population:
+  pre-entry reviews: 1166 (90.2%)
+  entities with >=4 chart appearances: 469
+  entities with >=2 chart appearances: 776
+
+Interpretation: for the large majority of matched albums the review precedes
+the first chart week, so a before/after design has no pre-review chart window.
+A balanced before/after window is available for only a small minority, and
+those albums are precisely the ones already charting when reviewed.

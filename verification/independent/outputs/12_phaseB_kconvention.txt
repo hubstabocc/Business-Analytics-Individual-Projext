@@ -1,0 +1,34 @@
+CR1 conventions: K=G+p (literal) vs K=p (within-only). Point estimates identical.
+
+=== PRIMARY 338 (spec): N=1352 G=338 p=12 ===
+  score_x_week2  beta=-0.053316 | K=G+p se=0.021337 p=0.0129 | K=p se=0.018451 p=0.0041
+  score_x_week3  beta=-0.050919 | K=G+p se=0.019879 p=0.0109 | K=p se=0.017190 p=0.0033
+  score_x_week4  beta=-0.039635 | K=G+p se=0.019593 p=0.0439 | K=p se=0.016943 p=0.0199
+  joint score x week: chi2(3)=7.5017 K=G+p p=0.0575 | K=p chi2=10.0321 p=0.0183
+
+=== PRIMARY 307 (original): N=1228 G=307 p=12 ===
+  score_x_week2  beta=-0.045031 | K=G+p se=0.022041 p=0.0419 | K=p se=0.019057 p=0.0188
+  score_x_week3  beta=-0.041363 | K=G+p se=0.020211 p=0.0416 | K=p se=0.017474 p=0.0186
+  score_x_week4  beta=-0.029914 | K=G+p se=0.019876 p=0.1333 | K=p se=0.017184 p=0.0827
+  joint score x week: chi2(3)=5.3062 K=G+p p=0.1507 | K=p chi2=7.0983 p=0.0688
+
+=== JUMP-EXCL 338 (spec): N=1300 G=325 p=12 ===
+  score_x_week2  beta=-0.024036 | K=G+p se=0.011636 p=0.0396 | K=p se=0.010061 p=0.0175
+  score_x_week3  beta=-0.027677 | K=G+p se=0.014600 p=0.0589 | K=p se=0.012625 p=0.0291
+  score_x_week4  beta=-0.018350 | K=G+p se=0.015911 p=0.2496 | K=p se=0.013758 p=0.1832
+  joint score x week: chi2(3)=5.5343 K=G+p p=0.1366 | K=p chi2=7.4020 p=0.0601
+
+=== JUMP-EXCL 307 (original): N=1188 G=297 p=12 ===
+  score_x_week2  beta=-0.019611 | K=G+p se=0.012058 p=0.1049 | K=p se=0.010425 p=0.0609
+  score_x_week3  beta=-0.021425 | K=G+p se=0.015015 p=0.1547 | K=p se=0.012981 p=0.0999
+  score_x_week4  beta=-0.011795 | K=G+p se=0.016325 p=0.4706 | K=p se=0.014114 p=0.4040
+  joint score x week: chi2(3)=3.9366 K=G+p p=0.2684 | K=p chi2=5.2667 p=0.1533
+
+=== TWO-WEEK A 601 (spec): N=1202 G=601 p=4 ===
+  score_x_week2  beta=-0.033379 | K=G+p se=0.017324 p=0.0545 | K=p se=0.012229 p=0.0065
+  joint score x week: chi2(1)=3.7126 K=G+p p=0.0540 | K=p chi2=7.4501 p=0.0063
+
+=== TWO-WEEK A 573/572 (original set, spec table): N=1144 G=572 p=4 ===
+  score_x_week2  beta=-0.027643 | K=G+p se=0.017617 p=0.1172 | K=p se=0.012435 p=0.0266
+  joint score x week: chi2(1)=2.4623 K=G+p p=0.1166 | K=p chi2=4.9419 p=0.0262
+

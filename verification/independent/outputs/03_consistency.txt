@@ -1,0 +1,98 @@
+==============================================================================
+PANEL vs CHART-PAGE CONSISTENCY
+==============================================================================
+
+panel rows: 8936 | chart rows: 32840
+
+chart rows with duplicate (page, normalized artist/album) key: 0
+
+panel rows matched to a chart row: 8936 / 8936
+panel rows NOT matched to a chart row: 0
+
+rank mismatches among matched rows: 0
+weekly_units mismatches among matched rows: 0
+
+matched entities: 1293
+entities with >=1 chart page absent from the panel: 0
+total entity-page pairs on the chart but absent from the panel: 0
+
+panel entity-page pairs: 8936
+chart entity-page pairs for the same entities: 8936
+
+weeks_on_chart_source value counts:
+weeks_on_chart_source
+reported         7641
+imputed_new      1288
+recovered_wek       7
+
+weeks_on_chart by source (crosstab head):
+woc                       1    2    3    4    5    6    7    8
+weeks_on_chart_source                                         
+imputed_new            1288    0    0    0    0    0    0    0
+recovered_wek             0    0    0    0    0    0    0    0
+reported                  0  771  565  464  396  340  295  263
+
+imputed_new rows: 1288 | of which woc != 1: 0
+
+depth by year (mode and range):
+  2004: depths=[40] pages=53
+  2005: depths=[40] pages=52
+  2006: depths=[40] pages=52
+  2007: depths=[40] pages=52
+  2008: depths=[40] pages=53
+  2009: depths=[40] pages=52
+  2010: depths=[40] pages=52
+  2011: depths=[40] pages=52
+  2012: depths=[40] pages=52
+  2013: depths=[40] pages=52
+  2014: depths=[40] pages=52
+  2015: depths=[40] pages=53
+  2016: depths=[10, 40] pages=52
+  2017: depths=[10] pages=52
+  2018: depths=[10] pages=52
+  2019: depths=[10] pages=52
+  2020: depths=[10] pages=53
+  2021: depths=[10] pages=52
+  2022: depths=[10] pages=52
+  2023: depths=[10] pages=52
+  2024: depths=[10, 20] pages=52
+  2025: depths=[20] pages=52
+  2026: depths=[20] pages=46
+
+pages where published depth changes:
+ page_seq  year  week       date  depth
+        1  2004     1 2004-01-03     40
+      652  2016    25 2016-06-25     10
+     1058  2024    14 2024-04-06     20
+
+entry-page depth distribution (entities):
+depth
+10    389
+20      3
+40    901
+entities with missing entry depth: 0
+
+number of entities by entry year:
+year
+2004     53
+2005     59
+2006     70
+2007     74
+2008     68
+2009     74
+2010     57
+2011     65
+2012     71
+2013     71
+2014     79
+2015    106
+2016     87
+2017     73
+2018     61
+2019     57
+2020     57
+2021     46
+2022     40
+2023     22
+2025      2
+2026      1

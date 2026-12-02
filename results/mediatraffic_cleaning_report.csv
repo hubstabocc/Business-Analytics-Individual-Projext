@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_affected,reason
+units_converted,32840,32840,28640,dotted-thousands -> int; 2004-2005 left null because source has no figures
+weeks_on_chart_imputed_new,32840,32840,7916,"is_new == 1 means first chart week, so weeks_on_chart = 1"
+weeks_on_chart_recovered_wek,32840,32840,7,Eminem Curtain Call rows: trailing 'wek NN' (typo) parsed as weeks on chart 13-19
+manual_split,32840,32840,1,"'Harry Styles . Fine Line' -> artist='Harry Styles', album='Fine Line'"
+manual_split,32840,32840,1,"'Billie Eilish -Happier Than Ever' -> artist='Billie Eilish', album='Happier Than Ever'"
+unresolved_anomalies_retained,32840,32840,35,not matched or 2004-2005; left as-is and flagged unresolved_anomaly

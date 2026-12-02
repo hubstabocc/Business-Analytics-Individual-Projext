@@ -1,0 +1,1294 @@
+rule,rv_artist,rv_album,mt_artist,mt_album,chart_weeks
+exact,Blur,The Ballad of Darren,Blur,The Ballad Of Darren,1
+exact,Lil Uzi Vert,Pink Tape,Lil Uzi Vert,Pink Tape,2
+exact,Young Thug,Business Is Business,Young Thug,Business Is Business,1
+exact,Gunna,a Gift & a Curse,Gunna,A Gift & A Curse,2
+exact,Queens of the Stone Age,In Times New Roman...,Queens Of The Stone Age,In Times New Roman...,1
+exact,Foo Fighters,But Here We Are,Foo Fighters,But Here We Are,1
+exact,Lil Durk,Almost Healed,Lil Durk,Almost Healed,2
+exact,Lewis Capaldi,Broken by Desire to Be Heavenly Sent,Lewis Capaldi,Broken By Desire To Be Heavenly Sent,1
+symbol,Ed Sheeran,-,Ed Sheeran,Subtract,4
+exact,The National,First Two Pages of Frankenstein,The National,First Two Pages Of Frankenstein,1
+exact,Metallica,72 Seasons,Metallica,72 Seasons,2
+exact,Boygenius,The Record,Boygenius,The Record,1
+exact,Depeche Mode,Memento Mori,Depeche Mode,Memento Mori,2
+exact,U2,Songs of Surrender,U2,Songs Of Surrender,1
+exact,Miley Cyrus,Endless Summer Vacation,Miley Cyrus,Endless Summer Vacation,2
+exact,Kali Uchis,Red Moon in Venus,Kali Uchis,Red Moon In Venus,1
+exact,Morgan Wallen,One Thing at a Time,Morgan Wallen,One Thing At A Time,74
+exact,Gorillaz,Cracker Island,Gorillaz,Cracker Island,1
+exact,Paramore,This Is Why,Paramore,This Is Why,1
+exact,Måneskin,Rush!,Måneskin,Rush!,1
+exact,Shania Twain,Queen of Me,Shania Twain,Queen Of Me,1
+exact,Sam Smith,Gloria,Sam Smith,Gloria,1
+exact,Keyshia Cole,The Way It Is,Keyshia Cole,The Way It Is,2
+exact,SZA,SOS,SZA,SOS,81
+exact,Metro Boomin,Heroes & Villains,Metro Boomin,Heroes & Villains,20
+exact,Bruce Springsteen,Only the Strong Survive,Bruce Springsteen,Only The Strong Survive,1
+exact,Taylor Swift,Midnights,Taylor Swift,Midnights,79
+exact,Arctic Monkeys,The Car,Arctic Monkeys,The Car,1
+exact,Red Hot Chili Peppers,Return of the Dream Canteen,Red Hot Chili Peppers,Return Of The Dream Canteen,1
+exact,The 1975,Being Funny in a Foreign Language,The 1975,Being Funny In A Foreign Language,1
+exact,Djo,Decide,Djo,Decide,2
+exact,BLACKPINK,Born Pink,Blackpink,Born Pink,4
+exact,Nav,Demons Protected by Angels,NAV,Demons Protected By Angels,1
+exact,DJ Khaled,God Did,DJ Khaled,God Did,2
+exact,Muse,Will of the People,Muse,Will Of The People,1
+exact,Rod Wave,Beautiful Mind,Rod Wave,Beautiful Mind,2
+exact,Lady Gaga,ARTPOP,Lady GaGa,Artpop,14
+exact,Girls’ Generation,FOREVER 1,Girls' Generation,Forever 1,1
+exact,YoungBoy Never Broke Again,The Last Slimeto,YoungBoy Never Broke Again,The Last Slimeto,1
+exact,Beyoncé,Renaissance,Beyoncé,Renaissance,16
+exact,Lizzo,Special,Lizzo,Special,1
+exact,Steve Lacy,Gemini Rights,Steve Lacy,Gemini Rights,1
+exact,Brent Faiyaz,Wasteland,Brent Faiyaz,Wasteland,1
+exact,Tatsuro Yamashita,Softly,Tatsuro Yamashita,Softly,1
+exact,Madonna,Finally Enough Love,Madonna,Finally Enough Love,1
+exact,Drake,"Honestly, Nevermind",Drake,"Honestly, Nevermind",8
+exact,Post Malone,Twelve Carat Toothache,Post Malone,Twelve Carat Toothache,5
+exact,Kendrick Lamar,Mr. Morale & The Big Steppers,Kendrick Lamar,Mr.Morale & The Big Steppers,8
+exact,Kelly Clarkson,Breakaway,Kelly Clarkson,Breakaway,92
+exact,Bad Bunny,Un Verano Sin Ti,Bad Bunny,Un Verano Sin Ti,120
+exact,Jack Harlow,Come Home the Kids Miss You,Jack Harlow,Come Home The Kids Miss You,3
+exact,Arcade Fire,WE,Arcade Fire,We,1
+exact,Future,I Never Liked You,Future,I Never Liked You,8
+exact,Camila Cabello,Familia,Camila Cabello,Familia,1
+exact,Wet Leg,Wet Leg,Wet Leg,Wet Leg,1
+exact,Jack White,Fear of the Dawn,Jack White,Fear Of The Dawn,1
+exact,Red Velvet,The ReVe Festival 2022 - Feel My Rhythm,Red Velvet,The ReVe Festival 2022 ~ Feel My Rhythm,1
+exact,Machine Gun Kelly,mainstream sellout,Machine Gun Kelly,Mainstream Sellout,2
+exact,Red Hot Chili Peppers,Unlimited Love,Red Hot Chili Peppers,Unlimited Love,3
+exact,Charli XCX,Crash,Charli XCX,Crash,1
+exact,Lil Durk,7220,Lil Durk,7220,4
+exact,Stromae,Multitude,Stromae,Multitude,1
+exact,John Legend,Get Lifted,John Legend,Get Lifted,18
+exact,Tears for Fears,The Tipping Point,Tears For Fears,The Tipping Point,1
+exact,Stevie Wonder,A Time to Love,Stevie Wonder,A Time To Love,4
+exact,YoungBoy Never Broke Again,Colors,YoungBoy Never Broke Again,Colors,1
+exact,Gunna,DS4Ever,Gunna,DS4Ever,8
+exact,The Weeknd,Dawn FM,The Weeknd,Dawn FM,9
+exact,Juice WRLD,Fighting Demons,Juice WRLD,Fighting Demons,4
+exact,Adele,30,Adele,30,16
+exact,Summer Walker,Still Over It,Summer Walker,Still Over It,2
+exact,ABBA,Voyage,Abba,Voyage,8
+symbol,Ed Sheeran,=,Ed Sheeran,Equals,25
+exact,Lana Del Rey,Blue Banisters,Lana Del Rey,Blue Banisters,1
+exact,Young Thug,Punk,Young Thug,Punk,1
+suffix,The Beatles,Let It Be (Super Deluxe),Beatles,Let It Be,6
+exact,Coldplay,Music of the Spheres,Coldplay,Music Of The Spheres,3
+exact,Don Toliver,Life of a DON,Don Toliver,Life Of A Don,1
+exact,Sam Fender,Seventeen Going Under,Sam Fender,Seventeen Going Under,1
+exact,Meek Mill,Expensive Pain,Meek Mill,Expensive Pain,1
+exact,YoungBoy Never Broke Again,"Sincerely, Kentrell",YoungBoy Never Broke Again,"Sincerely, Kentrell",1
+exact,Lil Nas X,Montero,Lil Nas X,Montero,6
+exact,Baby Keem,The Melodic Blue,Baby Keem,The Melodic Blue,1
+exact,Kacey Musgraves,star-crossed,Kacey Musgraves,Star-Crossed,1
+exact,Imagine Dragons,Mercury – Act 1,Imagine Dragons,Mercury - Act 1,1
+exact,Drake,Certified Lover Boy,Drake,Certified Lover Boy,20
+exact,Iron Maiden,Senjutsu,Iron Maiden,Senjutsu,2
+exact,Kanye West,Donda,Kanye West,Donda,6
+exact,Corinne Bailey Rae,Corinne Bailey Rae,Corinne Bailey Rae,Corinne Bailey Rae,37
+exact,Lorde,Solar Power,Lorde,Solar Power,1
+exact,Red Velvet,Queendom,Red Velvet,Queendom,1
+exact,The Killers,Pressure Machine,Killers,Pressure Machine,1
+exact,Prince,Welcome 2 America,Prince,Welcome 2 America,1
+exact,Billie Eilish,Happier Than Ever,Billie Eilish,Happier Than Ever,10
+exact,Diddy - Dirty Money,Last Train to Paris,Diddy Dirty Money,Last Train To Paris,1
+exact,Pop Smoke,Faith,Pop Smoke,Faith,2
+exact,John Mayer,Sob Rock,John Mayer,Sob Rock,1
+exact,"Tyler, the Creator",Call Me If You Get Lost,"Tyler, The Creator",Call Me If You Get Lost,4
+exact,Doja Cat,Planet Her,Doja Cat,Planet Her,37
+exact,TWICE,Taste of Love,Twice,Taste Of Love,3
+exact,Polo G,Hall of Fame,Polo G,Hall Of Fame,6
+exact,Migos,Culture III,Migos,Culture III,2
+exact,Maroon 5,Jordi,Maroon 5,Jordi,1
+exact,Olivia Rodrigo,SOUR,Olivia Rodrigo,Sour,85
+exact,J. Cole,The Off-Season,J.Cole,The Off-Season,4
+exact,DJ Khaled,Khaled Khaled,DJ Khaled,Khaled Khaled,2
+exact,The Black Keys,Delta Kream,The Black Keys,Delta Kream,1
+exact,Itzy,Guess Who,Itzy,Guess Who,2
+exact,London Grammar,Californian Soil,London Grammar,Californian Soil,1
+exact,Justin Bieber,Justice,Justin Bieber,Justice,16
+exact,Lana Del Rey,Chemtrails Over the Country Club,Lana Del Rey,Chemtrails Over The Country Club,1
+exact,Kings of Leon,When You See Yourself,Kings Of Leon,When You See Yourself,1
+exact,Katy Perry,Teenage Dream,Katy Perry,Teenage Dream,98
+exact,Pooh Shiesty,Shiesty Season,Pooh Shiesty,Shiesty Season,1
+exact,Foo Fighters,Medicine at Midnight,Foo Fighters,Medicine At Midnight,2
+exact,Morgan Wallen,Dangerous: The Double Album,Morgan Wallen,Dangerous: The Double Album,52
+exact,Playboi Carti,Whole Lotta Red,Playboi Carti,Whole Lotta Red,1
+exact,Paul McCartney,McCartney III,Paul McCartney,McCartney III,1
+exact,Kid Cudi,Man on the Moon III: The Chosen,Kid Cudi,Man On The Moon III: The Chosen,1
+exact,Taylor Swift,Evermore,Taylor Swift,Evermore,12
+exact,Shawn Mendes,Wonder,Shawn Mendes,Wonder,1
+exact,Bad Bunny,El Último Tour del Mundo,Bad Bunny,El Último Tour Del Mundo,1
+exact,Miley Cyrus,Plastic Hearts,Miley Cyrus,Plastic Hearts,1
+exact,Megan Thee Stallion,Good News,Megan Thee Stallion,Good News,1
+exact,Usher,Confessions,Usher,Confessions,58
+exact,Kylie Minogue,DISCO,Kylie Minogue,Disco,1
+exact,Trippie Redd,Pegasus,Trippie Redd,Pegasus,1
+exact,Sam Smith,Love Goes,Sam Smith,Love Goes,1
+exact,Ariana Grande,Positions,Ariana Grande,Positions,16
+exact,Bruce Springsteen,Letter to You,Bruce Springsteen,Letter To You,2
+suffix,Prince,Sign o’ the Times (Super Deluxe),Prince,Sign O' The Times,1
+exact,Deftones,Ohms,Deftones,Ohms,1
+exact,Machine Gun Kelly,Tickets to My Downfall,Machine Gun Kelly,Tickets To My Downfall,3
+exact,Adele,21,Adele,21,154
+exact,Big Sean,Detroit 2,Big Sean,Detroit 2,1
+exact,Katy Perry,Smile,Katy Perry,Smile,1
+exact,Miranda Lambert,Crazy Ex-Girlfriend,Miranda Lambert,Crazy Ex-Girlfriend,1
+exact,The Killers,Imploding the Mirage,The Killers,Imploding The Mirage,1
+exact,Glass Animals,Dreamland,Glass Animals,Dreamland,1
+exact,Taylor Swift,Folklore,Taylor Swift,Folklore,38
+exact,The Chicks,Gaslighter,The Chicks,Gaslighter,1
+exact,Juice WRLD,Legends Never Die,Juice WRLD,Legends Never Die,21
+exact,Pop Smoke,Shoot for the Stars Aim for the Moon,Pop Smoke,"Shoot For The Stars, Aim For The Moon",42
+exact,Haim,Women in Music Pt. III,Haim,Women In Music Pt.III,1
+exact,Neil Young,Homegrown,Neil Young,Homegrown,1
+exact,Bob Dylan,Rough and Rowdy Ways,Bob Dylan,Rough And Rowdy Ways,2
+exact,Lady Gaga,Chromatica,Lady GaGa,Chromatica,7
+exact,Gunna,WUNNA,Gunna,Wunna,3
+exact,Future,High Off Life,Future,High Off Life,2
+exact,The 1975,Notes on a Conditional Form,The 1975,Notes On A Conditional Form,1
+exact,Polo G,The Goat,Polo G,The Goat,2
+exact,Nav,Good Intentions,Nav,Good Intentions,1
+exact,Drake,Dark Lane Demo Tapes,Drake,Dark Lane Demo Tapes,6
+exact,YoungBoy Never Broke Again,38 Baby 2,YoungBoy Never Broke Again,38 Baby 2,1
+exact,DaBaby,Blame It on Baby,DaBaby,Blame It On Baby,6
+exact,Fiona Apple,Fetch the Bolt Cutters,Fiona Apple,Fetch The Bolt Cutters,1
+exact,Joni Mitchell,Shine,Joni Mitchell,Shine,1
+exact,The Strokes,The New Abnormal,The Strokes,The New Abnormal,1
+exact,Rod Wave,Pray 4 Love,Rod Wave,Pray 4 Love,2
+exact,Paris Hilton,Paris,Paris Hilton,Paris,4
+exact,PARTYNEXTDOOR,PARTYMOBILE,PartyNextDoor,Partymobile,1
+exact,Pearl Jam,Gigaton,Pearl Jam,Gigaton,1
+exact,Dua Lipa,Future Nostalgia,Dua Lipa,Future Nostalgia,41
+exact,The Weeknd,After Hours,The Weeknd,After Hours,29
+exact,Niall Horan,Heartbreak Weather,Niall Horan,Heartbreak Weather,1
+exact,Jhené Aiko,CHILOMBO,Jhené Aiko,Chilombo,1
+exact,Lil Uzi Vert,Eternal Atake,Lil Uzi Vert,Eternal Atake,9
+exact,Bad Bunny,YHLQMDLG,Bad Bunny,YHLQMDLG,3
+exact,Lil Baby,My Turn,Lil Baby,My Turn,18
+exact,Ozzy Osbourne,Ordinary Man,Ozzy Osbourne,Ordinary Man,1
+exact,Justin Bieber,Changes,Justin Bieber,Changes,7
+exact,Tame Impala,The Slow Rush,Tame Impala,The Slow Rush,1
+exact,Louis Tomlinson,Walls,Louis Tomlinson,Walls,1
+exact,Lil Wayne,Funeral,Lil Wayne,Funeral,1
+exact,Pet Shop Boys,Hotspot,Pet Shop Boys,Hotspot,1
+exact,Eminem,Music to Be Murdered By,Eminem,Music To Be Murdered By,9
+exact,Halsey,Manic,Halsey,Manic,4
+exact,Mac Miller,Circles,Mac Miller,Circles,2
+exact,Selena Gomez,Rare,Selena Gomez,Rare,3
+exact,Camila Cabello,Romance,Camila Cabello,Romance,2
+exact,Harry Styles,Fine Line,Harry Styles,Fine Line,38
+exact,Roddy Ricch,Please Excuse Me For Being Antisocial,Roddy Ricch,Please Excuse Me For Being Antisocial,14
+exact,My Chemical Romance,Three Cheers for Sweet Revenge,My Chemical Romance,Three Cheers For Sweet Revenge,1
+exact,Prince,1999,Prince,1999,4
+exact,Tory Lanez,Chixtape 5,Tory Lanez,Chixtape 5,1
+exact,Coldplay,Everyday Life,Coldplay,Everyday Life,6
+exact,Kanye West,Jesus Is King,Kanye West,Jesus Is King,3
+exact,Rex Orange County,Pony,Rex Orange County,Pony,1
+exact,Babymetal,Metal Galaxy,Babymetal,Metal Galaxy,1
+exact,Summer Walker,Over It,Summer Walker,Over It,5
+exact,DaBaby,KIRK,DaBaby,Kirk,4
+exact,ABBA,Gold: Greatest Hits,Abba,Gold (Greatest Hits),28
+exact,Blink-182,NINE,Blink-182,Nine,1
+exact,Liam Gallagher,Why Me? Why Not.,Liam Gallagher,Why Me? Why Not.,1
+exact,Sam Fender,Hypersonic Missiles,Sam Fender,Hypersonic Missiles,1
+exact,Lil Tecca,We Love You Tecca,Lil Tecca,We Love You Tecca,3
+exact,Tool,Fear Inoculum,Tool,Fear Inoculum,2
+exact,Lana Del Rey,Norman Fucking Rockwell!,Lana Del Rey,Norman Fucking Rockwell!!,3
+exact,Taylor Swift,Lover,Taylor Swift,Lover,69
+exact,Sean Paul,Dutty Rock,Sean Paul,Dutty Rock,8
+exact,BROCKHAMPTON,GINGER,Brockhampton,Ginger,1
+exact,Young Thug,So Much Fun,Young Thug,So Much Fun,4
+exact,Taylor Swift,Red,Taylor Swift,Red,34
+exact,Taylor Swift,Speak Now,Taylor Swift,Speak Now,23
+exact,Taylor Swift,Fearless,Taylor Swift,Fearless,77
+exact,Taylor Swift,1989,Taylor Swift,1989,79
+exact,Taylor Swift,Taylor Swift,Taylor Swift,Taylor Swift,39
+exact,Rick Ross,Port of Miami 2,Rick Ross,Port Of Miami 2,1
+exact,Slipknot,We Are Not Your Kind,Slipknot,We Are Not Your Kind,3
+exact,Trippie Redd,!,Trippie Redd,!,1
+exact,Buckingham Nicks,Buckingham Nicks,Buckingham Nicks,Buckingham Nicks,1
+exact,NF,The Search,NF,The Search,3
+exact,Drake,Care Package,Drake,Care Package,2
+exact,Lil Durk,Love Songs 4 the Streets 2,Lil Durk,Love Songs 4 The Streets 2,1
+exact,Chance the Rapper,The Big Day,Chance The Rapper,The Big Day,1
+exact,Ed Sheeran,No.6 Collaborations Project,Ed Sheeran,No.6 Collaborations Project,21
+exact,The Raconteurs,Help Us Stranger,The Raconteurs,Help Us Stranger,1
+exact,Madonna,Madame X,Madonna,Madame X,2
+exact,AC/DC,Back in Black,AC/DC,Back In Black,1
+exact,Bruce Springsteen,Western Stars,Bruce Springsteen,Western Stars,4
+exact,Jonas Brothers,Happiness Begins,Jonas Brothers,Happiness Begins,3
+exact,Avicii,TIM,Avicii,Tim,2
+exact,Miley Cyrus,She Is Coming EP,Miley Cyrus,She Is Coming EP,1
+exact,DJ Khaled,Father of Asahd,DJ Khaled,Father Of Asahd,3
+exact,"Tyler, the Creator",Igor,"Tyler, The Creator",Igor,2
+exact,The National,I Am Easy to Find,The National,I Am Easy To Find,1
+exact,Vampire Weekend,Father of the Bride,Vampire Weekend,Father Of The Bride,1
+exact,Schoolboy Q,CrasH Talk,Schoolboy Q,Crash Talk,1
+exact,Lizzo,Cuz I Love You,Lizzo,Cuz I Love You,4
+exact,Beyoncé,Homecoming: The Live Album,Beyoncé,Homecoming: The Live Album,1
+exact,Anderson .Paak,Ventura,Anderson .Paak,Ventura,1
+exact,Khalid,Free Spirit,Khalid,Free Spirit,7
+exact,Janet Jackson,Damita Jo,Janet Jackson,Damita Jo,6
+exact,Billie Eilish,"When We All Fall Asleep, Where Do We Go?",Billie Eilish,"When We All Fall Asleep, Where Do We Go?",55
+exact,Rich the Kid,The World Is Yours 2,Rich The Kid,The World Is Yours 2,1
+exact,Nav,Bad Habits,NAV,Bad Habits,1
+exact,Juice WRLD,Death Race for Love,Juice WRLD,Death Race For Love,5
+exact,Dido,Still on My Mind,Dido,Still On My Mind,1
+exact,Hozier,"Wasteland, Baby!",Hozier,"Wasteland, Baby!",1
+exact,Lil Pump,Harverd Dropout,Lil Pump,Harverd Dropout,1
+exact,Offset,Father of 4,Offset,Father Of 4,1
+exact,Gunna,Drip or Drown 2,Gunna,Drip Or Drown 2,1
+exact,Avril Lavigne,Head Above Water,Avril Lavigne,Head Above Water,1
+exact,Ariana Grande,"thank u, next",Ariana Grande,"Thank U, Next",15
+exact,Future,Future Hndrxx Presents: The WIZRD,Future,Future Hndrxx Presents: The Wizrd,2
+exact,Maggie Rogers,Heard It in a Past Life,Maggie Rogers,Heard It In A Past Life,1
+exact,A Boogie Wit Da Hoodie,Hoodie SZN,A Boogie Wit Da Hoodie,Hoodie SZN,8
+exact,21 Savage,I Am > I Was,21 Savage,I Am > I Was,5
+exact,Bruce Springsteen,Springsteen on Broadway,Bruce Springsteen,Springsteen On Broadway,1
+exact,XXXTentacion,Skins,XXXTentacion,Skins,1
+exact,Meek Mill,Championships,Meek Mill,Championships,3
+exact,6ix9ine,DUMMY BOY,6ix9ine,Dummy Boy,2
+exact,The 1975,A Brief Inquiry Into Online Relationships,The 1975,A Brief Inquiry Into Online Relationships,1
+exact,Mumford & Sons,Delta,Mumford & Sons,Delta,1
+exact,Trippie Redd,A Love Letter to You 3,Trippie Redd,A Love Letter To You 3,1
+exact,Muse,Simulation Theory,Muse,Simulation Theory,2
+exact,Imagine Dragons,Origins,Imagine Dragons,Origins,4
+exact,Metro Boomin,Not All Heroes Wear Capes,Metro Boomin,Not All Heroes Wear Capes,2
+exact,Tory Lanez,LoVE me NOw,Tory Lanez,LoVE Me NOw?,1
+exact,Joji,BALLADS 1,Joji,Ballads 1,1
+exact,Greta Van Fleet,Anthem of the Peaceful Army,Greta Van Fleet,Anthem Of The Peaceful Army,1
+exact,Quavo,QUAVO HUNCHO,Quavo,Quavo Huncho,1
+exact,Ella Mai,Ella Mai,Ella Mai,Ella Mai,1
+exact,Eric Church,Desperate Man,Eric Church,Desperate Man,1
+exact,Kevin Gates,Luca Brasi 3,Kevin Gates,Luca Brasi 3,1
+exact,Lil Wayne,Tha Carter V,Lil Wayne,Tha Carter V,5
+exact,BROCKHAMPTON,iridescence,BrockHampton,Iridescence,1
+exact,Prince,Piano & a Microphone 1983,Prince,Piano & A Microphone 1983,1
+exact,Paul McCartney,Egypt Station,Paul McCartney,Egypt Station,2
+exact,Eminem,Kamikaze,Eminem,Kamikaze,8
+exact,Ariana Grande,Sweetener,Ariana Grande,Sweetener,8
+exact,Nicki Minaj,Queen,Nicki Minaj,Queen,4
+exact,Travis Scott,Astroworld,Travis Scott,Astroworld,16
+exact,YG,Stay Dangerous,YG,Stay Dangerous,1
+exact,Mac Miller,Swimming,Mac Miller,Swimming,2
+exact,Wiz Khalifa,Rolling Papers 2,Wiz Khalifa,Rolling Papers 2,1
+exact,Drake,Scorpion,Drake,Scorpion,25
+exact,Gorillaz,The Now Now,Gorillaz,The Now Now,1
+exact,Nas,Nasir,Nas,Nasir,1
+exact,Christina Aguilera,Liberation,Christina Aguilera,Liberation,1
+exact,Dave Matthews Band,Come Tomorrow,Dave Matthews Band,Come Tomorrow,1
+exact,Ghost,Prequelle,Ghost,Prequelle,1
+exact,Kanye West,ye,Kanye West,Ye,2
+exact,Snow Patrol,Wildness,Snow Patrol,Wildness,1
+exact,Juice WRLD,Goodbye & Good Riddance,Juice WRLD,"Goodbye, Good Riddance",1
+exact,Shawn Mendes,Shawn Mendes,Shawn Mendes,Shawn Mendes,5
+exact,A$AP Rocky,Testing,A$AP Rocky,Testing,1
+exact,Pusha T,Daytona,Pusha T,Daytona,1
+exact,Lil Baby,Harder Than Ever,Lil Baby,Harder Than Ever,1
+exact,Playboi Carti,Die Lit,Playboi Carti,Die Lit,1
+exact,Arctic Monkeys,Tranquility Base Hotel & Casino,Arctic Monkeys,Tranquility Base Hotel + Casino,2
+exact,Leon Bridges,Good Thing,Leon Bridges,Good Thing,1
+exact,Post Malone,Beerbongs & Bentleys,Post Malone,Beerbongs & Bentleys,35
+exact,Janelle Monáe,Dirty Computer,Janelle Monáe,Dirty Computer,1
+exact,J. Cole,KOD,J.Cole,KOD,5
+exact,John Prine,The Tree of Forgiveness,John Prine,The Tree Of Forgiveness,1
+exact,Cardi B,Invasion of Privacy,Cardi B,Invasion Of Privacy,12
+exact,Rich the Kid,The World Is Yours,Rich The Kid,The World Is Yours,1
+exact,Kylie Minogue,Golden,Kylie Minogue,Golden,1
+exact,The Weeknd,"My Dear Melancholy,",The Weeknd,"My Dear Melancholy,",5
+exact,Jack White,Boarding House Reach,Jack White,Boarding House Reach,1
+exact,Logic,Bobby Tarantino II,Logic,Bobby Tarantino II,2
+exact,David Byrne,American Utopia,David Byrne,American Utopia,1
+exact,Lil Yachty,Lil Boat 2,Lil Yachty,Lil Boat 2,1
+exact,Nipsey Hussle,Victory Lap,Nipsey Hussle,Victory Lap,4
+exact,Justin Timberlake,Man of the Woods,Justin Timberlake,Man Of The Woods,5
+exact,Migos,Culture II,Migos,Culture II,8
+exact,Camila Cabello,Camila,Camila Cabello,Camila,7
+exact,G-Eazy,The Beautiful & Damned,G-Eazy,The Beautiful & Damned,2
+exact,Eminem,Revival,Eminem,Revival,9
+exact,U2,Songs of Experience,U2,Songs Of Experience,5
+exact,Morrissey,Low in High School,Morrissey,Low In High School,1
+exact,Taylor Swift,Reputation,Taylor Swift,Reputation,11
+exact,Maroon 5,Red Pill Blues,Maroon 5,Red Pill Blues,3
+exact,Sam Smith,The Thrill of It All,Sam Smith,The Thrill Of It All,12
+exact,Gucci Mane,Mr. Davis,Gucci Mane,Mr. Davis,1
+exact,Beck,Colors,Beck,Colors,1
+exact,Marilyn Manson,Heaven Upside Down,Marilyn Manson,Heaven Upside Down,1
+exact,Tom Petty,Wildflowers,Tom Petty,Wildflowers,1
+exact,Liam Gallagher,As You Were,Liam Gallagher,As You Were,1
+exact,A Boogie Wit Da Hoodie,The Bigger Artist,A Boogie Wit Da Hoodie,The Bigger Artist,1
+exact,Demi Lovato,Tell Me You Love Me,Demi Lovato,Tell Me You Love Me,2
+exact,Shania Twain,Now,Shania Twain,Now,1
+exact,Miley Cyrus,Younger Now,Miley Cyrus,Younger Now,1
+exact,Van Morrison,Roll With the Punches,Van Morrison,Roll With The Punches,1
+exact,Macklemore,Gemini,Macklemore,Gemini,1
+exact,The Killers,Wonderful Wonderful,The Killers,Wonderful Wonderful,1
+exact,Prophets of Rage,Prophets of Rage,Prophets Of Rage,Prophets Of Rage,1
+exact,Foo Fighters,Concrete and Gold,Foo Fighters,Concrete And Gold,3
+exact,Odesza,A Moment Apart,Odesza,A Moment Apart,1
+exact,The National,Sleep Well Beast,The National,Sleep Well Beast,1
+exact,Fifth Harmony,Fifth Harmony,Fifth Harmony,Fifth Harmony,1
+exact,LCD Soundsystem,American Dream,LCD Soundsystem,American Dream,1
+exact,XXXTentacion,17,XXXTentacion,17,7
+exact,Lil Uzi Vert,Luv Is Rage 2,Lil Uzi Vert,Luv Is Rage 2,5
+exact,Kodak Black,Project Baby 2,Kodak Black,Project Baby 2,1
+exact,Queens of the Stone Age,Villains,Queens Of The Stone Age,Villains,2
+exact,The War on Drugs,A Deeper Understanding,The War On Drugs,A Deeper Understanding,1
+exact,Brand New,Science Fiction,Brand New,Science Fiction,1
+exact,Madonna,Ray of Light,Madonna,Ray Of Light,1
+exact,Arcade Fire,Everything Now,Arcade Fire,Everything Now,2
+exact,Lana Del Rey,Lust for Life,Lana Del Rey,Lust For Life,4
+exact,"Tyler, the Creator",Flower Boy,"Tyler, The Creator",Flower Boy,1
+exact,French Montana,Jungle Rules,French Montana,Jungle Rules,1
+exact,Coldplay,Kaleidoscope EP,Coldplay,Kaleidoscope EP,1
+exact,Guns N’ Roses,Appetite for Destruction,Guns n' Roses,Appetite For Destruction,1
+exact,DJ Khaled,Grateful,DJ Khaled,Grateful,8
+exact,Haim,Something to Tell You,Haim,Something To Tell You,1
+exact,Jay-Z,4:44,Jay-Z,4:44,2
+exact,Radiohead,OK Computer OKNOTOK 1997 2017,Radiohead,OK Computer (OKNOTOK 1997 2017),1
+exact,Lorde,Melodrama,Lorde,Melodrama,2
+exact,2 Chainz,Pretty Girls Like Trap Music,2 Chainz,Pretty Girls Like Trap Music,2
+exact,Fleet Foxes,Crack-Up,Fleet Foxes,Crack Up,1
+exact,Katy Perry,Witness,Katy Perry,Witness,2
+exact,SZA,CTRL,SZA,Ctrl,1
+exact,Halsey,hopeless fountain kingdom,Halsey,Hopeless Fountain Kingdom,1
+exact,alt-J,RELAXER,Alt-J,Relaxer,1
+exact,Bryson Tiller,True to Self,Bryson Tiller,True To Self,1
+exact,Roger Waters,Is This the Life We Really Want?,Roger Waters,Is This The Life We Really Want?,2
+exact,Harry Styles,Harry Styles,Harry Styles,Harry Styles,5
+exact,Paramore,After Laughter,Paramore,After Laughter,1
+exact,Logic,Everybody,Logic,Everybody,1
+exact,Mary J. Blige,Strength of a Woman,Mary J.Blige,Strength Of A Woman,1
+exact,Gorillaz,Humanz,Gorillaz,Humanz,2
+exact,John Mayer,The Search for Everything,John Mayer,The Search For Everything,1
+exact,Kendrick Lamar,DAMN.,Kendrick Lamar,Damn.,24
+exact,The Chainsmokers,Memories...Do Not Open,The Chainsmokers,Memories...Do Not Open,4
+exact,Joey Bada$$,All-Amerikkkan Bada$$,Joey Bada$$,All-Amerikkkan Bada$$,1
+exact,Father John Misty,Pure Comedy,Father John Misty,Pure Comedy,1
+exact,Jamiroquai,Automaton,Jamiroquai,Automaton,1
+exact,Mastodon,Emperor of Sand,Mastodon,Emperor Of Sand,1
+exact,Rick Ross,Rather You Than Me,Rick Ross,Rather You Than Me,1
+exact,Drake,More Life,Drake,More Life,14
+exact,Depeche Mode,Spirit,Depeche Mode,Spirit,2
+symbol,Ed Sheeran,÷,Ed Sheeran,Divide,73
+exact,Future,HNDRXX,Future,Hndrxx,1
+exact,Future,FUTURE,Future,Future,1
+exact,Ryan Adams,Prisoner,Ryan Adams,Prisoner,1
+exact,Big Sean,I Decided.,Big Sean,I Decided,2
+exact,Elbow,Little Fictions,Elbow,Little Fictions,1
+exact,Migos,Culture,Migos,Culture,3
+exact,Kehlani,SweetSexySavage,Kehlani,SweetSexySavage,1
+exact,The xx,I See You,The XX,I See You,2
+exact,Post Malone,Stoney,Post Malone,Stoney,13
+exact,J. Cole,4 Your Eyez Only,J.Cole,4 Your Eyez Only,1
+exact,Various Artists,The Hamilton Mixtape,Various Artists,The Hamilton Mixtape,1
+exact,The Rolling Stones,Blue & Lonesome,Rolling Stones,Blue & Lonesome,8
+exact,Childish Gambino,"“Awaken, My Love!”",Childish Gambino,"Awaken, My Love!",1
+exact,Miranda Lambert,The Weight of These Wings,Miranda Lambert,The Weight Of These Wings,1
+exact,Bruno Mars,24K Magic,Bruno Mars,24k Magic,28
+exact,The Weeknd,Starboy,The Weeknd,Starboy,37
+exact,Metallica,Hardwired...to Self-Destruct,Metallica,Hardwired...To Self-Destruct,10
+exact,Emeli Sandé,Long Live the Angels,Emeli Sandé,Long Live The Angels,1
+exact,Alicia Keys,HERE,Alicia Keys,Here,1
+exact,Jeezy,Trap or Die 3,Jeezy,Trap Or Die 3,1
+exact,Lady Gaga,Joanne,Lady GaGa,Joanne,5
+exact,Leonard Cohen,You Want It Darker,Leonard Cohen,You Want It Darker,7
+exact,Kings of Leon,WALLS,Kings Of Leon,Walls,2
+exact,Norah Jones,Day Breaks,Norah Jones,Day Breaks,2
+exact,Green Day,Revolution Radio,Green Day,Revolution Radio,2
+exact,Opeth,Sorceress,Opeth,Sorceress,1
+exact,Solange,A Seat at the Table,Solange,A Seat At The Table,1
+exact,Bon Iver,"22, A Million",Bon Iver,"22, A Million",1
+exact,Bruce Springsteen,Chapter and Verse,Bruce Springsteen,Chapter And Verse,2
+exact,Usher,Hard II Love,Usher,Hard II Love,1
+exact,Nick Cave & the Bad Seeds,Skeleton Tree,Nick Cave & The Bad Seeds,Skeleton Tree,2
+exact,Jack White,Acoustic Recordings 1998-2016,Jack White,Acoustic Recordings: 1998-2016,1
+exact,Wilco,Schmilco,Wilco,Schmilco,1
+exact,Travis Scott,Birds in the Trap Sing McKnight,Travis Scott,Birds In The Trap Sing McKnight,1
+exact,Tory Lanez,I Told You,Tory Lanez,I Told You,1
+exact,DJ Snake,Encore,DJ Snake,Encore,1
+exact,Michael Jackson,Dangerous,Michael Jackson,Dangerous,11
+exact,DJ Khaled,Major Key,DJ Khaled,Major Key,1
+exact,Schoolboy Q,Blank Face LP,ScHoolboy Q,Blank Face LP,1
+exact,Blink-182,California,Blink 182,California,3
+exact,The Avett Brothers,True Sadness,The Avett Brothers,True Sadness,1
+exact,Red Hot Chili Peppers,The Getaway,Red Hot Chili Peppers,The Getaway,10
+exact,Nick Jonas,Last Year Was Complicated,Nick Jonas,Last Year Was Complicated,1
+exact,Paul Simon,Stranger to Stranger,Paul Simon,Stranger To Stranger,2
+exact,The Kills,Ash & Ice,The Kills,Ash & Ice,1
+exact,Fifth Harmony,7/27,Fifth Harmony,7/27,2
+exact,Flume,Skin,Flume,Skin,2
+exact,Ariana Grande,Dangerous Woman,Ariana Grande,Dangerous Woman,4
+exact,Bob Dylan,Fallen Angels,Bob Dylan,Fallen Angels,3
+exact,Richard Ashcroft,These People,Richard Ashcroft,These People,1
+exact,Skepta,Konnichiwa,Skepta,Konnichiwa,1
+exact,Corinne Bailey Rae,The Heart Speaks in Whispers,Corinne Bailey Rae,The Heart Speaks In Whispers,1
+exact,Jean-Michel Jarre,Electronica 2: The Heart of Noise,Jean Michel Jarre,Electronica 2: The Heart Of Noise,1
+exact,Radiohead,A Moon Shaped Pool,Radiohead,A Moon Shaped Pool,10
+exact,Gregory Porter,Take Me to the Alley,Gregory Porter,Take Me To The Alley,3
+exact,James Blake,The Colour in Anything,James Blake,The Colour In Anything,1
+exact,ANOHNI,HOPELESSNESS,Anohni,Hopelessness,1
+exact,Drake,VIEWS,Drake,Views,17
+exact,Prince,Purple Rain,Prince,Purple Rain,9
+exact,Beyoncé,Lemonade,Beyoncé,Lemonade,18
+exact,A$AP Ferg,Always Strive and Prosper,A$AP Ferg,Always Strive And Prosper,1
+exact,Sturgill Simpson,A Sailor's Guide to Earth,Sturgill Simpson,A Sailor's Guide To Earth,2
+exact,PJ Harvey,The Hope Six Demolition Project,PJ Harvey,The Hope Six Demolition Project,2
+exact,Deftones,Gore,Deftones,Gore,3
+exact,M83,Junk,M83,Junk,1
+exact,K. Michelle,More Issues Than Vogue,K. Michelle,More Issues Than Vogue,1
+exact,Twenty88,Twenty88,Twenty88,Twenty88,1
+exact,The Last Shadow Puppets,Everything You've Come to Expect,Last Shadow Puppets,Everything You've Come To Expect,3
+exact,Pet Shop Boys,Super,Pet Shop Boys,Super,2
+exact,Weezer,Weezer (White Album),Weezer,Weezer (White Album),2
+exact,Young Thug,Slime Season 3,Young Thug,Slime Season 3,1
+exact,Zayn,Mind of Mine,Zayn,Mind Of Mine,8
+exact,Gwen Stefani,This Is What the Truth Feels Like,Gwen Stefani,This Is What The Truth Feels Like,3
+exact,Jeff Buckley,You and I,Jeff Buckley,You And I,1
+exact,Flatbush Zombies,3001: A Laced Odyssey,Flatbush Zombies,3001: A Laced Odyssey,1
+exact,Underworld,"Barbara Barbara, we face a shining future",Underworld,Barbara Barbara We Face A Shining Future,1
+exact,Iggy Pop,Post Pop Depression,Iggy Pop,Post Pop Depression,3
+exact,Kendrick Lamar,untitled unmastered.,Kendrick Lamar,Untitled / Unmastered,4
+exact,Loretta Lynn,Full Circle,Loretta Lynn,Full Circle,1
+exact,Michael Jackson,Off the Wall,Michael Jackson,Off The Wall,13
+exact,Yo Gotti,The Art of Hustle,Yo Gotti,The Art Of Hustle,1
+exact,Jack Garratt,Phase,Jack Garratt,Phase,1
+exact,Kanye West,The Life of Pablo,Kanye West,The Life Of Pablo,2
+exact,Wiz Khalifa,Khalifa,Wiz Khalifa,Khalifa,1
+exact,Future,EVOL,Future,Evol,2
+exact,Kevin Gates,Islah,Kevin Gates,Islah,4
+exact,Charlie Puth,Nine Track Mind,Charlie Puth,Nine Track Mind,11
+exact,Lucinda Williams,The Ghosts of Highway 20,Lucinda Williams,The Ghosts Of Highway 20,1
+exact,Rihanna,ANTI,Rihanna,Anti,19
+exact,Sia,This Is Acting,Sia,This Is Acting,19
+exact,Bloc Party,Hymns,Bloc Party,Hymns,1
+exact,Suede,Night Thoughts,Suede,Night Thoughts,1
+exact,Daughter,Not to Disappear,Daughter,Not To Disappear,1
+exact,Savages,Adore Life,Savages,Adore Life,1
+exact,Prince,HITNRUN Phase Two,Prince,HITnRUN: Phase Two,2
+exact,David Bowie,Blackstar,David Bowie,Blackstar,16
+exact,G-Eazy,When It's Dark Out,G-Eazy,When It's Dark Out,4
+exact,Rick Ross,Black Market,Rick Ross,Black Market,1
+exact,Coldplay,A Head Full of Dreams,Coldplay,A Head Full Of Dreams,33
+exact,Jadakiss,Top 5 Dead or Alive,Jadakiss,Top 5 Dead Or Alive,1
+exact,Erykah Badu,But You Caint Use My Phone,Erykah Badu,But You Caint Use My Phone,1
+exact,Adele,25,Adele,25,48
+exact,Enya,Dark Sky Island,Enya,Dark Sky Island,11
+exact,Jeezy,Church in These Streets,Jeezy,Church In These Streets,2
+exact,f(x),4 Walls,F(x),4 Walls,1
+exact,Logic,The Incredible True Story,Logic,The Incredible True Story,1
+exact,Justin Bieber,Purpose,Justin Bieber,Purpose,32
+exact,Alessia Cara,Know It All,Alessia Cara,Know-It-All,2
+exact,Ty Dolla $ign,Free TC,Ty Dolla $ign,Free TC,1
+exact,Ellie Goulding,Delirium,Ellie Goulding,Delirium,15
+exact,Jean-Michel Jarre,Electronica 1: The Time Machine,Jean Michel Jarre,Electronica 1: The Time Machine,2
+exact,Joanna Newsom,Divers,Joanna Newsom,Divers,1
+exact,The Game,The Documentary 2,The Game,The Documentary 2,3
+exact,Clutch,Psychic Warfare,Clutch,Psychic Warfare,1
+exact,Mac Miller,GO:OD AM,Mac Miller,Go:od Am,1
+exact,Janet Jackson,Unbreakable,Janet Jackson,Unbreakable,5
+exact,Fetty Wap,Fetty Wap,Fetty Wap,Fetty Wap,7
+exact,The Dead Weather,Dodge and Burn,The Dead Weather,Dodge And Burn,1
+exact,Chvrches,Every Open Eye,Chvrches,Every Open Eye,3
+exact,Ryan Adams,1989,Ryan Adams,1989,2
+exact,Disclosure,Caracal,Disclosure,Caracal,3
+exact,New Order,Music Complete,New Order,Music Complete,3
+exact,The Arcs,"Yours, Dreamily",The Arcs,"Yours, Dreamily",1
+exact,Lana Del Rey,Honeymoon,Lana Del Rey,Honeymoon,8
+exact,Travis Scott,Rodeo,Travis Scott,Rodeo,2
+exact,Slayer,Repentless,Slayer,Repentless,5
+exact,Prince,HITNRUN Phase One,Prince,HITnRUN: Phase One,3
+exact,Beirut,No No No,Beirut,No No No,1
+exact,Chinx,Welcome to JFK,Chinx,Welcome To JFK,1
+exact,The Libertines,Anthems for Doomed Youth,Libertines,Anthems For Doomed Youth,1
+exact,Halsey,Badlands,Halsey,Badlands,7
+exact,Foals,What Went Down,Foals,What Went Down,3
+exact,The Weeknd,Beauty Behind the Madness,The Weeknd,Beauty Behind The Madness,34
+exact,Ghost,Meliora,Ghost,Meliora,3
+exact,Beach House,Depression Cherry,Beach House,Depression Cherry,2
+exact,Dr. Dre,Compton,Dr. Dre,Compton,8
+exact,Jill Scott,Woman,Jill Scott,Woman,4
+exact,Mac DeMarco,Another One,Mac DeMarco,Another One,1
+exact,Lianne La Havas,Blood,Lianne La Havas,Blood,2
+exact,Lamb of God,VII: Sturm und Drang,Lamb Of God,VII: Sturm Und Drang,3
+exact,Years & Years,Communion,Years & Years,Communion,8
+exact,Ratatat,Magnifique,Ratatat,Magnifique,1
+exact,Jason Isbell,Something More Than Free,Jason Isbell,Something More Than Free,2
+exact,Tame Impala,Currents,Tame Impala,Currents,7
+exact,Meek Mill,Dreams Worth More Than Money,Meek Mill,Dreams Worth More Than Money,4
+exact,Miguel,Wildheart,Miguel,Wildheart,1
+exact,Wolf Alice,My Love Is Cool,Wolf Alice,My Love Is Cool,1
+exact,Kacey Musgraves,Pageant Material,Kacey Musgraves,Pageant Material,2
+exact,Leon Bridges,Coming Home,Leon Bridges,Coming Home,2
+exact,Nate Ruess,Grand Romantic,Nate Ruess,Grand Romantic,1
+exact,The Rolling Stones,Sticky Fingers,Rolling Stones,Sticky Fingers,5
+exact,Giorgio Moroder,Déjà Vu,Giorgio Moroder,Deja Vu,1
+exact,Namie Amuro,_genic,Namie Amuro,_Genic,2
+exact,Boosie Badazz,Touch Down 2 Cause Hell,Boosie BadAzz,Touch Down 2 Cause Hell,2
+exact,Jason Derulo,Everything Is 4,Jason DeRulo,Everything Is 4,4
+exact,Muse,Drones,Muse,Drones,14
+exact,Major Lazer,Peace Is the Mission,Major Lazer,Peace Is The Mission,2
+exact,Jamie xx,In Colour,Jamie XX,In Colour,4
+exact,The Vaccines,English Graffiti,Vaccines,English Graffiti,1
+exact,A$AP Rocky,At.Long.Last.A$AP,A$ap Rocky,At.Long.Last.A$ap,5
+exact,Zedd,True Colors,Zedd,True Colors,2
+exact,Brandon Flowers,The Desired Effect,Brandon Flowers,The Desired Effect,2
+exact,Hot Chip,Why Make Sense?,Hot Chip,Why Make Sense?,1
+exact,Faith No More,Sol Invictus,Faith No More,Sol Invictus,4
+exact,Snoop Dogg,Bush,Snoop Dogg,Bush,2
+exact,Ciara,Jackie,Ciara,Jackie,1
+exact,Mumford & Sons,Wilder Mind,Mumford & Sons,Wilder Mind,19
+exact,My Morning Jacket,The Waterfall,My Morning Jacket,The Waterfall,1
+exact,Yelawolf,Love Story,YelaWolf,Love Story,3
+exact,Blur,The Magic Whip,Blur,The Magic Whip,5
+exact,Alabama Shakes,Sound & Color,Alabama Shakes,Sound & Color,6
+exact,Calexico,Edge of the Sun,Calexico,Edge Of The Sun,1
+exact,Passion Pit,Kindred,Passion Pit,Kindred,1
+exact,The Wombats,Glitterbug,The Wombats,Glitterbug,1
+exact,Brian Wilson,No Pier Pressure,Brian Wilson,No Pier Pressure,1
+exact,Ludacris,Ludaversal,Ludacris,Ludaversal,2
+exact,Wale,The Album About Nothing,Wale,The Album About Nothing,2
+exact,Death Cab for Cutie,Kintsugi,Death Cab For Cutie,Kintsugi,2
+exact,The Prodigy,The Day Is My Enemy,Prodigy,The Day Is My Enemy,5
+exact,Sufjan Stevens,Carrie & Lowell,Sufjan Stevens,Carrie & Lowell,5
+exact,Laura Marling,Short Movie,Laura Marling,Short Movie,1
+exact,Action Bronson,Mr. Wonderful,Action Bronson,Mr. Wonderful,1
+exact,Earl Sweatshirt,"I Don't Like Shit, I Don't Go Outside",Earl Sweatshirt,"I Don't Like Shit, I Don't Go Outside",1
+exact,Kendrick Lamar,To Pimp a Butterfly,Kendrick Lamar,To Pimp A Butterfly,13
+exact,Modest Mouse,Strangers to Ourselves,Modest Mouse,Strangers To Ourselves,2
+exact,Madonna,Rebel Heart,Madonna,Rebel Heart,9
+exact,Purity Ring,another eternity,Purity Ring,Another Eternity,1
+exact,Big Sean,Dark Sky Paradise,Big Sean,Dark Sky Paradise,4
+exact,Drake,If You're Reading This It's Too Late,Drake,If You're Reading This It's Too Late,14
+exact,Fifth Harmony,Reflection,Fifth Harmony,Reflection,1
+exact,Ne-Yo,Non-Fiction,Ne-Yo,Non-Fiction,3
+exact,Father John Misty,"I Love You, Honeybear",Father John Misty,"I Love You, Honeybear",2
+exact,Joey Bada$$,B4.DA.$$,Joey Bada$$,B4.Da.$$,2
+exact,Bob Dylan,Shadows in the Night,Bob Dylan,Shadows In The Night,6
+exact,Jazmine Sullivan,Reality Show,Jazmine Sullivan,Reality Show,1
+exact,Björk,Vulnicura,Bjork,Vulnicura,4
+exact,Lupe Fiasco,Tetsuo & Youth,Lupe Fiasco,Tetsuo & Youth,1
+exact,Mark Ronson,Uptown Special,Mark Ronson,Uptown Special,6
+exact,Sleater-Kinney,No Cities to Love,Sleater-Kinney,No Cities To Love,1
+exact,The Decemberists,"What a Terrible World, What a Beautiful World",Decemberists,"What A Terrible World, What A Beautiful World",2
+exact,Rae Sremmurd,SremmLife,Rae Sremmurd,SremmLife,1
+exact,Nicki Minaj,The Pinkprint,Nicki Minaj,The Pinkprint,11
+exact,J. Cole,2014 Forest Hills Drive,J.Cole,2014 Forest Hills Drive,11
+exact,Mary J. Blige,The London Sessions,Mary J.Blige,The London Sessions,1
+exact,Big K.R.I.T.,Cadillactica,Big K.R.I.T.,Cadillactica,1
+exact,Wu-Tang Clan,A Better Tomorrow,Wu-Tang Clan,A Better Tomorrow,1
+exact,TV on the Radio,Seeds,TV On The Radio,Seeds,1
+exact,Pink Floyd,The Endless River,Pink Floyd,The Endless River,16
+exact,Foo Fighters,Sonic Highways,Foo Fighters,Sonic Highways,11
+exact,Neil Young,Storytone,Neil Young,Storytone,1
+exact,T.I.,Paperwork,T.I.,Paperwork,3
+exact,Tinashe,Aquarius,Tinashe,Aquarius,1
+exact,Caribou,Our Love,Caribou,Our Love,1
+exact,Flying Lotus,You're Dead!,Flying Lotus,You're Dead!,1
+exact,Weezer,Everything Will Be Alright in the End,Weezer,Everything Will Be Alright In The End,1
+exact,Tove Lo,Queen of the Clouds,Tove Lo,Queen Of The Clouds,1
+exact,Oasis,(What's the Story) Morning Glory?,Oasis,(What's The Story) Morning Glory?,2
+exact,Leonard Cohen,Popular Problems,Leonard Cohen,Popular Problems,7
+exact,alt-J,This Is All Yours,Alt-J,This Is All Yours,5
+exact,Aphex Twin,Syro,Aphex Twin,Syro,2
+exact,Royal Blood,Royal Blood,Royal Blood,Royal Blood,7
+exact,Jhené Aiko,Souled Out,Jhene Aiko,Souled Out,2
+exact,U2,Songs of Innocence,U2,Songs Of Innocence,10
+exact,Death From Above 1979,The Physical World,Death From Above 1979,The Physical World,1
+exact,Robert Plant,lullaby and... The Ceaseless Roar,Robert Plant,Lullaby And...The Ceaseless Roar,6
+exact,Banks,Goddess,Banks,Goddess,1
+exact,Interpol,El Pintor,Interpol,El Pintor,2
+exact,Jeezy,Seen It All: The Autobiography,Jeezy,Seen It All: The Autobiography,3
+exact,Wiz Khalifa,Blacc Hollywood,Wiz Khalifa,Blacc Hollywood,3
+exact,Ariana Grande,My Everything,Ariana Grande,My Everything,27
+exact,Opeth,Pale Communion,Opeth,Pale Communion,2
+exact,The New Pornographers,Brill Bruisers,The New Pornographers,Brill Bruisers,1
+exact,The Gaslight Anthem,Get Hurt,Gaslight Anthem,Get Hurt,2
+exact,FKA twigs,LP1,FKA Twigs,LP1,1
+exact,PARTYNEXTDOOR,PARTYNEXTDOOR TWO,Partynextdoor,Partynextdoor Two,1
+exact,Spoon,They Want My Soul,Spoon,They Want My Soul,1
+exact,La Roux,Trouble in Paradise,La Roux,Trouble In Paradise,1
+exact,Jungle,Jungle,Jungle,Jungle,1
+exact,Morrissey,World Peace Is None of Your Business,Morrissey,World Peace Is None Of Your Business,2
+exact,G-Eazy,These Things Happen,G-Eazy,These Things Happen,1
+exact,Ab-Soul,These Days...,AB-Soul,These Days...,1
+exact,Mastodon,Once More 'Round the Sun,Mastodon,Once More 'Round The Sun,3
+exact,Willie Nelson,Band of Brothers,Willie Nelson,Band Of Brothers,1
+exact,Sam Smith,In the Lonely Hour,Sam Smith,In The Lonely Hour,90
+exact,Mariah Carey,Me. I Am Mariah...the Elusive Chanteuse,Mariah Carey,"Me, I Am Mariah... The Elusive Chanteuse",3
+exact,Lana Del Rey,Ultraviolence,Lana Del Rey,Ultraviolence,16
+exact,First Aid Kit,Stay Gold,First Aid Kit,Stay Gold,2
+exact,Jack White,Lazaretto,Jack White,Lazaretto,10
+exact,Mac Miller,Faces,Mac Miller,Faces,1
+exact,Coldplay,Ghost Stories,Coldplay,Ghost Stories,30
+exact,Michael Jackson,Xscape,Michael Jackson,Xscape,17
+exact,Chromeo,White Women,Chromeo,White Women,1
+exact,The Black Keys,Turn Blue,Black Keys,Turn Blue,11
+exact,Atmosphere,Southsiders,Atmosphere,Southsiders,1
+exact,Lily Allen,Sheezus,Lily Allen,Sheezus,3
+exact,Lykke Li,I Never Learn,Lykke Li,I Never Learn,1
+exact,Neil Young,A Letter Home,Neil Young,A Letter Home,2
+exact,Damon Albarn,Everyday Robots,Damon Albarn,Everyday Robots,3
+exact,Future,Honest,Future,Honest,2
+exact,Chet Faker,Built on Glass,Chet Faker,Built On Glass,1
+exact,Manchester Orchestra,Cope,Manchester Orchestra,Cope,1
+exact,2NE1,Crush,2NE1,Crush,1
+exact,Johnny Cash,Out Among the Stars,Johnny Cash,Out Among The Stars,7
+exact,Skrillex,Recess,Skrillex,Recess,5
+exact,Kid Cudi,Satellite Flight: The Journey to Mother Moon,Kid Cudi,Satellite Flight: The Journey To Mother Moon,1
+exact,Elbow,The Take Off and Landing of Everything,Elbow,The Take Off And Landing Of Everything,3
+exact,Metronomy,Love Letters,Metronomy,Love Letters,1
+exact,Pharrell Williams,G I R L,Pharrell Williams,G I R L,27
+exact,Rick Ross,Mastermind,Rick Ross,Mastermind,3
+exact,Drive-By Truckers,English Oceans,Drive-By-Truckers,English Oceans,1
+exact,Schoolboy Q,Oxymoron,ScHoolboy Q,Oxymoron,3
+exact,Behemoth,The Satanist,Behemoth,The Satanist,2
+exact,Beck,Morning Phase,Beck,Morning Phase,11
+exact,St. Vincent,St. Vincent,St. Vincent,St. Vincent,1
+exact,Phantogram,Voices,Phantogram,Voices,1
+exact,Katy B,Little Red,Katy B,Little Red,1
+exact,Bombay Bicycle Club,"So Long, See You Tomorrow",Bombay Bicycle Club,"So Long, See You Tomorrow",1
+exact,Broken Bells,After the Disco,Broken Bells,After The Disco,2
+exact,Warpaint,Warpaint,Warpaint,Warpaint,1
+exact,Mogwai,Rave Tapes,Mogwai,Rave Tapes,1
+exact,Bruce Springsteen,High Hopes,Bruce Springsteen,High Hopes,9
+exact,Beyoncé,Beyoncé,Beyoncé,Beyoncé,24
+exact,Childish Gambino,Because the Internet,Childish Gambino,Because The Internet,1
+exact,R. Kelly,Black Panties,R.Kelly,Black Panties,4
+exact,Jhené Aiko,Sail Out EP,Jhene Aiko,Sail Out EP,1
+exact,The Killers,Direct Hits,The Killers,Direct Hits,4
+exact,Eminem,The Marshall Mathers LP 2,Eminem,The Marshall Mathers LP 2,27
+exact,Arcade Fire,Reflektor,Arcade Fire,Reflektor,9
+exact,Motörhead,Aftershock,Motörhead,Aftershock,2
+exact,Paul McCartney,New,Paul McCartney,New,5
+exact,Pearl Jam,Lightning Bolt,Pearl Jam,Lightning Bolt,7
+exact,Pusha T,My Name Is My Name,Pusha T.,My Name Is My Name,2
+exact,Lorde,Pure Heroine,Lorde,Pure Heroine,46
+exact,Haim,Days Are Gone,Haim,Days Are Gone,5
+exact,Chvrches,The Bones of What You Believe,Chvrches,The Bones Of What You Believe,1
+exact,Ariana Grande,Yours Truly,Ariana Grande,Yours Truly,4
+exact,Drake,Nothing Was the Same,Drake,Nothing Was The Same,17
+exact,G-Dragon,Coup d'Etat,G-Dragon,Coup D'etat,4
+exact,London Grammar,If You Wait,London Grammar,If You Wait,20
+exact,MGMT,MGMT,MGMT,MGMT,1
+exact,The 1975,The 1975,The 1975,The 1975,1
+exact,Goldfrapp,Tales of Us,Goldfrapp,Tales Of Us,1
+exact,Arctic Monkeys,AM,Arctic Monkeys,AM,51
+exact,Janelle Monáe,The Electric Lady,Janelle Monáe,The Electric Lady,2
+exact,The Weeknd,Kiss Land,The Weeknd,Kiss Land,3
+exact,Neko Case,"The Worse Things Get, the Harder I Fight...",Neko Case,"The Worse Things Get, The Harder I Fight",1
+exact,Nine Inch Nails,Hesitation Marks,Nine Inch Nails,Hesitation Marks,3
+exact,Franz Ferdinand,"Right Thoughts, Right Words, Right Action",Franz Ferdinand,"Right Thoughts, Right Words, Right Action",3
+exact,A$AP Ferg,Trap Lord,A$AP Ferg,Trap Lord,1
+exact,Earl Sweatshirt,Doris,Earl Sweatshirt,Doris,1
+exact,Rudimental,Home,Rudimental,Home,5
+exact,Kyary Pamyu Pamyu,Nanda Collection,Kyary Pamyu Pamyu,Nanda Collection,3
+exact,Pet Shop Boys,Electric,Pet Shop Boys,Electric,3
+exact,Amon Amarth,Deceiver of the Gods,Amon Amarth,Deceiver Of The Gods,2
+exact,Ciara,Ciara,Ciara,Ciara,2
+exact,Jay-Z,Magna Carta... Holy Grail,Jay-Z,Magna Carta... Holy Grail,13
+exact,Beady Eye,BE,Beady Eye,BE,1
+exact,Wale,The Gifted,Wale,The Gifted,3
+exact,Mac Miller,Watching Movies With the Sound Off,Mac Miller,Watching Movies With The Sound Off,2
+exact,Empire of the Sun,Ice on the Dune,Empire Of The Sun,Ice On The Dune,2
+exact,J. Cole,Born Sinner,J.Cole,Born Sinner,7
+exact,Kanye West,Yeezus,Kanye West,Yeezus,7
+exact,Sigur Rós,Kveikur,Sigur Rós,Kveikur,2
+exact,Black Sabbath,13,Black Sabbath,13,11
+exact,Boards of Canada,Tomorrow's Harvest,Boards Of Canada,Tomorrow's Harvest,1
+exact,French Montana,Excuse My French,French Montana,Excuse My French,1
+exact,Alice in Chains,The Devil Put Dinosaurs Here,Alice In Chains,The Devil Put Dinosaurs Here,2
+exact,Disclosure,Settle,Disclosure,Settle,3
+exact,Laura Marling,Once I Was an Eagle,Laura Marling,Once I Was An Eagle,1
+exact,Queens of the Stone Age,Like Clockwork,Queens Of The Stone Age,...Like Clockwork,9
+exact,The National,Trouble Will Find Me,The National,Trouble Will Find Me,5
+exact,Daft Punk,Random Access Memories,Daft Punk,Random Access Memories,42
+exact,Vampire Weekend,Modern Vampires of the City,Vampire Weekend,Modern Vampires Of The City,7
+exact,She & Him,Volume 3,She & Him,Volume 3,1
+exact,Kid Cudi,Indicud,Kid Cudi,Indicud,3
+exact,Snoop Lion,Reincarnated,Snoop Lion,Reincarnated,1
+exact,Phoenix,Bankrupt!,Phoenix,Bankrupt!,2
+exact,Major Lazer,Free the Universe,Major Lazer,Free The Universe,1
+exact,Yeah Yeah Yeahs,Mosquito,Yeah Yeah Yeahs,Mosquito,2
+exact,James Blake,Overgrown,James Blake,Overgrown,2
+exact,"Tyler, the Creator",Wolf,Tyler The Creator,Wolf,2
+exact,Depeche Mode,Delta Machine,Depeche Mode,Delta Machine,11
+exact,The Strokes,Comedown Machine,The Strokes,Comedown Machine,3
+exact,Justin Timberlake,The 20/20 Experience,Justin Timberlake,The 20/20 Experience,28
+exact,David Bowie,The Next Day,David Bowie,The Next Day,11
+exact,Atoms for Peace,AMOK,Atoms For Peace,Amok,3
+exact,Nick Cave & the Bad Seeds,Push the Sky Away,Nick Cave & The Bad Seeds,Push The Sky Away,5
+exact,Foals,Holy Fire,The Foals,Holy Fire,2
+exact,Fleetwood Mac,Rumours,Fleetwood Mac,Rumours,8
+exact,Local Natives,Hummingbird,Local Natives,Hummingbird,1
+exact,Yo La Tengo,Fade,Yo La Tengo,Fade,1
+exact,T.I.,Trouble Man: Heavy Is the Head,T.I.,Trouble Man: Heavy Is The Head,4
+exact,Wiz Khalifa,O.N.I.F.C.,Wiz Khalifa,O.N.I.F.C.,1
+exact,The Game,Jesus Piece,The Game,Jesus Piece,1
+exact,Alicia Keys,Girl on Fire,Alicia Keys,Girl On Fire,15
+exact,Rihanna,Unapologetic,Rihanna,Unapologetic,28
+exact,Soundgarden,King Animal,Soundgarden,King Animal,1
+exact,The Weeknd,Trilogy,The Weeknd,Trilogy,1
+exact,Meek Mill,Dreams and Nightmares,Meek Mill,Dreams And Nightmares,2
+exact,Ellie Goulding,Halcyon,Ellie Goulding,Halcyon,17
+exact,Kendrick Lamar,"good kid, m.A.A.d city",Kendrick Lamar,Good Kid M.a.a.d. City,10
+exact,Tame Impala,Lonerism,Tame Impala,Lonerism,1
+exact,Miguel,Kaleidoscope Dream,Miguel,Kaleidoscope Dream,3
+exact,Muse,The 2nd Law,Muse,The 2nd Law,20
+exact,Pet Shop Boys,Elysium,Pet Shop Boys,Elysium,1
+exact,Ben Folds Five,The Sound of The Life of The Mind,Ben Folds Five,The Sound Of The Life Of The Mind,1
+exact,Band of Horses,Mirage Rock,Band Of Horses,Mirage Rock,1
+exact,Calexico,Algiers,Calexico,Algiers,1
+exact,Grizzly Bear,Shields,Grizzly Bear,Shields,2
+exact,Bob Dylan,Tempest,Bob Dylan,Tempest,7
+exact,The Vaccines,Come of Age,The Vaccines,Come Of Age,2
+exact,The Avett Brothers,The Carpenter,The Avett Brothers,The Carpenter,2
+exact,The xx,Coexist,The XX,Coexist,7
+exact,Cat Power,Sun,Cat Power,Sun,2
+exact,Animal Collective,Centipede Hz,Animal Collective,Centipede Hz,1
+exact,2 Chainz,Based on a T.R.U. Story,2 Chainz,Based On A T.R.U. Story,5
+exact,The Darkness,Hot Cakes,The Darkness,Hot Cakes,1
+exact,Bloc Party,Four,Bloc Party,Four,2
+exact,Dead Can Dance,Anastasis,Dead Can Dance,Anastasis,1
+exact,Rick Ross,"God Forgives, I Don't",Rick Ross,"God Forgives, I Don't",6
+exact,The Gaslight Anthem,Handwritten,Gaslight Anthem,Handwritten,4
+exact,Passion Pit,Gossamer,Passion Pit,Gossamer,1
+exact,Nas,Life Is Good,Nas,Life Is Good,5
+exact,Frank Ocean,Channel Orange,Frank Ocean,Channel Orange,10
+exact,Big K.R.I.T.,Live From the Underground,Big K.R.I.T.,Live From The Underground,1
+exact,R. Kelly,Write Me Back,R.Kelly,Write Me Back,2
+exact,Richard Hawley,Standing at the Sky's Edge,Richard Hawley,Standing At The Sky's Edge,1
+exact,Gojira,L'Enfant Sauvage,Gojira,L'enfant Sauvage,1
+exact,Usher,Looking 4 Myself,Usher,Looking 4 Myself,9
+exact,The Smashing Pumpkins,Oceania,Smashing Pumpkins,Oceania,3
+exact,Metric,Synthetica,Metric,Synthetica,1
+exact,Hot Chip,In Our Heads,Hot Chip,In Our Heads,1
+exact,Curren$y,The Stoned Immaculate,Curren$Y,The Stoned Immaculate,1
+exact,Patti Smith,Banga,Patti Smith,Banga,1
+exact,Gossip,A Joyful Noise,Gossip,A Joyful Noise,2
+exact,Edward Sharpe & the Magnetic Zeros,Here,Edward Sharpe & The Magnetic Zeros,Here,1
+exact,Regina Spektor,What We Saw From the Cheap Seats,Regina Spektor,What We Saw From The Cheap Seats,3
+exact,Sigur Rós,Valtari,Sigur Rós,Valtari,2
+exact,Scissor Sisters,Magic Hour,Scissor Sisters,Magic Hour,1
+exact,Garbage,Not Your Kind of People,Garbage,Not Your Kind Of People,2
+exact,Silversun Pickups,Neck of the Woods,Silversun Pickups,Neck Of The Woods,1
+exact,Beach House,Bloom,Beach House,Bloom,2
+exact,Santigold,Master of My Make-Believe,Santigold,Master Of My Make Believe,1
+exact,Future,Pluto,Future,Pluto,1
+exact,Jack White,Blunderbuss,Jack White,Blunderbuss,9
+exact,Rufus Wainwright,Out of the Game,Rufus Wainwright,Out Of The Game,2
+exact,Alabama Shakes,Boys & Girls,Alabama Shakes,Boys & Girls,7
+exact,Nicki Minaj,Pink Friday: Roman Reloaded,Nicki Minaj,Pink Friday: Roman Reloaded,19
+exact,Paul Weller,Sonik Kicks,Paul Weller,Sonik Kicks,1
+exact,Madonna,MDNA,Madonna,Mdna,10
+exact,The Shins,Port of Morrow,The Shins,Port Of Morrow,4
+exact,Bruce Springsteen,Wrecking Ball,Bruce Springsteen,Wrecking Ball,17
+exact,Andrew Bird,Break It Yourself,Andrew Bird,Break It Yourself,1
+exact,Sleigh Bells,Reign of Terror,Sleigh Bells,Reign Of Terror,1
+exact,Air,Le Voyage Dans la Lune,Air,Le Voyage Dans La Lune,1
+exact,Mark Lanegan Band,Blues Funeral,Mark Lanegan Band,Blues Funeral,1
+exact,Leonard Cohen,Old Ideas,Leonard Cohen,Old Ideas,11
+exact,Lana Del Rey,Born to Die,Lana Del Rey,Born To Die,41
+exact,Lamb of God,Resolution,Lamb Of God,Resolution,2
+exact,Snow Patrol,Fallen Empires,Snow Patrol,Fallen Empires,9
+exact,Common,The Dreamer/The Believer,Common,"The Dreamer, The Believer",1
+exact,Amy Winehouse,Lioness: Hidden Treasures,Amy Winehouse,Lioness: Hidden Treasures,15
+exact,Mac Miller,Blue Slide Park,Mac Miller,Blue Slide Park,2
+exact,Childish Gambino,Camp,Childish Gambino,Camp,1
+exact,The Black Keys,El Camino,Black Keys,El Camino,34
+exact,Rihanna,Talk That Talk,Rihanna,Talk That Talk,37
+exact,Kate Bush,50 Words for Snow,Kate Bush,50 Words For Snow,2
+exact,R.E.M.,"Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011",R.E.M.,Part Lies Part Heart Part Truth Part Garbage 1982-2011,1
+exact,Drake,Take Care,Drake,Take Care,19
+exact,Wale,Ambition,Wale,Ambition,3
+exact,Machine Head,Unto the Locust,Machine Head,Unto The Locust,2
+exact,Coldplay,Mylo Xyloto,Coldplay,Mylo Xyloto,50
+exact,Justice,"Audio, Video, Disco",Justice,Audio Video Disco,1
+exact,Tom Waits,Bad as Me,Tom Waits,Bad As Me,3
+exact,M83,"Hurry Up, We're Dreaming",M83,"Hurry Up, We're Dreaming",1
+exact,Björk,Biophilia,Bjork,Biophilia,3
+exact,Bombay Bicycle Club,A Different Kind of Fix,Bombay Bicycle Club,A Different Kind Of Fix,1
+exact,Ryan Adams,Ashes & Fire,Ryan Adams,Ashes & Fire,2
+exact,Feist,Metals,Feist,Metals,4
+exact,J. Cole,Cole World: The Sideline Story,J.Cole,Cole World: The Sideline Story,4
+exact,Mastodon,The Hunter,Mastodon,The Hunter,1
+exact,Opeth,Heritage,Opeth,Heritage,1
+exact,Wilco,The Whole Love,Wilco,The Whole Love,3
+exact,Laura Marling,A Creature I Don't Know,Laura Marling,A Creature I Don't Know,1
+exact,Gotye,Making Mirrors,Gotye,Making Mirrors,37
+exact,Red Hot Chili Peppers,I'm With You,Red Hot Chili Peppers,I'm With You,12
+exact,Lil Wayne,Tha Carter IV,Lil Wayne,Tha Carter IV,13
+exact,Lloyd,King of Hearts,Lloyd,King Of Hearts,1
+exact,Foster the People,Torches,Foster The People,Torches,27
+exact,Beyoncé,4,Beyoncé,4,25
+exact,Bon Iver,Bon Iver,Bon Iver,Bon Iver,10
+exact,Arctic Monkeys,Suck It and See,Arctic Monkeys,Suck It And See,7
+exact,Depeche Mode,Remixes 2: 81-11,Depeche Mode,Remixes 2 ... 81-11,2
+exact,Eddie Vedder,Ukulele Songs,Eddie Vedder,Ukulele Songs,4
+exact,The Vaccines,What Did You Expect From the Vaccines?,Vaccines,What Did You Expect From The Vaccines,1
+exact,My Morning Jacket,Circuital,My Morning Jacket,Circuital,2
+exact,Kate Bush,Director's Cut,Kate Bush,Director's Cut,3
+exact,Moby,Destroyed,Moby,Destroyed,2
+exact,"Tyler, the Creator",Goblin,Tyler The Creator,Goblin,1
+exact,Fleet Foxes,Helplessness Blues,Fleet Foxes,Helplessness Blues,5
+exact,Explosions in the Sky,"Take Care, Take Care, Take Care",Explosions In The Sky,"Take Care, Take Care, Take Care",1
+exact,Paul Simon,So Beautiful or So What,Paul Simon,So Beautiful Or So What,7
+exact,Foo Fighters,Wasting Light,Foo Fighters,Wasting Light,25
+exact,TV on the Radio,Nine Types of Light,TV On The Radio,Nine Types Of Light,1
+exact,Snoop Dogg,Doggumentary,Snoop Dogg,Doggumentary,1
+exact,Wiz Khalifa,Rolling Papers,Wiz Khalifa,Rolling Papers,7
+exact,The Kills,Blood Pressures,The Kills,Blood Pressures,1
+exact,Katy B,On a Mission,Katy B,On A Mission,1
+exact,Jessie J,Who You Are,Jessie J,Who You Are,25
+exact,The Strokes,Angles,The Strokes,Angles,6
+exact,Elbow,Build a Rocket Boys!,Elbow,Build A Rocket Boys,3
+exact,Lucinda Williams,Blessed,Lucinda Williams,Blessed,1
+exact,Lupe Fiasco,Lasers,Lupe Fiasco,Lasers,4
+exact,Raekwon,Shaolin vs. Wu-Tang,Raekwon,Shaolin vs. Wu-Tang,1
+exact,R.E.M.,Collapse Into Now,R.E.M.,Collapse Into Now,6
+exact,Mogwai,"Hardcore Will Never Die, But You Will",Mogwai,"Hardcore Will Never Die, But You Will",1
+exact,PJ Harvey,Let England Shake,PJ Harvey,Let England Shake,4
+exact,Bright Eyes,The People's Key,Bright Eyes,The People's Key,1
+exact,James Blake,James Blake,James Blake,James Blake,1
+exact,Iron & Wine,Kiss Each Other Clean,Iron & Wine,Kiss Each Other Clean,2
+exact,White Lies,Ritual,White Lies,Ritual,3
+exact,The Decemberists,The King Is Dead,The Decemberists,The King Is Dead,4
+exact,R. Kelly,Love Letter,R.Kelly,Love Letter,5
+exact,Gorillaz,The Fall,Gorillaz,The Fall,2
+exact,T.I.,No Mercy,T.I.,No Mercy,2
+exact,Nicki Minaj,Pink Friday,Nicki Minaj,Pink Friday,25
+exact,Rihanna,Loud,Rihanna,Loud,55
+exact,Kanye West,My Beautiful Dark Twisted Fantasy,Kanye West,My Beautiful Dark Twisted Fantasy,14
+exact,N.E.R.D.,Nothing,N.E.R.D.,Nothing,1
+exact,Kings of Leon,Come Around Sundown,Kings Of Leon,Come Around Sundown,19
+exact,Waka Flocka Flame,Flockaveli,Waka Flocka Flame,Flockaveli,1
+exact,Bryan Ferry,Olympia,Bryan Ferry,Olympia,1
+exact,Sufjan Stevens,The Age of Adz,Sufjan Stevens,The Age Of Adz,1
+exact,Lil Wayne,I Am Not a Human Being,Lil Wayne,I Am Not A Human Being,13
+exact,Soundgarden,Telephantasm,Soundgarden,Telephantasm,1
+exact,Neil Young,Le Noise,Neil Young,Le Noise,3
+exact,Manic Street Preachers,Postcards From a Young Man,Manic Street Preachers,Postcards From A Young Man,1
+exact,Weezer,Hurley,Weezer,Hurley,1
+exact,Interpol,Interpol,Interpol,Interpol,3
+exact,Eels,Tomorrow Morning,Eels,Tomorrow Morning,1
+exact,Bun B,Trill O.G.,Bun B,Trill O.G.,1
+exact,Rick Ross,Teflon Don,Rick Ross,Teflon Don,5
+exact,Arcade Fire,The Suburbs,Arcade Fire,The Suburbs,12
+exact,The-Dream,Love King,The-Dream,Love King,2
+exact,Scissor Sisters,Night Work,Scissor Sisters,Night Work,4
+exact,The Roots,How I Got Over,The Roots,How I Got Over,2
+exact,Sia,We Are Born,Sia,We Are Born,1
+exact,Eminem,Recovery,Eminem,Recovery,41
+exact,The Chemical Brothers,Further,Chemical Brothers,Further,2
+exact,The Gaslight Anthem,American Slang,Gaslight Anthem,American Slang,2
+exact,Drake,Thank Me Later,Drake,Thank Me Later,14
+exact,The Black Keys,Brothers,Black Keys,Brothers,9
+exact,Band of Horses,Infinite Arms,Band Of Horses,Infinite Arms,3
+exact,LCD Soundsystem,This Is Happening,LCD Soundsystem,This Is Happening,2
+exact,The Dead Weather,Sea of Cowards,The Dead Weather,Sea Of Cowards,1
+exact,Paul Weller,Wake Up the Nation,Paul Weller,Wake Up The Nation,2
+exact,The National,High Violet,The National,High Violet,5
+exact,The New Pornographers,Together,New Pornographers,Together,1
+exact,Kate Nash,My Best Friend Is You,Kate Nash,My Best Friend Is You,2
+exact,Hole,Nobody's Daughter,Hole,Nobody's Daughter,1
+exact,MGMT,Congratulations,MGMT,Congratulations,4
+exact,Jónsi,Go,Jónsi,Go,2
+exact,Laura Marling,I Speak Because I Can,Laura Marling,I Speak Because I Can,1
+exact,Goldfrapp,Head First,Goldfrapp,Head First,1
+exact,Broken Bells,Broken Bells,Broken Bells,Broken Bells,3
+exact,Gorillaz,Plastic Beach,Gorillaz,Plastic Beach,12
+exact,Ellie Goulding,Lights,Ellie Goulding,Lights,2
+exact,Mumford & Sons,Sigh No More,Mumford & Sons,Sigh No More,93
+exact,Peter Gabriel,Scratch My Back,Peter Gabriel,Scratch My Back,5
+exact,Sade,Soldier of Love,Sadé,Soldier Of Love,16
+exact,Massive Attack,Heligoland,Massive Attack,Heligoland,6
+exact,Lil Wayne,Rebirth,Lil Wayne,Rebirth,7
+exact,Eels,End Times,Eels,End Times,1
+exact,Spoon,Transference,Spoon,Transference,1
+exact,Lady Gaga,The Fame Monster,Lady GaGa,The Fame (Monster),97
+exact,Vampire Weekend,Contra,Vampire Weekend,Contra,6
+exact,Young Money,We Are Young Money,Young Money,We Are Young Money,2
+exact,R. Kelly,Untitled,R.Kelly,Untitled,1
+exact,Rihanna,Rated R,Rihanna,Rated R,37
+exact,Snow Patrol,Up to Now,Snow Patrol,Up To Now,8
+exact,Them Crooked Vultures,Them Crooked Vultures,Them Crooked Vultures,Them Crooked Vultures,6
+exact,50 Cent,Before I Self Destruct,50 Cent,Before I Self Destruct,2
+exact,Slayer,World Painted Blood,Slayer,World Painted Blood,1
+exact,Weezer,Raditude,Weezer,Raditude,1
+exact,Foo Fighters,Greatest Hits,Foo Fighters,Greatest Hits,12
+exact,The Swell Season,Strict Joy,The Swell Season,Strict Joy,1
+exact,Bob Dylan,Christmas in the Heart,Bob Dylan,Christmas In The Heart,1
+exact,Madonna,Celebration,Madonna,Celebration,9
+exact,Dizzee Rascal,Tongue N' Cheek,Dizzee Rascal,Tongue'n'Cheek,1
+exact,The Flaming Lips,Embryonic,The Flaming Lips,Embryonic,1
+exact,Kid Cudi,Man on the Moon: The End of Day,Kid Cudi,Man On The Moon: The End Of Day,1
+exact,Pearl Jam,Backspacer,Pearl Jam,Backspacer,5
+exact,La Roux,La Roux,La Roux,La Roux,2
+exact,Muse,The Resistance,Muse,The Resistance,48
+exact,Jay-Z,The Blueprint 3,Jay-Z,The Blueprint 3,2
+exact,The Beatles,Abbey Road,Beatles,Abbey Road,12
+exact,The Beatles,Yellow Submarine,Beatles,Yellow Submarine,3
+exact,The Beatles,Magical Mystery Tour,Beatles,Magical Mystery Tour,7
+exact,The Beatles,Revolver,Beatles,Revolver,9
+exact,The Beatles,Rubber Soul,Beatles,Rubber Soul,8
+exact,The Beatles,Help!,Beatles,Help!,6
+exact,The Beatles,Beatles For Sale,Beatles,Beatles For Sale,5
+exact,The Beatles,A Hard Day's Night,Beatles,A Hard Day's Night,6
+exact,The Beatles,With the Beatles,Beatles,With The Beatles,6
+exact,The Beatles,Please Please Me,Beatles,Please Please Me,6
+exact,The xx,xx,The XX,XX,3
+exact,Arctic Monkeys,Humbug,Arctic Monkeys,Humbug,3
+exact,Modest Mouse,No One's First and You're Next,Modest Mouse,No One's First And You're Next,1
+exact,The Dead Weather,Horehound,The Dead Weather,Horehound,2
+exact,Maxwell,BLACKsummers'night,Maxwell,Blacksummers'night,9
+exact,Moby,Wait for Me,Moby,Wait For Me,1
+exact,The Mars Volta,Octahedron,Mars Volta,Octahedron,1
+exact,Drake,So Far Gone,Drake,So Far Gone,1
+exact,Gossip,Music For Men,Gossip,Music For Men,1
+exact,Placebo,Battle For the Sun,Placebo,Battle For The Sun,5
+exact,Mos Def,The Ecstatic,Mos Def,The Ecstatic,1
+exact,Kasabian,West Ryder Pauper Lunatic Asylum,Kasabian,West Ryder Pauper Lunatic Asylum,4
+exact,Sonic Youth,The Eternal,Sonic Youth,The Eternal,1
+exact,Eels,Hombre Lobo: 12 Songs of Desire,Eels,Hombre Lobo: 12 Songs Of Desire,1
+exact,Manic Street Preachers,Journal For Plague Lovers,Manic Street Preachers,Journal For Plague Lovers,1
+exact,Phoenix,Wolfgang Amadeus Phoenix,Phoenix,Wolfgang Amadeus Phoenix,2
+exact,UGK,UGK 4 Life,UGK,UGK 4 Life,1
+exact,Grizzly Bear,Veckatimest,Grizzly Bear,Veckatimest,1
+exact,Green Day,21st Century Breakdown,Green Day,21st Century Breakdown,17
+exact,Ciara,Fantasy Ride,Ciara,Fantasy Ride,3
+exact,Eminem,Relapse,Eminem,Relapse,21
+exact,Maximo Park,Quicken the Heart,Maximo Park,Quicken The Heart,1
+exact,Bob Dylan,Together Through Life,Bob Dylan,Together Through Life,8
+exact,Pet Shop Boys,Yes,Pet Shop Boys,Yes,4
+exact,Asher Roth,Asleep in the Bread Aisle,Asher Roth,Asleep In The Bread Aisle,2
+exact,Depeche Mode,Sounds of the Universe,Depeche Mode,Sounds Of The Universe,9
+exact,Jadakiss,The Last Kiss,Jadakiss,The Last Kiss,3
+exact,Doves,Kingdom of Rust,Doves,Kingdom Of Rust,1
+exact,Silversun Pickups,Swoon,Silversun Pickups,Swoon,1
+exact,Mastodon,Crack the Skye,Mastodon,Crack The Skye,1
+exact,Yeah Yeah Yeahs,It's Blitz!,Yeah Yeah Yeahs,It's Blitz!,3
+exact,Peter Doherty,Grace/Wastelands,Peter Doherty,Grace / Wastelands,1
+exact,White Lies,To Lose My Life...,White Lies,To Lose My Life,1
+exact,Neko Case,Middle Cyclone,Neko Case,Middle Cyclone,1
+exact,U2,No Line on the Horizon,U2,No Line On The Horizon,26
+exact,The Prodigy,Invaders Must Die,The Prodigy,Invaders Must Die,13
+exact,The Lonely Island,Incredibad,The Lonely Island,Incredibad,1
+exact,Lily Allen,"It's Not Me, It's You",Lily Allen,"It's Not Me, It's You",26
+exact,Morrissey,Years of Refusal,Morrissey,Years Of Refusal,3
+exact,Bruce Springsteen,Working on a Dream,Bruce Springsteen,Working On A Dream,10
+exact,Ludacris,Theater of the Mind,Ludacris,Theater Of The Mind,2
+exact,Animal Collective,Merriweather Post Pavilion,Animal Collective,Merriweather Post Pavilion,1
+exact,Common,Universal Mind Control,Common,Universal Mind Control,1
+exact,The Killers,Day & Age,The Killers,Day & Age,17
+exact,Guns N’ Roses,Chinese Democracy,Guns n' Roses,Chinese Democracy,11
+exact,Beyoncé,I Am... Sasha Fierce,Beyoncé,I Am... Sasha Fierce,67
+exact,Q-Tip,The Renaissance,Q-Tip,The Renaissance,1
+exact,Snow Patrol,A Hundred Million Suns,Snow Patrol,A Hundred Million Suns,4
+exact,The Cure,4:13 Dream,The Cure,4:13 Dream,2
+exact,Ben Folds,Way to Normal,Ben Folds,Way To Normal,1
+exact,Kaiser Chiefs,Off With Their Heads,Kaiser Chiefs,Off With Their Heads,2
+exact,Lucinda Williams,Little Honey,Lucinda Williams,Little Honey,1
+exact,Keane,Perfect Symmetry,Keane,Perfect Symmetry,4
+exact,Oasis,Dig Out Your Soul,Oasis,Dig Out Your Soul,6
+exact,Stereophonics,Pull the Pin,Stereophonics,Pull The Pin,1
+exact,The Streets,Everything Is Borrowed,The Streets,Everything Is Borrowed,1
+exact,T.I.,Paper Trail,T.I.,Paper Trail,22
+exact,DJ Khaled,We Global,DJ Khaled,We Global,1
+exact,TV on the Radio,Dear Science,TV On The Radio,Dear Science,1
+exact,Kings of Leon,Only By the Night,Kings Of Leon,Only By The Night,69
+exact,Metallica,Death Magnetic,Metallica,Death Magnetic,20
+exact,Motörhead,Motörizer,Motörhead,Motörizer,1
+exact,Brian Wilson,That Lucky Old Sun,Brian Wilson,That Lucky Old Sun,1
+exact,The Verve,Forth,The Verve,Forth,5
+exact,Bloc Party,Intimacy,Bloc Party,Intimacy,1
+exact,Conor Oberst,Conor Oberst,Conor Oberst,Conor Oberst,1
+exact,The Fratellis,Here We Stand,The Fratellis,Here We Stand,2
+exact,Paul Weller,22 Dreams,Paul Weller,22 Dreams,3
+exact,David Banner,The Greatest Story Ever Told,David Banner,The Greatest Story Ever Told,1
+exact,Three 6 Mafia,Last 2 Walk,Three 6 Mafia,Last 2 Walk,2
+exact,Beck,Modern Guilt,Beck,Modern Guilt,6
+exact,The Ting Tings,We Started Nothing,The Ting Tings,We Started Nothing,11
+exact,Coldplay,Viva la Vida or Death and All His Friends,Coldplay,Viva La Vida Or Death And All His Friends,51
+exact,N.E.R.D.,Seeing Sounds,N.E.R.D.,Seeing Sounds,2
+exact,Lil Wayne,Tha Carter III,Lil Wayne,Tha Carter III,20
+exact,My Morning Jacket,Evil Urges,My Morning Jacket,Evil Urges,1
+exact,Erykah Badu,New Amerykah Part One: 4th World War,Erykah Badu,New Amerykah: Part One (4th World War),3
+exact,Fleet Foxes,Fleet Foxes,Fleet Foxes,Fleet Foxes,2
+exact,Opeth,Watershed,Opeth,Watershed,1
+exact,Weezer,Weezer (Red Album),Weezer,Weezer (Red Album),5
+exact,Bun B,II Trill,Bun-B,II Trill,2
+exact,Al Green,Lay It Down,Al Green,Lay It Down,1
+exact,Nine Inch Nails,The Slip,Nine Inch Nails,The Slip,2
+exact,Death Cab for Cutie,Narrow Stairs,Death Cab For Cutie,Narrow Stairs,5
+exact,The Roots,Rising Down,The Roots,Rising Down,2
+exact,Madonna,Hard Candy,Madonna,Hard Candy,24
+exact,Portishead,Third,Portishead,Third,6
+exact,Flight of the Conchords,Flight of the Conchords,Flight Of The Conchords,Flight Of The Conchords,1
+exact,The Last Shadow Puppets,The Age of the Understatement,Last Shadow Puppets,The Age Of The Understatement,4
+exact,The Kooks,Konk,The Kooks,Konk,5
+exact,Nick Cave & the Bad Seeds,Dig!!! Lazarus Dig!!!,Nick Cave & The Bad Seeds,Dig Lazarus Dig,2
+exact,In Flames,A Sense of Purpose,In Flames,A Sense Of Purpose,1
+exact,Webbie,Savage Life 2,Webbie,Savage Life 2,1
+exact,Moby,Last Night,Moby,Last Night,4
+exact,Nine Inch Nails,Ghosts I-IV,Nine Inch Nails,Ghosts I-IV,1
+exact,The Black Keys,Attack & Release,The Black Keys,Attack & Release,1
+exact,The Raconteurs,Consolers of the Lonely,The Raconteurs,Consolers Of The Lonely,5
+exact,R.E.M.,Accelerate,R.E.M.,Accelerate,9
+exact,Rick Ross,Trilla,Rick Ross,Trilla,5
+exact,Gnarls Barkley,The Odd Couple,Gnarls Barkley,The Odd Couple,3
+exact,Snoop Dogg,Ego Trippin',Snoop Dogg,Ego Trippin',4
+exact,Goldfrapp,Seventh Tree,Goldfrapp,Seventh Tree,3
+exact,The Mars Volta,The Bedlam in Goliath,The Mars Volta,The Bedlam In Goliath,2
+exact,Hot Chip,Made in the Dark,Hot Chip,Made In The Dark,1
+exact,Vampire Weekend,Vampire Weekend,Vampire Weekend,Vampire Weekend,1
+exact,Cat Power,Jukebox,Cat Power,Jukebox,2
+exact,Kylie Minogue,X,Kylie Minogue,X,5
+exact,The Killers,Sawdust,The Killers,Sawdust,3
+exact,Amy Winehouse,Frank,Amy Winehouse,Frank,14
+exact,Led Zeppelin,Mothership,Led Zeppelin,Mothership,15
+exact,Jay-Z,American Gangster,Jay-Z,American Gangster,4
+exact,Sigur Rós,Hvarf/Heim,Sigur Ros,Hvarf / Heim,1
+exact,Hard-Fi,Once Upon a Time in the West,Hard-Fi,Once Upon A Time In The West,1
+exact,Dave Gahan,Hourglass,Dave Gahan,Hourglass,1
+exact,MGMT,Oracular Spectacular,MGMT,Oracular Spectacular,8
+exact,Twista,Adrenaline Rush 2007,Twista,Adrenaline Rush 2007,1
+exact,Neil Young,Chrome Dreams II,Neil Young,Chrome Dreams II,2
+exact,R.E.M.,Live,R.E.M.,Live,2
+exact,Radiohead,In Rainbows,Radiohead,In Rainbows,11
+exact,Bob Dylan,DYLAN,Bob Dylan,Dylan,5
+exact,Bruce Springsteen,Magic,Bruce Springsteen,Magic,16
+exact,PJ Harvey,White Chalk,PJ Harvey,White Chalk,1
+exact,Kate Nash,Made of Bricks,Kate Nash,Made Of Bricks,2
+exact,50 Cent,Curtis,50 Cent,Curtis,8
+exact,Kanye West,Graduation,Kanye West,Graduation,12
+exact,Manu Chao,La Radiolina,Manu Chao,La Radiolina,6
+exact,Swizz Beatz,One Man Band Man,Swizz Beatz,One Man Band Man,1
+exact,Talib Kweli,Eardrum,Talib Kweli,Eardrum,1
+exact,Rilo Kiley,Under the Blacklight,Rilo Kiley,Under The Blacklight,1
+exact,M.I.A.,Kala,M.I.A.,Kala,1
+exact,UGK,Underground Kingz,UGK,Underground Kingz,3
+exact,Common,Finding Forever,Common,Finding Forever,4
+exact,Crowded House,Time On Earth,Crowded House,Time On Earth,2
+exact,Prince,Planet Earth,Prince,Planet Earth,6
+exact,Editors,An End Has a Start,Editors,An End Has A Start,2
+exact,Spoon,Ga Ga Ga Ga Ga,Spoon,Ga Ga Ga Ga Ga,1
+exact,Interpol,Our Love to Admire,Interpol,Our Love To Admire,5
+exact,The Smashing Pumpkins,Zeitgeist,Smashing Pumpkins,Zeitgeist,7
+exact,T.I.,T.I. vs. T.I.P.,T.I.,T.I. vs T.I.P.,9
+exact,The Chemical Brothers,We Are the Night,Chemical Brothers,We Are The Night,5
+exact,Travis,The Boy With No Name,Travis,The Boy With No Name,3
+exact,Bryan Ferry,Dylanesque,Bryan Ferry,Dylanesque,1
+exact,DJ Khaled,We the Best,DJ Khaled,We The Best,1
+exact,Beastie Boys,The Mix-Up,Beastie Boys,The Mix-Up,1
+exact,Ryan Adams,Easy Tiger,Ryan Adams,Easy Tiger,2
+exact,The White Stripes,Icky Thump,The White Stripes,Icky Thump,11
+exact,Rihanna,Good Girl Gone Bad,Rihanna,Good Girl Gone Bad,91
+exact,Mark Ronson,Version,Mark Ronson,Version,2
+exact,Queens of the Stone Age,Era Vulgaris,Queens Of The Stone Age,Era Vulgaris,4
+exact,R. Kelly,Double Up,R.Kelly,Double Up,6
+exact,Paul McCartney,Memory Almost Full,Paul McCartney,Memory Almost Full,9
+exact,Rufus Wainwright,Release the Stars,Rufus Wainwright,Release The Stars,3
+exact,Wilco,Sky Blue Sky,Wilco,Sky Blue Sky,3
+exact,Elliott Smith,New Moon,Elliott Smith,New Moon,1
+exact,Björk,Volta,Bjork,Volta,5
+exact,Black Rebel Motorcycle Club,Baby 81,Black Rebel Motorcycle Club,Baby 81,1
+exact,Feist,The Reminder,Feist,The Reminder,5
+exact,Arctic Monkeys,Favourite Worst Nightmare,Arctic Monkeys,Favourite Worst Nightmare,9
+exact,Patti Smith,Twelve,Patti Smith,Twelve,1
+exact,The Fratellis,Costello Music,Fratellis,Costello Music,4
+exact,Klaxons,Myths of the Near Future,Klaxons,Myths Of The Near Future,1
+exact,Mika,Life in Cartoon Motion,Mika,Life In Cartoon Motion,62
+exact,Nine Inch Nails,Year Zero,Nine Inch Nails,Year Zero,6
+exact,Bright Eyes,Cassadaga,Bright Eyes,Cassadaga,3
+exact,Redman,Red Gone Wild,Redman,Red Gone Wild,1
+exact,Kings of Leon,Because of the Times,Kings Of Leon,Because Of The Times,5
+exact,Maximo Park,Our Earthly Pleasures,Maximo Park,Our Earthly Pleasures,1
+exact,Young Buck,Buck the World,Young Buck,Buck The World,2
+exact,Rich Boy,Rich Boy,Rich Boy,Rich Boy,2
+exact,Amy Winehouse,Back to Black,Amy Winehouse,Back To Black,117
+exact,Modest Mouse,We Were Dead Before the Ship Even Sank,Modest Mouse,We Were Dead Before The Ship Even Sank,3
+exact,The View,Hats Off to the Buskers,The View,Hats Off To The Buskers,2
+exact,Air,Pocket Symphony,Air,Pocket Symphony,2
+exact,Arcade Fire,Neon Bible,Arcade Fire,Neon Bible,6
+exact,Kaiser Chiefs,"Yours Truly, Angry Mob",Kaiser Chiefs,"Yours Truly, Angry Mob",9
+exact,Madonna,The Confessions Tour,Madonna,The Confessions Tour,10
+exact,Lucinda Williams,West,Lucinda Williams,West,2
+exact,Bloc Party,A Weekend in the City,Bloc Party,A Weekend In The City,4
+exact,The Shins,Wincing the Night Away,The Shins,Wincing The Night Away,4
+exact,Ciara,The Evolution,Ciara,The Evolution,5
+exact,Nas,Hip Hop Is Dead,Nas,Hip Hop Is Dead,4
+exact,Foo Fighters,Skin and Bones,Foo Fighters,Skin And Bones,1
+exact,Gwen Stefani,The Sweet Escape,Gwen Stefani,The Sweet Escape,30
+exact,Oasis,Stop the Clocks,Oasis,Stop The Clocks,9
+exact,The Beatles,Love,The Beatles,Love,15
+exact,U2,18 Singles,U2,18 Singles,19
+exact,Damien Rice,9,Damien Rice,9,2
+exact,Snoop Dogg,Tha Blue Carpet Treatment,Snoop Dogg,Tha Blue Carpet Treatment,7
+exact,Jay-Z,Kingdom Come,Jay-Z,Kingdom Come,6
+exact,The Game,Doctor's Advocate,The Game,Doctor's Advocate,3
+exact,The Who,Endless Wire,The Who,Endless Wire,1
+exact,The Killers,Sam's Town,The Killers,Sam's Town,19
+exact,Beck,The Information,Beck,The Information,3
+exact,Jet,Shine On,Jet,Shine On,2
+exact,Ludacris,Release Therapy,Ludacris,Release Therapy,6
+exact,Scissor Sisters,Ta-Dah!,Scissor Sisters,Ta-Dah,17
+exact,Justin Timberlake,FutureSex / LoveSounds,Justin Timberlake,FutureSex / LoveSounds,65
+exact,The Mars Volta,Amputechture,The Mars Volta,Amputechture,1
+exact,Beyoncé,B'Day,Beyoncé,B'Day,42
+exact,The Roots,Game Theory,The Roots,Game Theory,1
+exact,Kelis,Kelis Was Here,Kelis,Kelis Was Here,1
+exact,Bob Dylan,Modern Times,Bob Dylan,Modern Times,10
+exact,OutKast,Idlewild,Outkast,Idlewild,4
+exact,Rick Ross,Port of Miami,Rick Ross,Port Of Miami,4
+exact,Jurassic 5,Feedback,Jurassic 5,Feedback,1
+exact,Ice Cube,"Laugh Now, Cry Later",Ice Cube,"Laugh Now, Cry Later",3
+exact,Razorlight,Razorlight,Razorlight,Razorlight,3
+exact,Lily Allen,"Alright, Still",Lily Allen,Alright Still,9
+exact,Thom Yorke,The Eraser,Thom Yorke,The Eraser,7
+exact,Madonna,I'm Going to Tell You a Secret,Madonna,I'm Going To Tell You A Secret,7
+exact,Johnny Cash,American V: A Hundred Highways,Johnny Cash,American V (A Hundred Highways),8
+exact,Busta Rhymes,The Big Bang,Busta Rhymes,The Big Bang,7
+exact,Yung Joc,New Joc City,Yung Joc,New Joc City,9
+exact,Nelly Furtado,Loose,Nelly Furtado,Loose,64
+exact,Keane,Under the Iron Sea,Keane,Under The Iron Sea,13
+exact,Mobb Deep,Blood Money,Mobb Deep,Blood Money,2
+exact,Primal Scream,Riot City Blues,Primal Scream,Riot City Blues,1
+exact,Pet Shop Boys,Fundamental,Pet Shop Boys,Fundamental,2
+exact,Snow Patrol,Eyes Open,Snow Patrol,Eyes Open,45
+exact,Dirty Pretty Things,Waterloo to Anywhere,Dirty Pretty Things,Waterloo To Anywhere,1
+exact,The Raconteurs,Broken Boy Soldiers,Raconteurs,Broken Boy Soldiers,7
+exact,Paul Simon,Surprise,Paul Simon,Surprise,4
+exact,Red Hot Chili Peppers,Stadium Arcadium,Red Hot Chili Peppers,Stadium Arcadium,39
+exact,Gnarls Barkley,St. Elsewhere,Gnarls Barkley,St.Elsewhere,23
+exact,Placebo,Meds,Placebo,Meds,6
+exact,Pearl Jam,Pearl Jam,Pearl Jam,Pearl Jam,8
+exact,Tool,"10,000 Days",Tool,10.000 Days,11
+exact,Neil Young,Living With War,Neil Young,Living With War,5
+exact,Wolfmother,Wolfmother,Wolfmother,Wolfmother,1
+exact,Bruce Springsteen,We Shall Overcome: The Seeger Sessions,Bruce Springsteen,We Shall Overcome (The Seeger Sessions),13
+exact,The Streets,The Hardest Way to Make an Easy Living,The Streets,The Hardest Way To Make An Easy Living,2
+exact,T.I.,King,T.I.,King,9
+exact,Morrissey,Ringleader of the Tormentors,Morrissey,Ringleader Of The Tormentors,3
+exact,The Flaming Lips,At War With the Mystics,The Flaming Lips,At War With The Mystics,2
+exact,Ghostface Killah,Fishscale,Ghostface Killah,FishScale,1
+exact,Yeah Yeah Yeahs,Show Your Bones,Yeah Yeah Yeahs,Show Your Bones,2
+exact,Juvenile,Reality Check,Juvenile,Reality Check,2
+exact,Prince,3121,Prince,3121,6
+exact,Matisyahu,Youth,Matisyahu,Youth,2
+exact,The Kooks,Inside In/Inside Out,The Kooks,Inside In / Inside Out,2
+exact,In Flames,Come Clarity,In Flames,Come Clarity,1
+exact,Richard Ashcroft,Keys to the World,Richard Ashcroft,Keys To The World,3
+exact,Cat Power,The Greatest,Cat Power,The Greatest,1
+exact,Lil Wayne,Tha Carter II,Lil Wayne,Tha Carter II,2
+exact,The Notorious B.I.G.,Duets: The Final Chapter,The Notorious B.I.G.,Duets (The Final Chapter),9
+exact,Juelz Santana,What the Game's Been Missing!,Juelz Santana,What The Game's Been Missing!,1
+exact,Eminem,Curtain Call: The Hits,Eminem,Curtain Call (The Hits),19
+exact,Chamillionaire,The Sound of Revenge,Chamillionaire,The Sound Of Revenge,1
+exact,Panic! at the Disco,A Fever You Can't Sweat Out,Panic! At The Disco,A Fever You Can't Sweat Out,19
+exact,The Darkness,One Way Ticket to Hell...and Back,Darkness,One Way Ticket To Hell...And Back,2
+exact,Morcheeba,The Antidote,Morcheeba,The Antidote,1
+exact,Lil’ Kim,The Naked Truth,Lil' Kim,The Naked Truth,1
+exact,Neil Diamond,12 Songs,Neil Diamond,12 Songs,3
+exact,Bruce Springsteen,Born to Run: 30th Anniversary Edition,Bruce Springsteen,Born To Run (30th Anniversary Edition),1
+exact,Green Day,Bullet in a Bible,Green Day,Bullet In A Bible,11
+exact,Madonna,Confessions on a Dance Floor,Madonna,Confessions On A Dance Floor,37
+exact,Kate Bush,Aerial,Kate Bush,Aerial,5
+exact,Bun B,Trill,Bun-B,Trill,1
+exact,Three 6 Mafia,Most Known Unknown,Three 6 Mafia,Most Known Unknown,1
+exact,Depeche Mode,Playing the Angel,Depeche Mode,Playing The Angel,11
+exact,Neil Young,Prairie Wind,Neil Young,Prairie Wind,5
+exact,Sigur Rós,Takk,Sigur Ros,Takk,2
+exact,Hard-Fi,Stars of CCTV,Hard-Fi,Stars Of CCTV,2
+exact,Black Rebel Motorcycle Club,Howl,Black Rebel Motorcycle Club,Howl,1
+exact,Goldfrapp,Supernature,Goldfrapp,Supernature,2
+exact,Death Cab for Cutie,Plans,Death Cab For Cutie,Plans,1
+exact,Kanye West,Late Registration,Kanye West,Late Registration,22
+exact,Editors,The Back Room,Editors,The Back Room,1
+exact,Slim Thug,Already Platinum,Slim Thug,Already Platinum,2
+exact,Röyksopp,The Understanding,Röyksopp,The Understanding,1
+exact,Ying Yang Twins,U.S.A. (United State of Atlanta),Ying Yang Twins,U.S.A.: United State Of Atlanta,5
+exact,Missy Elliott,The Cookbook,Missy Elliott,The Cookbook,8
+exact,Foo Fighters,In Your Honor,Foo Fighters,In Your Honor,14
+exact,Young Gunz,Brothers From Another,Young Gunz,Brothers From Another,1
+exact,Coldplay,X&Y,Coldplay,X&Y,49
+exact,Memphis Bleek,534,Memphis Bleek,534,1
+exact,The White Stripes,Get Behind Me Satan,The White Stripes,Get Behind Me Satan,14
+exact,Oasis,Don't Believe the Truth,Oasis,Don't Believe The Truth,10
+exact,Common,Be,Common,Be,5
+exact,Audioslave,Out of Exile,Audioslave,Out Of Exile,12
+exact,Mike Jones,Who Is Mike Jones?,Mike Jones,Who Is Mike Jones?,6
+exact,Gorillaz,Demon Days,Gorillaz,Demon Days,42
+exact,Amerie,Touch,Amerie,Touch,3
+exact,Nine Inch Nails,With Teeth,Nine Inch Nails,With Teeth,6
+exact,Weezer,Make Believe,Weezer,Make Believe,6
+exact,The Bravery,The Bravery,The Bravery,The Bravery,1
+exact,Beanie Sigel,The B.Coming,Beanie Sigel,The B.Coming,2
+exact,Garbage,Bleed Like Me,Garbage,Bleed Like Me,6
+exact,Stereophonics,Language. Sex. Violence. Other?,Stereophonics,Language Sex Violence Other,4
+exact,New Order,Waiting for the Sirens' Call,New Order,Waiting For The Sirens' Call,4
+exact,Beck,Guero,Beck,Guero,8
+exact,Basement Jaxx,The Singles,Basement Jaxx,The Singles,3
+exact,Queens of the Stone Age,Lullabies to Paralyze,Queens Of The Stone Age,Lullabies To Paralyze,7
+exact,Moby,Hotel,Moby,Hotel,12
+exact,Kaiser Chiefs,Employment,Kaiser Chiefs,Employment,4
+exact,Daft Punk,Human After All,Daft Punk,Human After All,4
+exact,50 Cent,The Massacre,50 Cent,The Massacre,33
+exact,Doves,Some Cities,Doves,Some Cities,1
+exact,The Mars Volta,Frances the Mute,The Mars Volta,Frances The Mute,3
+exact,Bloc Party,Silent Alarm,Bloc Party,Silent Alarm,2
+exact,Athlete,Tourist,Athlete,Tourist,1
+exact,The Chemical Brothers,Push the Button,Chemical Brothers,Push The Button,8
+exact,The Game,The Documentary,The Game,The Documentary,20
+exact,Embrace,Out of Nothing,Embrace,Out Of Nothing,1
+exact,Nas,Street's Disciple,Nas,Street's Disciple,1
+exact,Kings of Leon,Aha Shake Heartbreak,Kings Of Leon,Aha Shake Heartbreak,1
+exact,Neil Young,Greatest Hits,Neil Young,Greatest Hits,1
+exact,The Finn Brothers,Everyone Is Here,Finn Brothers,Everyone Is Here,1
+exact,Gwen Stefani,Love Angel Music Baby,Gwen Stefani,"Love, Angel, Music, Baby",48
+exact,Nirvana,With the Lights Out,Nirvana,With The Lights Out,2
+exact,U2,How to Dismantle an Atomic Bomb,U2,How To Dismantle An Atomic Bomb,41
+exact,Snoop Dogg,R&G (Rhythm & Gangsta): The Masterpiece,Snoop Dogg,R&G (Rhythm & Gangsta): The Masterpiece,22
+exact,Pearl Jam,Rearviewmirror (Greatest Hits 1991-2003),Pearl Jam,Rearviewmirror (Greatest Hits 1991-2003),3
+exact,Eminem,Encore,Eminem,Encore,27
+exact,Depeche Mode,Remixes 81-04,Depeche Mode,Remixes 81-04,3
+exact,Leonard Cohen,Dear Heather,Leonard Cohen,Dear Heather,2
+exact,Jimmy Eat World,Futures,Jimmy Eat World,Futures,1
+exact,Mos Def,The New Danger,Mos Def,The New Danger,2
+exact,Elliott Smith,From a Basement on the Hill,Elliott Smith,From A Basement On The Hill,1
+exact,Fatboy Slim,Palookaville,Fatboy Slim,Palookaville,1
+exact,R.E.M.,Around the Sun,R.E.M.,Around The Sun,6
+exact,Tom Waits,Real Gone,Tom Waits,Real Gone,3
+exact,Talib Kweli,The Beautiful Struggle,Talib Kweli,The Beautiful Struggle,1
+exact,Brian Wilson,Smile,Brian Wilson,Smile,4
+exact,Interpol,Antics,Interpol,Antics,2
+exact,Green Day,American Idiot,Green Day,American Idiot,73
+exact,Shyne,Godfather Buried Alive,Shyne,Godfather...Buried Alive,2
+exact,Björk,Medulla,Bjork,Medulla,6
+exact,The Prodigy,"Always Outnumbered, Never Outgunned",Prodigy,"Always Outnumbered, Never Outgunned",5
+exact,Keane,Hopes and Fears,Keane,Hopes And Fears,63
+exact,The Hives,Tyrannosaurus Hives,The Hives,Tyrannosaurus Hives,4
+exact,The Killers,Hot Fuss,The Killers,Hot Fuss,40
+exact,Wilco,A Ghost Is Born,Wilco,A Ghost Is Born,2
+exact,Beastie Boys,To the 5 Boroughs,Beastie Boys,To The 5 Boroughs,9
+exact,PJ Harvey,Uh Huh Her,PJ Harvey,Uh Huh Her,3
+exact,Morrissey,You Are the Quarry,Morrissey,You Are The Quarry,5
+exact,The Streets,A Grand Don't Come for Free,The Streets,A Grand Don't Come For Free,8
+exact,Ghostface,The Pretty Toney Album,Ghostface,The Pretty Toney Album,1
+exact,Prince,Musicology,Prince,Musicology,21
+exact,Beastie Boys,Licensed to Ill,Beastie Boys,Licensed To Ill,1
+exact,Young Gunz,Tough Luv,Young Gunz,Tough Luv,2
+exact,N.E.R.D.,Fly or Die,N.E.R.D.,Fly Or Die,7
+exact,Scissor Sisters,Scissor Sisters,Scissor Sisters,Scissor Sisters,6
+exact,Franz Ferdinand,Franz Ferdinand,Franz Ferdinand,Franz Ferdinand,34
+exact,Kanye West,The College Dropout,Kanye West,The College Dropout,28
+exact,Twista,Kamikaze,Twista,Kamikaze,10
+exact,Air,Talkie Walkie,Air,Talkie Walkie,6
+exact,The Beatles,Let It Be... Naked,Beatles,Let It Be...Naked,5
+exact,Jay-Z,The Black Album,Jay-Z,The Black Album,6
+exact,Jet,Get Born,Jet,Get Born,15
+exact,The Darkness,Permission to Land,Darkness,Permission To Land,16
+exact,OutKast,Speakerboxxx/The Love Below,Outkast,Speakerboxxx / The Love Below,32
+exact,Coldplay,A Rush of Blood to the Head,Coldplay,A Rush Of Blood To The Head,8

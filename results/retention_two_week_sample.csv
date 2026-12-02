@@ -1,0 +1,3 @@
+cohort,n,rating_mean,rating_sd,rating_median,share_low,share_medium,share_high,share_top40,initial_units_median,note
+two_week_601,601,6.6399,1.5589,6.8,0.2479,0.5158,0.2363,0.7338,160000.0,two consecutive weeks of positive consumption
+four_week_338,338,6.7231,1.6126,6.8,0.2426,0.5,0.2574,0.7485,260000.0,four consecutive weeks of positive consumption

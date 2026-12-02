@@ -1,0 +1,13 @@
+week,contrast,estimate,std_error,ci95_low,ci95_high,p_value,pct_change,pct_ci_low,pct_ci_high,mean_log_retention_week,share_of_mean_decline,description
+2,low_minus_medium,0.149355,0.109893,-0.066808,0.365519,0.175026,16.1086,-6.4625,44.1262,-0.689116,0.2167,low vs medium: extra log consumption change vs week 1
+2,high_minus_medium,-0.123587,0.068786,-0.258891,0.011717,0.073281,-11.6255,-22.8093,1.1786,-0.689116,0.1793,high vs medium: extra log consumption change vs week 1
+2,high_minus_low,-0.272943,0.103415,-0.476363,-0.069522,0.008694,-23.8864,-37.8962,-6.716,-0.689116,0.3961,high vs low: extra log consumption change vs week 1
+2,curvature_low_plus_high,0.025768,0.151398,-0.272037,0.323573,0.864954,2.6103,-23.8174,38.2057,-0.689116,0.0374,"quadratic contrast (low + high): positive = both extremes above medium (U-shape), negative = both below (inverted U), zero = linear in the score ordering"
+3,low_minus_medium,0.086207,0.098051,-0.106663,0.279076,0.379919,9.0032,-10.1171,32.1908,-1.023505,0.0842,low vs medium: extra log consumption change vs week 1
+3,high_minus_medium,-0.179409,0.070859,-0.318791,-0.040027,0.011798,-16.4236,-27.2973,-3.9237,-1.023505,0.1753,high vs medium: extra log consumption change vs week 1
+3,high_minus_low,-0.265616,0.094434,-0.45137,-0.079862,0.0052,-23.3266,-36.3245,-7.6756,-1.023505,0.2595,high vs low: extra log consumption change vs week 1
+3,curvature_low_plus_high,-0.093203,0.142662,-0.373823,0.187417,0.514001,-8.8991,-31.1901,20.6131,-1.023505,0.0911,"quadratic contrast (low + high): positive = both extremes above medium (U-shape), negative = both below (inverted U), zero = linear in the score ordering"
+4,low_minus_medium,0.063494,0.096891,-0.127093,0.254081,0.512711,6.5553,-11.9348,28.9276,-1.233854,0.0515,low vs medium: extra log consumption change vs week 1
+4,high_minus_medium,-0.158255,0.076187,-0.308116,-0.008394,0.03854,-14.6368,-26.517,-0.8359,-1.233854,0.1283,high vs medium: extra log consumption change vs week 1
+4,high_minus_low,-0.221749,0.094451,-0.407538,-0.035961,0.019465,-19.8884,-33.4714,-3.5322,-1.233854,0.1797,high vs low: extra log consumption change vs week 1
+4,curvature_low_plus_high,-0.094761,0.146504,-0.382938,0.193416,0.518192,-9.041,-31.8145,21.3388,-1.233854,0.0768,"quadratic contrast (low + high): positive = both extremes above medium (U-shape), negative = both below (inverted U), zero = linear in the score ordering"

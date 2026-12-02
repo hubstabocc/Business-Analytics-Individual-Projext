@@ -1,0 +1,4 @@
+term,panel_term,panel_estimate,panel_se,panel_p,album_estimate,album_se,album_p,estimate_difference,se_ratio_panel_over_album,note
+rating,rating_w4,-0.039635,0.019593,0.043871,-0.039635,0.016949,0.019953,-2.3e-07,1.156,point estimates identical by construction: the panel week-4 equation is this album-level regression
+lns1,lns1_w4,-0.446391,0.070001,5.95e-10,-0.446391,0.060555,1.34e-12,-1e-07,1.156,point estimates identical by construction: the panel week-4 equation is this album-level regression
+top10,top10_w4,0.208708,0.061696,0.000802,0.208708,0.053371,0.000112,4.8e-07,1.156,point estimates identical by construction: the panel week-4 equation is this album-level regression

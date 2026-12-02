@@ -1,0 +1,12 @@
+block,terms,df,wald_chi2,p_value
+score_category_x_week_all,1*low_w2; 1*low_w3; 1*low_w4; 1*high_w2; 1*high_w3; 1*high_w4,6,13.1689,0.040432
+linear_component_all_weeks,1*high_w2 + -1*low_w2; 1*high_w3 + -1*low_w3; 1*high_w4 + -1*low_w4,3,8.6926,0.03367
+curvature_all_weeks,1*high_w2 + 1*low_w2; 1*high_w3 + 1*low_w3; 1*high_w4 + 1*low_w4,3,4.2451,0.236181
+score_category_x_week2,1*low_w2; 1*high_w2,2,8.4282,0.014786
+score_category_x_week3,1*low_w3; 1*high_w3,2,10.8526,0.004399
+score_category_x_week4,1*low_w4; 1*high_w4,2,7.1997,0.027328
+low_x_week_all,1*low_w2; 1*low_w3; 1*low_w4,3,3.664,0.30011
+high_x_week_all,1*high_w2; 1*high_w3; 1*high_w4,3,7.899,0.048146
+era_x_week,1*top10_w2; 1*top10_w3; 1*top10_w4,3,13.3998,0.003847
+lns1_x_week,1*lns1_w2; 1*lns1_w3; 1*lns1_w4,3,48.3555,1.79e-10
+week_main,1*w2; 1*w3; 1*w4,3,499.8629,5.11e-108

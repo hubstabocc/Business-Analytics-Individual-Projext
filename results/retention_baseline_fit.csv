@@ -1,0 +1,3 @@
+model,n_obs,n_albums,n_parameters,residual_df,r2_levels,r2_within,r2_within_adj,rmse_within_log,sigma_levels,log_likelihood,aic,bic,cov_type,small_sample_correction,inference_df
+saturated_week,1352,338,350,1002,0.912211,0.569513,0.565655,0.48431,0.306093,-115.296,930.592,2753.861,album-cluster CR1,1.352304,337
+linear_trend,1352,338,342,1010,0.882538,0.507943,,0.516248,0.352659,-312.132,1308.264,3089.859,album-cluster CR1,1.341593,337

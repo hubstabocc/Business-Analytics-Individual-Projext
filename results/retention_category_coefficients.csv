@@ -1,0 +1,16 @@
+term,description,estimate,std_error,ci95_low,ci95_high,t_stat,p_value
+w2,"week-2 change vs week 1 (medium group, top-40, mean ln S1)",-0.709415,0.056068,-0.819702,-0.599129,-12.6529,2.73e-30
+w3,"week-3 change vs week 1 (medium group, top-40, mean ln S1)",-1.032428,0.057121,-1.144787,-0.920069,-18.0743,1.57e-51
+w4,"week-4 change vs week 1 (medium group, top-40, mean ln S1)",-1.258855,0.061079,-1.379,-1.13871,-20.6102,1.21e-61
+low_w2,low vs medium: extra week-2 change,0.149355,0.109893,-0.066808,0.365519,1.3591,0.175026
+low_w3,low vs medium: extra week-3 change,0.086207,0.098051,-0.106663,0.279076,0.8792,0.379919
+low_w4,low vs medium: extra week-4 change,0.063494,0.096891,-0.127093,0.254081,0.6553,0.512711
+high_w2,high vs medium: extra week-2 change,-0.123587,0.068786,-0.258891,0.011717,-1.7967,0.073281
+high_w3,high vs medium: extra week-3 change,-0.179409,0.070859,-0.318791,-0.040027,-2.5319,0.011798
+high_w4,high vs medium: extra week-4 change,-0.158255,0.076187,-0.308116,-0.008394,-2.0772,0.03854
+top10_w2,"extra week-2 change, top-10 vs top-40 era",0.06313,0.052279,-0.039704,0.165964,1.2076,0.228061
+top10_w3,"extra week-3 change, top-10 vs top-40 era",0.135951,0.057987,0.02189,0.250013,2.3445,0.019631
+top10_w4,"extra week-4 change, top-10 vs top-40 era",0.20014,0.064922,0.072437,0.327842,3.0828,0.00222
+lns1_w2,extra week-2 change per 1 log point of initial consumption,-0.407104,0.080683,-0.565809,-0.248398,-5.0457,7.4e-07
+lns1_w3,extra week-3 change per 1 log point of initial consumption,-0.422891,0.069034,-0.558683,-0.287099,-6.1258,2.51e-09
+lns1_w4,extra week-4 change per 1 log point of initial consumption,-0.436861,0.06939,-0.573353,-0.300368,-6.2957,9.53e-10

@@ -1,0 +1,6 @@
+stage,n_remaining,n_excluded,n_at_risk,reason
+entities_with_chart_appearance,1293,0,1293,"unique (mt_artist, mt_album) in analysis_panel.csv"
+date_based_pre_entry,1133,160,1293,"reviewed before first chart_date; previously documented 1,133 (contains week-53 artefact)"
+corrected_pre_entry,1166,127,1293,"reviewed before first corrected (year, week) appearance"
+genuine_new_entry,1159,7,1166,weeks_on_chart == 1; partial baselines cannot be measured from entry
+regression_sample,1156,3,1159,new entries in the documented top-40/top-10 eras; top-20 excluded

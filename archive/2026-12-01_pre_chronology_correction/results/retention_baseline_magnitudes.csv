@@ -1,0 +1,14 @@
+quantity,value,ci95_low,ci95_high,note
+week2_log_points_per_rating_point,-0.045031,-0.088403,-0.001659,coefficient on rating x week dummy
+week3_log_points_per_rating_point,-0.041363,-0.081132,-0.001593,coefficient on rating x week dummy
+week4_log_points_per_rating_point,-0.029914,-0.069024,0.009196,coefficient on rating x week dummy
+week4_pct_change_per_1_rating_point,-2.9471,-6.6696,0.9238,100*(exp(b)-1): proportional week-4 consumption difference
+week4_pct_change_per_1_sd_rating,-4.7211,-10.5591,1.4978,sd_rating = 1.6167
+week4_pct_change_per_1_iqr_rating,-5.8074,-12.8944,1.8562,iqr_rating = 2.0000
+model_implied_week4_index_reference,26.273,24.2534,28.4609,"top-40, mean rating, mean ln S1; week 1 = 100"
+model_implied_week4_index_plus1_point,25.4987,,,same album one rating point higher
+observed_mean_log_retention_w4,-1.26763,,,unconditional; exp() = geometric mean index
+observed_geometric_mean_week4_index,28.1498,,,100*exp(mean log retention)
+week4_sd_effect_as_share_of_mean_log_decline,0.0382,,,|b*sd| / |mean ln(S4/S1)|
+rating_sd,1.616701,,,album-level SD
+rating_iqr,2.0,,,album-level IQR

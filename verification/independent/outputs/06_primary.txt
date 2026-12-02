@@ -1,0 +1,112 @@
+==============================================================================
+PRIMARY CONTINUOUS-SCORE MODEL
+==============================================================================
+observations N=1352, albums G=338, weeks per album=4
+
+------------------------------------------------------------------------------
+Primary continuous model: week-by-score / era / initial-consumption interactions
+------------------------------------------------------------------------------
+N=1352  albums=338  within params=12  K(CR1)=350  resid df=1002  CR1 factor=1.352304  t df=337
+term                  estimate         se        t          p                    95% CI
+week2                  4.81575    1.09724    4.389  1.526e-05      [ 2.65745,  6.97405]
+week3                  4.67882    0.92671    5.049  7.291e-07      [ 2.85596,  6.50169]
+week4                  4.53200    0.92013    4.925  1.321e-06      [ 2.72208,  6.34191]
+score_x_week2         -0.05332    0.02134   -2.499    0.01294      [-0.09529, -0.01135]
+score_x_week3         -0.05092    0.01988   -2.561    0.01086      [-0.09002, -0.01182]
+score_x_week4         -0.03964    0.01959   -2.023    0.04387      [-0.07818, -0.00109]
+era_x_week2            0.06309    0.04924    1.281      0.201      [-0.03377,  0.15995]
+era_x_week3            0.14460    0.05529    2.615    0.00931      [ 0.03585,  0.25335]
+era_x_week4            0.20871    0.06170    3.383  0.0008017      [ 0.08735,  0.33007]
+init_x_week2          -0.41507    0.08185   -5.071  6.551e-07      [-0.57608, -0.25406]
+init_x_week3          -0.43389    0.06984   -6.213  1.535e-09      [-0.57126, -0.29651]
+init_x_week4          -0.44639    0.07000   -6.377  5.954e-10      [-0.58408, -0.30870]
+
+joint Wald, score x week (b2=b3=b4=0): chi2(3)=7.5017, p=0.05752; F(3,337)=2.5006, p=0.05938
+
+joint Wald, era x week: chi2(3)=15.8100, p=0.00124; F(3,337)=5.2700, p=0.001454
+
+joint Wald, ln S1 x week: chi2(3)=50.4991, p=6.255e-11; F(3,337)=16.8330, p=3.27e-10
+
+--- fit statistics (definitions stated) ---
+  relative-units R2 (spec: OLS of ln(S_it/S_i1) on week+interaction terms, no album dummies): 0.569513
+  relative-units RMSE (spec fit, sqrt(SSR/N)): 0.482156
+  demeaned within R2 (separate, not the spec label): 0.776498
+  AIC = N ln(SSR/N) + 2K, K=350: -2906.2178
+  residual sigma (SSR/(N-K))^0.5: 0.306093
+  mean(ln_rel)=-0.7366, sd(ln_rel)=0.7351
+  max |beta_spec_relative_regression - beta_within| = 3.162e-11
+  (the two regressions are different objects; the spec's R2 is not the within model's R2)
+
+--- CR1 degrees-of-freedom convention: sensitivity of inference ---
+The specification says K is the number of estimated parameters. The model
+contains G album intercepts, so the literal reading gives K=G+12. The
+within-only reading gives K=12. The two differ materially in precision.
+  CR1 factor: K=G+p -> 1.352304; K=p -> 1.011201; variance ratio=0.7478
+  term                   est   se(K=G+p)   p(K=G+p)    se(K=p)    p(K=p)
+  score_x_week2     -0.05332     0.02134    0.01294    0.01845  0.004107
+  score_x_week3     -0.05092     0.01988    0.01086    0.01719  0.003272
+  score_x_week4     -0.03964     0.01959    0.04387    0.01694    0.0199
+  joint score x week Wald: K=G+p p=0.05752; K=p p=0.01829
+
+--- design diagnostics ---
+within design shape: (1352, 12) | rank: 12 | expected: 12
+condition number (raw within design): 472.5
+condition number (column-normalized within design): 83.08
+max |within-regressor correlation|: 0.9979 between week3 and init_x_week3
+max VIF: 411.5190 (week2)
+VIFs: {'week2': 411.519, 'week3': 411.519, 'week4': 411.519, 'score_x_week2': 27.669, 'score_x_week3': 27.669, 'score_x_week4': 27.669, 'era_x_week2': 2.169, 'era_x_week3': 2.169, 'era_x_week4': 2.169, 'init_x_week2': 388.749, 'init_x_week3': 388.749, 'init_x_week4': 388.749}
+max VIF after centering score and ln S1: 2.1690 (era_x_week4)
+centered VIFs: {'week2': 2.045, 'week3': 2.045, 'week4': 2.045, 'score_x_week2': 1.501, 'score_x_week3': 1.501, 'score_x_week4': 1.501, 'era_x_week2': 2.169, 'era_x_week3': 2.169, 'era_x_week4': 2.169, 'init_x_week2': 1.624, 'init_x_week3': 1.624, 'init_x_week4': 1.624}
+max |within-transformed rating|: 0.000e+00  (main effect absorbed)
+max |within-transformed era_top10|: 0.000e+00  (main effect absorbed)
+max |within-transformed ln_s1|: 0.000e+00  (main effect absorbed)
+
+--- full-dummy equivalence check ---
+full design shape: (1352, 350) | rank: 350
+max |beta_within - beta_full_dummy| (interaction block): 3.160e-11
+max |se_within - se_full_dummy|: 2.830e-12
+K used in full design (=G+12): 350
+
+--- centering check ---
+max |beta difference| across the 9 interaction coefficients after centering: 2.377e-12
+centering values: mean(score)=6.723077, mean(ln S1)=12.437223
+week main effects move as expected and are interpretable at the means:
+  week2: uncentered  4.81575 -> centered -0.70498
+  week3: uncentered  4.67882 -> centered -1.05987
+  week4: uncentered  4.53200 -> centered -1.28634
+
+==============================================================================
+LINEAR-TREND COMPARISON MODEL (not primary)
+==============================================================================
+
+------------------------------------------------------------------------------
+Linear trend model
+------------------------------------------------------------------------------
+N=1352  albums=338  within params=4  K(CR1)=342  resid df=1010  CR1 factor=1.341593  t df=337
+term                  estimate         se        t          p                    95% CI
+trend                  1.34591    0.26519    5.075  6.408e-07      [ 0.82428,  1.86754]
+score_x_trend         -0.01165    0.00593   -1.964    0.05037      [-0.02332,  0.00002]
+era_x_trend            0.07076    0.01987    3.562  0.0004216      [ 0.03168,  0.10985]
+init_x_trend          -0.13580    0.02027   -6.700  8.774e-11      [-0.17567, -0.09593]
+
+linear model fit: R2_rel(spec)=0.407635  RMSE_rel=0.565591  within R2=0.700954  AIC=-2528.5454
+
+==============================================================================
+ALBUM-LEVEL INFLUENCE ON beta4 (refit with one album excluded)
+==============================================================================
+full-sample beta4: -0.039635
+max |delta beta4|: 0.005176 (13.1% of beta4)
+albums that flip the sign of beta4: 0
+top 10 influential albums:
+                         entity  delta_beta4  beta4_refit  pct_of_full
+   U2 || No Line On The Horizon     0.005176    -0.034459   -13.059975
+          Lupe Fiasco || Lasers    -0.004151    -0.043786    10.473200
+          Madonna || Hard Candy     0.003782    -0.035853    -9.541883
+Radiohead || A Moon Shaped Pool     0.003308    -0.036327    -8.346593
+            The Beatles || Love    -0.003188    -0.042823     8.043650
+  Mumford & Sons || Wilder Mind    -0.003056    -0.042692     7.711052
+             Eminem || Recovery     0.002961    -0.036675    -7.469412
+     Alt-J || This Is All Yours    -0.002923    -0.042559     7.375580
+Beyoncé || I Am... Sasha Fierce     0.002862    -0.036774    -7.219987
+            Rick Ross || Trilla    -0.002807    -0.042442     7.080913
+share of |delta| from the single largest album: 2.7%

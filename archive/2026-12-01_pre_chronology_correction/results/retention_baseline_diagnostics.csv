@@ -1,0 +1,25 @@
+metric,value,note
+n_obs,1228.0,album-weeks used
+n_albums,307.0,album clusters
+n_parameters,319.0,album dummies + 12 week/interaction terms
+design_rank,319.0,must equal n_parameters
+residual_df,909.0,N - K
+within_design_rank,12.0,rank of the 12 demeaned regressors
+obs_per_album_min,4.0,
+obs_per_album_max,4.0,
+min_cluster_size,4.0,no singleton clusters
+condition_number_normalized,3.7805,"within-transformed regressors, columns scaled to unit norm"
+max_vif,2.1948,term: top10_w2
+min_within_sd,0.216947,term: top10_w2
+max_abs_regressor_corr,0.5008,off-diagonal within-transformed correlation
+cluster_cov_max_abs_diff,2.8796409701215e-16,manual vs statsmodels clustered covariance
+relative_model_max_abs_coef_diff,3.297362383136715e-14,levels-with-FE vs log-relative-units coefficients
+relative_model_se_ratio,1.156604,"levels SE / within SE; constant across terms, equals the df-correction ratio"
+headline_se_levels,0.019876,rating_w4 SE with 307 album dummies in K
+headline_se_within,0.017184,rating_w4 SE with K = 12 within regressors only
+small_sample_correction,1.354246,G/(G-1) * (N-1)/(N-K)
+rating_centering_value,6.771987,sample mean of rating
+lns1_centering_value,12.396226,sample mean of ln(initial units)
+sd_rating,1.616701,"album-level SD, used for magnitude scaling"
+iqr_rating,2.0,album-level IQR
+mean_log_retention_w4,-1.26763,unconditional mean of ln(S_i4 / S_i1)

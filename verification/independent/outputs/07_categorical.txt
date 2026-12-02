@@ -1,0 +1,95 @@
+==============================================================================
+CATEGORICAL-SCORE MODEL
+==============================================================================
+N=1352, albums G=338
+
+score group counts (albums):
+cat
+high       87
+low        82
+medium    169
+reference group: medium (5.8-7.7); low <=5.7; high >7.7
+
+within params=15  K(CR1)=353  resid df=999  CR1 factor=1.356365  t df=337
+design rank: 15 / 15
+
+--- coefficients ---
+term                estimate        se        t          p                    95% CI
+week2                4.35382   1.01524    4.288  2.353e-05      [ 2.35681,  6.35084]
+week3                4.22716   0.86140    4.907  1.441e-06      [ 2.53275,  5.92157]
+week4                4.17448   0.86077    4.850  1.892e-06      [ 2.48132,  5.86765]
+low_x_week2          0.14936   0.10989    1.359      0.175      [-0.06681,  0.36552]
+high_x_week2        -0.12359   0.06879   -1.797    0.07328      [-0.25889,  0.01172]
+low_x_week3          0.08621   0.09805    0.879     0.3799      [-0.10666,  0.27908]
+high_x_week3        -0.17941   0.07086   -2.532     0.0118      [-0.31879, -0.04003]
+low_x_week4          0.06349   0.09689    0.655     0.5127      [-0.12709,  0.25408]
+high_x_week4        -0.15825   0.07619   -2.077    0.03854      [-0.30812, -0.00839]
+era_x_week2          0.06313   0.05228    1.208     0.2281      [-0.03970,  0.16596]
+era_x_week3          0.13595   0.05799    2.345    0.01963      [ 0.02189,  0.25001]
+era_x_week4          0.20014   0.06492    3.083    0.00222      [ 0.07244,  0.32784]
+init_x_week2        -0.40710   0.08068   -5.046  7.402e-07      [-0.56581, -0.24840]
+init_x_week3        -0.42289   0.06903   -6.126  2.515e-09      [-0.55868, -0.28710]
+init_x_week4        -0.43686   0.06939   -6.296  9.533e-10      [-0.57335, -0.30037]
+
+==============================================================================
+CONTRASTS AT EACH WEEK (cluster-robust, t(G-1))
+==============================================================================
+
+--- week 2 ---
+  low - medium             est= 0.14936  se=0.10989  p=0.175  95% CI=[-0.06681,  0.36552]
+                           proportional change =  16.11%  95% CI=[-6.46%,  44.13%]
+  high - medium            est=-0.12359  se=0.06879  p=0.07328  95% CI=[-0.25889,  0.01172]
+                           proportional change = -11.63%  95% CI=[-22.81%,  1.18%]
+  high - low               est=-0.27294  se=0.10342  p=0.008694  95% CI=[-0.47636, -0.06952]
+                           proportional change = -23.89%  95% CI=[-37.90%, -6.72%]
+  curvature (low + high)   est= 0.02577  se=0.15140  p=0.865  95% CI=[-0.27204,  0.32357]
+                           proportional change =  2.61%  95% CI=[-23.82%,  38.21%]
+
+--- week 3 ---
+  low - medium             est= 0.08621  se=0.09805  p=0.3799  95% CI=[-0.10666,  0.27908]
+                           proportional change =  9.00%  95% CI=[-10.12%,  32.19%]
+  high - medium            est=-0.17941  se=0.07086  p=0.0118  95% CI=[-0.31879, -0.04003]
+                           proportional change = -16.42%  95% CI=[-27.30%, -3.92%]
+  high - low               est=-0.26562  se=0.09443  p=0.0052  95% CI=[-0.45137, -0.07986]
+                           proportional change = -23.33%  95% CI=[-36.32%, -7.68%]
+  curvature (low + high)   est=-0.09320  se=0.14266  p=0.514  95% CI=[-0.37382,  0.18742]
+                           proportional change = -8.90%  95% CI=[-31.19%,  20.61%]
+
+--- week 4 ---
+  low - medium             est= 0.06349  se=0.09689  p=0.5127  95% CI=[-0.12709,  0.25408]
+                           proportional change =  6.56%  95% CI=[-11.93%,  28.93%]
+  high - medium            est=-0.15825  se=0.07619  p=0.03854  95% CI=[-0.30812, -0.00839]
+                           proportional change = -14.64%  95% CI=[-26.52%, -0.84%]
+  high - low               est=-0.22175  se=0.09445  p=0.01946  95% CI=[-0.40754, -0.03596]
+                           proportional change = -19.89%  95% CI=[-33.47%, -3.53%]
+  curvature (low + high)   est=-0.09476  se=0.14650  p=0.5182  95% CI=[-0.38294,  0.19342]
+                           proportional change = -9.04%  95% CI=[-31.81%,  21.34%]
+
+--- point-estimate pattern classification (inference is separate) ---
+  week 2: low-medium= 0.14936, high-medium=-0.12359 -> monotonic decreasing with score
+  week 3: low-medium= 0.08621, high-medium=-0.17941 -> monotonic decreasing with score
+  week 4: low-medium= 0.06349, high-medium=-0.15825 -> monotonic decreasing with score
+
+==============================================================================
+JOINT WALD TESTS (same cluster-robust covariance)
+==============================================================================
+
+all score-category x week terms (6 df): chi2=13.1689, p=0.04043; F(6,337)=2.1948, p=0.04313
+linear component (high-low) across weeks (3 df): chi2=8.6926, p=0.03367; F=2.8975, p=0.03519
+curvature component (low+high) across weeks (3 df): chi2=4.2451, p=0.2362; F=1.4150, p=0.2382
+score categories at week 2 (2 df): chi2=8.4282, p=0.01479; F=4.2141, p=0.01557
+score categories at week 3 (2 df): chi2=10.8526, p=0.004399; F=5.4263, p=0.004792
+score categories at week 4 (2 df): chi2=7.1997, p=0.02733; F=3.5998, p=0.02838
+
+number of tests examined in this section: 7 joint tests (no multiplicity adjustment)
+
+--- fit (same definitions as the continuous model) ---
+  relative-units R2 (spec): 0.572886
+  relative-units RMSE: 0.480263
+  demeaned within R2: 0.778262
+  AIC (K=353): -2910.9318
+
+--- descriptive comparison with the continuous model (same sample) ---
+  continuous: R2_rel=0.569513, RMSE=0.482156, AIC=-2906.2178
+  categorical: R2_rel=0.572886, RMSE=0.480263, AIC=-2910.9318
+  (the continuous score remains the primary regressor; this model is the nonlinearity check)

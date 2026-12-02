@@ -1,0 +1,14 @@
+group_type,group,n,survived_w3_n,survived_w3_pct,survived_w3_ci_low,survived_w3_ci_high
+overall,all,1159,480,41.42,38.61,44.27
+score_category,low,287,122,42.51,36.93,48.29
+score_category,medium,600,241,40.17,36.32,44.14
+score_category,high,272,117,43.01,37.27,48.96
+era,top40,776,373,48.07,44.57,51.58
+era,top10,380,107,28.16,23.87,32.88
+era,top20,3,0,0.0,0.0,56.15
+score_category_x_era,low|top40,200,98,49.0,42.16,55.88
+score_category_x_era,medium|top40,376,180,47.87,42.87,52.92
+score_category_x_era,high|top40,200,95,47.5,40.69,54.4
+score_category_x_era,low|top10,87,24,27.59,19.29,37.77
+score_category_x_era,medium|top10,223,61,27.35,21.92,33.55
+score_category_x_era,high|top10,70,22,31.43,21.76,43.03

@@ -1,0 +1,8 @@
+model,outcome,term,coef,std_error,or,or_ci_low,or_ci_high,p_value,n,events,pseudo_r2,log_likelihood
+continuous_w3,survived_w3,Intercept,-0.036472,0.271861,0.9642,0.5659,1.6427,0.89328,1156,480,0.0273,-763.1766
+continuous_w3,survived_w3,C(era)[T.top10],-0.859506,0.13481,0.4234,0.3251,0.5514,0.0,1156,480,0.0273,-763.1766
+continuous_w3,survived_w3,rating,-0.006152,0.039451,0.9939,0.9199,1.0738,0.876086,1156,480,0.0273,-763.1766
+categorical_w3,survived_w3,Intercept,-0.096755,0.095563,0.9078,0.7527,1.0948,0.311309,1156,480,0.0273,-763.1412
+categorical_w3,survived_w3,"C(score_category, Treatment('medium'))[T.low]",0.038658,0.148485,1.0394,0.777,1.3905,0.794596,1156,480,0.0273,-763.1412
+categorical_w3,survived_w3,"C(score_category, Treatment('medium'))[T.high]",0.036577,0.151553,1.0373,0.7707,1.396,0.809285,1156,480,0.0273,-763.1412
+categorical_w3,survived_w3,C(era)[T.top10],-0.855551,0.135408,0.425,0.326,0.5542,0.0,1156,480,0.0273,-763.1412

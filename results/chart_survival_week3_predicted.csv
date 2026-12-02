@@ -1,0 +1,17 @@
+model,outcome,era,rating,score_category,predicted_pct,predicted_ci_low_pct,predicted_ci_high_pct
+continuous_w3,survived_w3,top40,5.0,,48.32,43.61,53.06
+continuous_w3,survived_w3,top40,6.0,,48.17,44.45,51.9
+continuous_w3,survived_w3,top40,6.64,,48.07,44.57,51.59
+continuous_w3,survived_w3,top40,7.7,,47.91,43.87,51.97
+continuous_w3,survived_w3,top40,8.5,,47.78,42.81,52.8
+continuous_w3,survived_w3,top10,5.0,,28.36,23.46,33.83
+continuous_w3,survived_w3,top10,6.0,,28.23,23.84,33.08
+continuous_w3,survived_w3,top10,6.64,,28.15,23.86,32.89
+continuous_w3,survived_w3,top10,7.7,,28.02,23.46,33.08
+continuous_w3,survived_w3,top10,8.5,,27.92,22.87,33.6
+categorical_w3,survived_w3,top40,,low,48.55,42.4,54.74
+categorical_w3,survived_w3,top40,,medium,47.58,42.95,52.26
+categorical_w3,survived_w3,top40,,high,48.5,42.27,54.77
+categorical_w3,survived_w3,top10,,low,28.63,22.76,35.31
+categorical_w3,survived_w3,top10,,medium,27.84,23.2,33.02
+categorical_w3,survived_w3,top10,,high,28.58,22.52,35.53

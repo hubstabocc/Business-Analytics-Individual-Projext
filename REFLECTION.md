@@ -1,0 +1,21 @@
+# REFLECTION.
+
+### What I did?
+
+Well, when it comes to the project's scope, I have written the main overview in the README.md document (maybe needlessly), so I'm not going to repeat myself here, but just give a quick overview. I wanted to study the effects of music reviews on albums' commercial performance, and then validate the analysis with an independent verification agent.
+
+I closely followed the study and repository structure recommended by the assignment document. I didn't modify the folder structure, apart from adding the verification agent and a separate verification subfolder, with restricted access to the original results to preserve its independence.
+
+In order to do this project, I used OpenCode, which came with certain limitations. When GLM-5.3-Flash Free became unavailable, DeepSeek V4.1 Flash Free had low daily message limits, so in order to finish this project in a reasonable amount of time, I did most of the planning with my personal ChatGPT account and limited OpenCode usage to building only.
+
+### What went wrong?
+
+Honestly, the agent instructions for this project were constructed in such a way that most mistakes were automatically caught, reported, and fixed by the agent itself, usually in the subsequent stage of the analysis. This happened with such reliability, confidence, and precision. I was double-checking all the outputs with ChatGPT, and everything looked good. At one point, I was doubting the need for an independent verification agent and was afraid that maybe I'd chosen too easy a project topic to justify such a design. I was proven wrong, however, as the verifier caught (among other things) a major bug that happened during the construction of the datasets. Seven year-end pages were misdated, causing 31 eligible albums to be omitted from our main four-week sample, which was relatively significant for our sample size. The general direction of the results stayed similar, but some statistical conclusions changed, so it posed a real threat to our analysis.
+
+There were, however, two problems which I noticed independently, mostly related to how the agent operated. One was that, while constructing the datasets, the agent was very vague when describing what was missing and from where, assuming I knew what it was referring to, which created confusion and was actively wasting our time. I've written it down in mistakes.md. Another problem was that the summaries and notes the agent made were overly complicated and barely readable. They were overfitting, trying to mention some very specific details, which was a result of the fact that a lot of instructions and handovers were machine-written, very explicitly mentioning edge cases. This was good for the analysis's correctness and rigor, but resulted in very unreadable summaries. That's the reason why there are two files summarizing the study: study-summary.md, which was written by OpenCode, and results-at-a-glance.md, written with the help of ChatGPT (with the numbers verified later), focusing on explaining the reasoning underlying different study stages and interpreting the regression tables.
+
+### What was learned from it?
+
+In general, the single most valuable lesson I learned was the importance of a well-structured repository and agent instructions referencing each element. The agent knew what to do and caught its own mistakes, which was genuinely impressive. At one point, while struggling with usage limits, I considered migrating the project to Codex. While I didn't end up doing this, I realized how convenient the structure is for potential migration (instead of just asking for handovers between projects, finding and manually copying files, etc.). Different AI models and harnesses could work on the same project easily, which grants a lot of flexibility. I will definitely use this structure for my own personal projects I'm working on right now and in the future.
+
+Another thing which I mentioned before was the importance of independent verification. Even if everything seems like it's working correctly, it's easy to miss mistakes while working with many datasets and scripts, even for AIs. Independent verification, even if it seems redundant, cheaply adds another layer of checking and is relatively easy to set up and run.

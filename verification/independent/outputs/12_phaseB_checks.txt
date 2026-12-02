@@ -1,0 +1,50 @@
+=== TWO-WEEK SAMPLE DIFFERENCE ===
+spec=601, original=573
+spec-only (in spec, not original): 29
+original-only (in original, not spec): 1
+original-only albums:
+  ('Juice WRLD', 'Fighting Demons')
+spec-only albums:
+  ('Abba', 'Voyage')
+  ('Adele', '25')
+  ('Adele', '30')
+  ('Beyoncé', 'I Am... Sasha Fierce')
+  ('Coldplay', 'A Head Full Of Dreams')
+  ('Coldplay', 'Viva La Vida Or Death And All His Friends')
+  ('Ed Sheeran', 'Equals')
+  ('Ellie Goulding', 'Delirium')
+  ('Eminem', 'Music To Be Murdered By')
+  ('Eminem', 'Recovery')
+  ('Enya', 'Dark Sky Island')
+  ('Foo Fighters', 'Greatest Hits')
+  ("Guns n' Roses", 'Chinese Democracy')
+  ('Harry Styles', 'Fine Line')
+  ('J.Cole', '2014 Forest Hills Drive')
+  ('Justin Bieber', 'Purpose')
+  ('Kanye West', 'My Beautiful Dark Twisted Fantasy')
+  ('Kings Of Leon', 'Come Around Sundown')
+  ('Kings Of Leon', 'Only By The Night')
+  ('Metallica', 'Death Magnetic')
+  ('Muse', 'The Resistance')
+  ('Nicki Minaj', 'Pink Friday')
+  ('Olivia Rodrigo', 'Sour')
+  ('Rihanna', 'Loud')
+  ('Rihanna', 'Rated R')
+  ('Snow Patrol', 'Up To Now')
+  ('Taylor Swift', 'Evermore')
+  ('The Killers', 'Day & Age')
+  ('The Weeknd', 'Beauty Behind The Madness')
+Djo Decide in spec2: True
+Djo Decide in orig2: True
+
+=== CORRECTED JOINT TESTS (3-df) ===
+top40 spec 253: chi2(3)=8.4736, p=0.0372
+top40 reduced 230: chi2(3)=5.6925, p=0.1276
+jump-excl spec 338: chi2(3)=5.5343, p=0.1366
+jump-excl reduced 307: chi2(3)=3.9366, p=0.2684
+
+=== AIC / LL DEFINITION CHECK ===
+Original fit file: n=1228, K=319, log_likelihood=-25.702, aic=689.404
+Original AIC = -2*LL + 2K = 689.404
+My Phase A AIC uses N*ln(SSR/N)+2K (no 2*pi, no +N constant).
+These are different definitions; not comparable. Not material.

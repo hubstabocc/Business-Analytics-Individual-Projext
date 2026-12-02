@@ -1,0 +1,5 @@
+term,description,estimate,std_error,ci95_low,ci95_high,pct_change,pct_ci95_low,pct_ci95_high,t_stat,p_value,n_obs
+const,intercept,4.693619,0.770948,3.176528,6.21071,,,,6.0881,3.45e-09,307
+rating,"review score, per 1.0 point",-0.029914,0.017192,-0.063744,0.003916,-2.9471,-6.1755,0.3924,-1.74,0.082869,307
+lns1,"ln(initial units), per 1 log point",-0.470116,0.058877,-0.585977,-0.354256,-37.507,-44.3438,-29.8305,-7.9847,2.95e-14,307
+top10,top-10 vs top-40 era,0.27509,0.051233,0.174272,0.375908,31.6649,19.038,45.6313,5.3694,1.58e-07,307

@@ -1,0 +1,93 @@
+==============================================================================
+FINAL CONSISTENCY CHECKS
+==============================================================================
+
+--- chronology fix: Paul McCartney / McCartney III ---
+     mt_artist      mt_album   reviewed entry_date_recorded entry_date_true  entry_page_seq  entry_depth  n_rows  pre_entry
+Paul McCartney McCartney III 2020-12-23          2020-01-02      2021-01-02             888           10       1       True
+in four-week sample: False; in two-week sample: False; in survival regression sample: True
+=> the corrected chronology adds this album to the cohort; with the recorded
+   (wrong-year) date it would have been classified as reviewed after entry.
+
+--- selection comparison ---
+
+four-week retention: n=338
+  mean rating=6.723, sd=1.613
+  era: top40=253, top10=85
+  score groups: medium=169, high=87, low=82
+  mean entry units=353,997 (median 260,000)
+  week2_jump share=0.038
+
+two-week retention: n=601
+  mean rating=6.640, sd=1.559
+  era: top40=441, top10=159, top20=1
+  score groups: medium=310, low=149, high=142
+  mean entry units=250,664 (median 160,000)
+  week2_jump share=0.022
+
+survival regression: n=1156
+  mean rating=6.635, sd=1.527
+  era: top40=776, top10=380
+  score groups: medium=599, low=287, high=270
+  mean entry units=171,251 (median 95,000)
+  week2_jump share=0.011
+
+all matched entities: n=1293, mean rating=6.614
+
+four-week vs two-week samples: four-week survivors are a selected subset.
+  among two-week-sample albums, share also in four-week sample: 0.562
+
+--- fixed score cutoffs ---
+  rating=5.6: n=20, categories=['low']
+  rating=5.7: n=19, categories=['low']
+  rating=5.8: n=30, categories=['medium']
+  rating=7.6: n=33, categories=['medium']
+  rating=7.7: n=33, categories=['medium']
+  rating=7.8: n=40, categories=['high']
+  boundary 5.7 -> low; boundary 7.7 -> medium: confirmed above
+
+--- units in analysis samples ---
+  four-week: missing units=0, zero units=0, negative=0, min=13,000
+  two-week: missing units=0, zero units=0, negative=0, min=15,000
+  no zero or missing units; no zero substitution for off-chart weeks
+
+--- survival outcome recount from the panel ---
+  h=2: recount events=661, stored events=661, match=True
+  h=3: recount events=480, stored events=480, match=True
+  h=4: recount events=382, stored events=382, match=True
+  mismatches: 0
+
+--- CR1 correction factor by model and K convention ---
+model                                        K=G+p       K=p    ratio
+primary continuous (T=4, p=12)              1.3523    1.0112   0.7478
+categorical (T=4, p=15)                     1.3564    1.0135   0.7472
+linear trend (T=4, p=4)                     1.3416    1.0052   0.7493
+top40 only (T=4, p=9)                       1.3533    1.0120   0.7478
+exclude week2 jump (T=4, p=12)              1.3531    1.0117   0.7477
+A two-week (T=2, p=4)                       2.0151    1.0042   0.4983
+B four-week weeks1-2 (T=2, p=4)             2.0270    1.0074   0.4970
+
+The K=G+p correction does not vanish as G grows when T is fixed:
+with T=2 it tends to 2, and with T=4 it tends to 4/3. The K=p correction
+tends to 1. This is a material ambiguity in the specification (section 6.3).
+
+--- number of inferential tests reported ---
+primary continuous: 3 coefficient tests + 3 joint blocks = 6
+categorical: 12 contrast tests + 7 joint tests = 19
+survival: 4 coefficient tests x 3 horizons + 2 joint tests x 3 horizons = 18
+sensitivity: 3 checks x 3 horizons = 9
+robustness: A/B/C 3 + top40 3 + week2-jump 3 + album-level 4 = 13
+total approximately 65 tests; no multiplicity adjustment (per specification)
+
+--- sample overlap ---
+four-week albums: 338; two-week albums: 601; survival albums: 1156
+four-week subset of two-week: True
+four-week subset of survival: False
+survival albums not in two-week sample: 557
+
+four-week albums absent from the survival regression sample:
+  Tool || 10.000 Days: partial_baseline=True, entry_woc=2
+
+McCartney III survival outcomes (added by the chronology correction):
+     mt_artist      mt_album  entry_page_seq  y2  y3  y4
+Paul McCartney McCartney III             888 0.0 0.0 0.0

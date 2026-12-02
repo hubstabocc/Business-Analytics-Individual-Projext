@@ -1,0 +1,9 @@
+sample,score_category,n_reviews,n_with_units_rows,n_both,share_both_all,share_both_with_units,n_any_pre,n_any_post,median_n_pre,median_n_post,median_balanced_weeks
+all_rows,all,1293,1195,34,0.0263,0.0285,124,1166,0.0,2.0,0.0
+all_rows,low,334,309,16,0.0479,0.0518,44,292,0.0,2.0,0.0
+all_rows,medium,647,606,11,0.017,0.0182,43,597,0.0,2.0,0.0
+all_rows,high,312,280,7,0.0224,0.025,37,277,0.0,2.0,0.0
+units_rows,all,1293,1195,30,0.0232,0.0251,105,1088,0.0,2.0,0.0
+units_rows,low,334,309,15,0.0449,0.0485,38,272,0.0,2.0,0.0
+units_rows,medium,647,606,9,0.0139,0.0149,37,564,0.0,2.0,0.0
+units_rows,high,312,280,6,0.0192,0.0214,30,252,0.0,1.0,0.0

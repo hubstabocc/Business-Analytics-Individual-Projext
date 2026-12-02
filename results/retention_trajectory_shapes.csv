@@ -1,0 +1,13 @@
+group_type,group,n,n_strict_decline,share_strict_decline,n_any_increase,share_any_increase,n_flat,n_week2_jump_ge2x,n_max_increase_gt10,n_max_increase_gt50,n_r4_gt100,n_r4_gt150,n_r4_lt50
+overall,all,338,274,0.8107,62,0.1834,2,13,26,15,14,10,292
+score_category,low,82,67,0.8171,15,0.1829,0,6,8,6,6,5,71
+score_category,medium,169,134,0.7929,33,0.1953,2,6,16,8,8,5,142
+score_category,high,87,73,0.8391,14,0.1609,0,1,2,1,0,0,79
+era,top40,253,199,0.7866,54,0.2134,0,13,25,15,14,10,215
+era,top10,85,75,0.8824,8,0.0941,2,0,1,0,0,0,77
+era_category,top40 | low,65,51,0.7846,14,0.2154,0,6,8,6,6,5,55
+era_category,top40 | medium,119,92,0.7731,27,0.2269,0,6,16,8,8,5,96
+era_category,top40 | high,69,56,0.8116,13,0.1884,0,1,1,1,0,0,64
+era_category,top10 | low,17,16,0.9412,1,0.0588,0,0,0,0,0,0,16
+era_category,top10 | medium,50,42,0.84,6,0.12,2,0,0,0,0,0,46
+era_category,top10 | high,18,17,0.9444,1,0.0556,0,0,1,0,0,0,15

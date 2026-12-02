@@ -1,0 +1,2 @@
+model,n_obs,n_parameters,residual_df,r2,r2_adj,rmse_log,cov_type,inference_df,rating_sd,rating_iqr,pct_change_per_1_sd_rating,pct_ci95_per_1_sd_low,pct_ci95_per_1_sd_high,pct_change_per_1_iqr_rating,pct_ci95_per_1_iqr_low,pct_ci95_per_1_iqr_high,mean_log_retention_w4,sd_effect_share_of_mean_decline
+album_level_HC1,338,4,334,0.284815,0.278391,0.558408,HC1,334,1.61258,2.0,-6.1915,-11.1019,-1.0099,-7.621,-13.5801,-1.251,-1.233854,0.0518

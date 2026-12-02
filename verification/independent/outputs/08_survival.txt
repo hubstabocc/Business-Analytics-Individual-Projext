@@ -1,0 +1,230 @@
+==============================================================================
+CHART-SURVIVAL LOGISTIC MODELS
+==============================================================================
+regression sample rows: 1156  (top40 + top10; top20 excluded by specification)
+top20 excluded: 3 (descriptive outcomes reported in 04_samples.txt)
+no initial-consumption or entry-rank controls (deliberate restriction)
+
+==============================================================================
+HORIZON 2: continuous score and categorical score
+==============================================================================
+N=1156  events=661  non-events=495  censored=0
+
+--- continuous specification ---
+    convergence: True (iterations 4)
+    log-likelihood: -762.1260
+    fitted probability range: [0.4055, 0.6705]
+    max |gradient|: 9.504e-14
+    Hessian condition number: 1.011e+03
+    outcome by coarse score bin x era:
+                         size    sum  non_events
+    score_bin era_top10                         
+    <=4.0     0            50   35.0        15.0
+              1            14    8.0         6.0
+    4.1-5.7   0           150   94.0        56.0
+              1            73   28.0        45.0
+    5.8-6.5   0           128   91.0        37.0
+              1            80   28.0        52.0
+    6.6-7.7   0           248  156.0        92.0
+              1           143   62.0        81.0
+    7.8-8.5   0           122   71.0        51.0
+              1            51   25.0        26.0
+    >8.5      0            78   55.0        23.0
+              1            19    8.0        11.0
+    coarse cells with zero events or zero non-events: 0
+    separation flag (fitted probability within 1e-6 of 0 or 1): False
+    McFadden pseudo-R2: 0.0345
+    term                coef        se       z         p        OR             95% CI for OR
+    rating           -0.0158    0.0401  -0.393    0.6943    0.9844          [0.9100, 1.0648]
+    era_top10        -0.9354    0.1283  -7.290 3.089e-13    0.3924          [0.3052, 0.5046]
+    joint Wald, score (1 df): chi2=0.1545, p=0.6943
+    joint Wald, era (1 df): chi2=53.1510, p=3.089e-13
+
+--- categorical specification ---
+    convergence: True (iterations 4)
+    log-likelihood: -762.1971
+    fitted probability range: [0.4155, 0.6481]
+    max |gradient|: 4.774e-14
+    Hessian condition number: 1.229e+01
+    outcome by the six score x era cells:
+                        size    sum  non_events
+    low high era_top10                         
+    0   0    0           376  247.0       129.0
+             1           223   90.0       133.0
+        1    0           200  126.0        74.0
+             1            70   33.0        37.0
+    1   0    0           200  129.0        71.0
+             1            87   36.0        51.0
+    cells with zero events or zero non-events: 0
+    separation flag (fitted probability within 1e-6 of 0 or 1): False
+    McFadden pseudo-R2: 0.0344
+    term                coef        se       z         p        OR             95% CI for OR
+    low              -0.0150    0.1489  -0.101    0.9198    0.9851          [0.7358, 1.3189]
+    high              0.0020    0.1527   0.013    0.9897    1.0020          [0.7428, 1.3516]
+    era_top10        -0.9350    0.1290  -7.250 4.162e-13    0.3926          [0.3049, 0.5055]
+    joint Wald, score categories (2 df): chi2=0.0124, p=0.9938
+    joint Wald, era (1 df): chi2=52.5651, p=4.162e-13
+
+==============================================================================
+HORIZON 3: continuous score and categorical score
+==============================================================================
+N=1156  events=480  non-events=676  censored=0
+
+--- continuous specification ---
+    convergence: True (iterations 5)
+    log-likelihood: -763.1766
+    fitted probability range: [0.2774, 0.4909]
+    max |gradient|: 1.941e-13
+    Hessian condition number: 9.738e+02
+    outcome by coarse score bin x era:
+                         size    sum  non_events
+    score_bin era_top10                         
+    <=4.0     0            50   26.0        24.0
+              1            14    5.0         9.0
+    4.1-5.7   0           150   72.0        78.0
+              1            73   19.0        54.0
+    5.8-6.5   0           128   61.0        67.0
+              1            80   19.0        61.0
+    6.6-7.7   0           248  119.0       129.0
+              1           143   42.0       101.0
+    7.8-8.5   0           122   50.0        72.0
+              1            51   17.0        34.0
+    >8.5      0            78   45.0        33.0
+              1            19    5.0        14.0
+    coarse cells with zero events or zero non-events: 0
+    separation flag (fitted probability within 1e-6 of 0 or 1): False
+    McFadden pseudo-R2: 0.0273
+    term                coef        se       z         p        OR             95% CI for OR
+    rating           -0.0062    0.0395  -0.156    0.8761    0.9939          [0.9199, 1.0738]
+    era_top10        -0.8595    0.1348  -6.376 1.821e-10    0.4234          [0.3251, 0.5514]
+    joint Wald, score (1 df): chi2=0.0243, p=0.8761
+    joint Wald, era (1 df): chi2=40.6495, p=1.821e-10
+
+--- categorical specification ---
+    convergence: True (iterations 5)
+    log-likelihood: -763.1412
+    fitted probability range: [0.2784, 0.4855]
+    max |gradient|: 9.903e-14
+    Hessian condition number: 1.182e+01
+    outcome by the six score x era cells:
+                        size    sum  non_events
+    low high era_top10                         
+    0   0    0           376  180.0       196.0
+             1           223   61.0       162.0
+        1    0           200   95.0       105.0
+             1            70   22.0        48.0
+    1   0    0           200   98.0       102.0
+             1            87   24.0        63.0
+    cells with zero events or zero non-events: 0
+    separation flag (fitted probability within 1e-6 of 0 or 1): False
+    McFadden pseudo-R2: 0.0273
+    term                coef        se       z         p        OR             95% CI for OR
+    low               0.0387    0.1485   0.260    0.7946    1.0394          [0.7770, 1.3905]
+    high              0.0366    0.1516   0.241    0.8093    1.0373          [0.7707, 1.3960]
+    era_top10        -0.8556    0.1354  -6.318 2.645e-10    0.4250          [0.3260, 0.5542]
+    joint Wald, score categories (2 df): chi2=0.0952, p=0.9535
+    joint Wald, era (1 df): chi2=39.9209, p=2.645e-10
+
+==============================================================================
+HORIZON 4: continuous score and categorical score
+==============================================================================
+N=1156  events=382  non-events=774  censored=0
+
+--- continuous specification ---
+    convergence: True (iterations 5)
+    log-likelihood: -718.1429
+    fitted probability range: [0.2030, 0.4023]
+    max |gradient|: 1.745e-13
+    Hessian condition number: 9.808e+02
+    outcome by coarse score bin x era:
+                         size   sum  non_events
+    score_bin era_top10                        
+    <=4.0     0            50  21.0        29.0
+              1            14   4.0        10.0
+    4.1-5.7   0           150  57.0        93.0
+              1            73  13.0        60.0
+    5.8-6.5   0           128  47.0        81.0
+              1            80  16.0        64.0
+    6.6-7.7   0           248  93.0       155.0
+              1           143  34.0       109.0
+    7.8-8.5   0           122  35.0        87.0
+              1            51  14.0        37.0
+    >8.5      0            78  44.0        34.0
+              1            19   4.0        15.0
+    coarse cells with zero events or zero non-events: 0
+    separation flag (fitted probability within 1e-6 of 0 or 1): False
+    McFadden pseudo-R2: 0.0209
+    term                coef        se       z         p        OR             95% CI for OR
+    rating            0.0245    0.0411   0.597    0.5508    1.0248          [0.9455, 1.1108]
+    era_top10        -0.7656    0.1436  -5.332 9.697e-08    0.4650          [0.3510, 0.6162]
+    joint Wald, score (1 df): chi2=0.3558, p=0.5508
+    joint Wald, era (1 df): chi2=28.4335, p=9.697e-08
+
+--- categorical specification ---
+    convergence: True (iterations 5)
+    log-likelihood: -718.0630
+    fitted probability range: [0.2195, 0.4013]
+    max |gradient|: 1.021e-13
+    Hessian condition number: 1.172e+01
+    outcome by the six score x era cells:
+                        size    sum  non_events
+    low high era_top10                         
+    0   0    0           376  140.0       236.0
+             1           223   50.0       173.0
+        1    0           200   79.0       121.0
+             1            70   18.0        52.0
+    1   0    0           200   78.0       122.0
+             1            87   17.0        70.0
+    cells with zero events or zero non-events: 0
+    separation flag (fitted probability within 1e-6 of 0 or 1): False
+    McFadden pseudo-R2: 0.0210
+    term                coef        se       z         p        OR             95% CI for OR
+    low               0.0142    0.1552   0.091    0.9273    1.0143          [0.7482, 1.3750]
+    high              0.1104    0.1567   0.705    0.4809    1.1168          [0.8215, 1.5182]
+    era_top10        -0.7581    0.1442  -5.258 1.457e-07    0.4686          [0.3532, 0.6216]
+    joint Wald, score categories (2 df): chi2=0.5193, p=0.7713
+    joint Wald, era (1 df): chi2=27.6452, p=1.457e-07
+
+==============================================================================
+PREDICTED WEEK-4 SURVIVAL PROBABILITIES (descriptive; fitted model)
+==============================================================================
+continuous model, grid rating in {4,6,8,10} x era in {top40, top10}:
+  rating= 4.0  era=top40   P(survive week 4)=0.3675
+  rating= 6.0  era=top40   P(survive week 4)=0.3789
+  rating= 8.0  era=top40   P(survive week 4)=0.3906
+  rating=10.0  era=top40   P(survive week 4)=0.4023
+  rating= 4.0  era=top10   P(survive week 4)=0.2127
+  rating= 6.0  era=top10   P(survive week 4)=0.2210
+  rating= 8.0  era=top10   P(survive week 4)=0.2296
+  rating=10.0  era=top10   P(survive week 4)=0.2384
+
+==============================================================================
+SENSITIVITY CHECKS FOR THE CONTINUOUS SURVIVAL MODEL
+==============================================================================
+
+--- horizon 2 ---
+  baseline: N=1156 events=661  OR=0.9844  95% CI=[0.9100, 1.0648]  p=0.6943
+  windows crossing a depth change: 2
+  exclude depth-change windows: N=1154 events=660  OR=0.9836  95% CI=[0.9092, 1.0640]  p=0.6799  converged=True
+  entries with gap > 365 days: 5
+  exclude gap > 365 days: N=1151 events=659  OR=0.9862  95% CI=[0.9116, 1.0669]  p=0.7288  converged=True
+  entries in 2004: 37
+  exclude 2004 entries: N=1119 events=634  OR=0.9823  95% CI=[0.9066, 1.0644]  p=0.6635  converged=True
+
+--- horizon 3 ---
+  baseline: N=1156 events=480  OR=0.9939  95% CI=[0.9199, 1.0738]  p=0.8761
+  windows crossing a depth change: 4
+  exclude depth-change windows: N=1152 events=480  OR=0.9934  95% CI=[0.9195, 1.0733]  p=0.8673  converged=True
+  entries with gap > 365 days: 5
+  exclude gap > 365 days: N=1151 events=478  OR=0.9942  95% CI=[0.9201, 1.0743]  p=0.8827  converged=True
+  entries in 2004: 37
+  exclude 2004 entries: N=1119 events=458  OR=0.9951  95% CI=[0.9193, 1.0772]  p=0.9032  converged=True
+
+--- horizon 4 ---
+  baseline: N=1156 events=382  OR=1.0248  95% CI=[0.9455, 1.1108]  p=0.5508
+  windows crossing a depth change: 7
+  exclude depth-change windows: N=1149 events=381  OR=1.0222  95% CI=[0.9431, 1.1079]  p=0.5927  converged=True
+  entries with gap > 365 days: 5
+  exclude gap > 365 days: N=1151 events=381  OR=1.0280  95% CI=[0.9483, 1.1144]  p=0.5027  converged=True
+  entries in 2004: 37
+  exclude 2004 entries: N=1119 events=364  OR=1.0256  95% CI=[0.9442, 1.1141]  p=0.5491  converged=True

@@ -1,0 +1,40 @@
+metric,value,note
+mt_rows,32840,cleaned MediaTraffic chart rows
+mt_entities,7990,unique artist+album with non-empty artist
+mt_empty_artist_rows,5,unresolved rows with empty artist
+reviews_rows,24738,Pitchfork reviews after exact dedup
+review_pairs_total,24723,unique artist+album pairs
+review_pairs_usable,24722,pairs with non-empty artist
+matched_pairs,1293,review<->album entity matches
+matched_entities,1293,entities claimed by one review
+multi_review_pairs_total,15,artist+album pairs with >1 review
+multi_review_pairs_matched,0,such pairs that match MediaTraffic
+panel_rows,8936,chart week x selected review
+panel_reviews,1293,distinct reviews in panel
+panel_entities,1293,distinct MediaTraffic entities in panel
+panel_rows_units_reported,7871,rows with a unit figure
+panel_rows_units_missing,1065,rows from 2004-2005 (source has no figures)
+panel_rows_2004_2005,1065,chart rows from 2004-2005
+panel_rows_2006_2023,7559,chart rows from 2006-2023
+panel_rows_2024_2026,312,post-Pitchfork chart rows for previously reviewed albums
+unmatched_review_pairs,23429,usable review pairs with no chart entity
+unmatched_mt_entities,6697,chart entities with no review
+score_category_rule,quartile_25_50_25,cutoff rule used
+score_q25,5.7,25th percentile of matched ratings
+score_q75,7.7,75th percentile of matched ratings
+score_low_n,334,reviews in low category
+score_medium_n,647,reviews in medium category
+score_high_n,312,reviews in high category
+relative_week_min,-959,most negative relative week
+relative_week_max,1045,most positive relative week
+week0_containing_n,8854,panel rows whose week 0 was the containing chart week
+week0_nearest_n,82,panel rows whose week 0 was assigned to the nearest chart week
+duplicate_review_chartweek_rows,0,"validated: no duplicate (review, chart week)"
+matched_pairs_exact,1288,pairs attributed to exact rule
+panel_rows_exact,8827,panel rows attributed to exact rule
+matched_pairs_symbol,3,pairs attributed to symbol rule
+panel_rows_symbol,102,panel rows attributed to symbol rule
+matched_pairs_number,0,pairs attributed to number rule
+panel_rows_number,0,panel rows attributed to number rule
+matched_pairs_suffix,2,pairs attributed to suffix rule
+panel_rows_suffix,7,panel rows attributed to suffix rule

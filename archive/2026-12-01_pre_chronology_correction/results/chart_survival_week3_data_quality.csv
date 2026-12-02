@@ -1,0 +1,9 @@
+item,count,note
+cohort_albums,1166,same corrected cohort as Stage 4
+survival_risk_set_w3,1159,genuine new entries
+censored_week3,0,entry+2 beyond last page; not an exit
+crosses_40to10_week3,3,window crosses depth shrink
+crosses_10to20_week3,0,window crosses depth change
+survived_w2_n,668,"nesting check, full cohort"
+survived_w3_n,486,"nesting check, full cohort"
+survived_w4_n,388,"nesting check, full cohort"

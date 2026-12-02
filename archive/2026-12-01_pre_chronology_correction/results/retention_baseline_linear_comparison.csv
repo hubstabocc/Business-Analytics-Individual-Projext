@@ -1,0 +1,17 @@
+model,term,description,estimate,std_error,ci95_low,ci95_high,t_stat,p_value
+saturated_week,w2,"week-2 change vs week 1 (mean rating, top-40, mean ln S1)",-0.737452,0.03903,-0.814253,-0.660652,-18.8947,2.6e-53
+saturated_week,w3,"week-3 change vs week 1 (mean rating, top-40, mean ln S1)",-1.100339,0.03962,-1.178301,-1.022378,-27.7725,1.25e-85
+saturated_week,w4,"week-4 change vs week 1 (mean rating, top-40, mean ln S1)",-1.336627,0.040649,-1.416614,-1.25664,-32.8823,1.9e-102
+saturated_week,rating_w2,extra week-2 change per 1.0 rating point,-0.045031,0.022041,-0.088403,-0.001659,-2.043,0.041906
+saturated_week,rating_w3,extra week-3 change per 1.0 rating point,-0.041363,0.020211,-0.081132,-0.001593,-2.0466,0.041554
+saturated_week,rating_w4,extra week-4 change per 1.0 rating point,-0.029914,0.019876,-0.069024,0.009196,-1.5051,0.133338
+saturated_week,top10_w2,"extra week-2 change, top-10 vs top-40 era",0.105365,0.046882,0.013113,0.197618,2.2475,0.025323
+saturated_week,top10_w3,"extra week-3 change, top-10 vs top-40 era",0.202053,0.053844,0.096101,0.308005,3.7525,0.000209
+saturated_week,top10_w4,"extra week-4 change, top-10 vs top-40 era",0.27509,0.059231,0.158538,0.391642,4.6443,5e-06
+saturated_week,lns1_w2,extra week-2 change per 1 log point of initial consumption,-0.426195,0.086048,-0.595516,-0.256874,-4.953,1e-06
+saturated_week,lns1_w3,extra week-3 change per 1 log point of initial consumption,-0.453292,0.070396,-0.591813,-0.314771,-6.4392,4.64e-10
+saturated_week,lns1_w4,extra week-4 change per 1 log point of initial consumption,-0.470116,0.068069,-0.604059,-0.336174,-6.9065,2.88e-11
+linear_trend,trend,"(t-1): log change per additional week (mean rating, top-40, mean ln S1)",-0.437277,0.012679,-0.462225,-0.412329,-34.4895,1.91e-107
+linear_trend,rating_trend,(Score x (t-1)): extra log change per week per 1.0 rating point,-0.008607,0.005996,-0.020407,0.003192,-1.4355,0.152179
+linear_trend,top10_trend,(top-10 x (t-1)): extra log change per week vs top-40,0.092196,0.019268,0.054281,0.130111,4.7849,3e-06
+linear_trend,lns1_trend,(ln S1 x (t-1)): extra log change per week per 1 log point,-0.143745,0.019332,-0.181784,-0.105705,-7.4358,1.05e-12

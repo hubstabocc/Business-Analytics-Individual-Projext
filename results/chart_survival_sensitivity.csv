@@ -1,0 +1,9 @@
+label,outcome,n,rating_or,or_ci_low,or_ci_high,p_value
+primary,survived_w2,1156,0.9844,0.91,1.0648,0.694264
+primary,survived_w4,1156,1.0248,0.9455,1.1108,0.550837
+exclude_depth_shrink_window,survived_w2,1155,0.9842,0.9098,1.0646,0.690415
+exclude_depth_shrink_window,survived_w4,1151,1.0243,0.9451,1.1101,0.559265
+exclude_review_to_entry_gt365d,survived_w2,1151,0.9862,0.9116,1.0669,0.728833
+exclude_review_to_entry_gt365d,survived_w4,1151,1.028,0.9483,1.1144,0.502667
+exclude_entry_year_2004,survived_w2,1119,0.9823,0.9066,1.0644,0.663471
+exclude_entry_year_2004,survived_w4,1119,1.0256,0.9442,1.1141,0.549131

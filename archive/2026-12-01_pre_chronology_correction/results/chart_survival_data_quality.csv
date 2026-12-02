@@ -1,0 +1,13 @@
+item,count,note
+cohort_albums,1166,reviewed before corrected first appearance
+survival_risk_set,1159,genuine new entries; partial baselines excluded
+censored_week2,0,entry+1 beyond last page; not an exit
+censored_week4,0,entry+3 beyond last page; not an exit
+partial_baseline,7,weeks_on_chart > 1; dropped from risk set
+missing_rating,0,no missing scores
+missing_pages_in_sequence,0,"1,194 continuous (year, week) pages"
+crosses_40to10_week2,1,window crosses depth shrink
+crosses_40to10_week4,5,window crosses depth shrink
+crosses_10to20_week2,0,window crosses depth change
+crosses_10to20_week4,0,window crosses depth change
+top20_entries,3,catalog albums 2025-2026; excluded from regressions

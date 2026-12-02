@@ -1,0 +1,20 @@
+metric,value,note
+n_obs,1352.0,album-weeks used
+n_albums,338.0,album clusters
+n_low,82.0,albums
+n_medium,169.0,reference group
+n_high,87.0,albums
+n_parameters,353.0,album dummies + 15 week/interaction terms
+design_rank,353.0,must equal n_parameters
+within_design_rank,15.0,rank of the 15 demeaned regressors
+residual_df,999.0,N - K
+obs_per_album_min,4.0,
+obs_per_album_max,4.0,
+condition_number_normalized,5.8225,"within-transformed regressors, columns scaled to unit norm"
+max_vif,3.8061,term: w2
+cluster_cov_max_abs_diff,1.3444106938820255e-16,manual vs statsmodels clustered covariance
+relative_model_max_abs_coef_diff,5.5067062021407764e-14,levels-with-FE vs log-relative-units coefficients
+contrast_coef_check_max_abs_diff,1.3100631690576847e-14,high-minus-low vs low-reference reparameterisation
+contrast_se_check_max_abs_diff,2.7755575615628914e-16,high-minus-low SE vs low-reference reparameterisation
+small_sample_correction,1.356365,G/(G-1) * (N-1)/(N-K)
+lns1_centering_value,12.437223,sample mean of ln(initial units)

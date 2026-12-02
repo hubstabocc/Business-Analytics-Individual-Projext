@@ -1,0 +1,118 @@
+==============================================================================
+SAMPLE CONSTRUCTION
+==============================================================================
+
+panel rows: 8936
+unique entities: 1293
+page table rows: 1194 | last page_seq: 1194
+
+entities whose pre-entry decision changes if the recorded (not reconstructed) entry date is used: 1
+     mt_artist      mt_album   reviewed entry_date_recorded entry_date_true
+Paul McCartney McCartney III 2020-12-23          2020-01-02      2021-01-02
+
+data-quality flags (entities, N=1293):
+  week2_jump_ge2x: 15
+  partial_baseline: 9
+  rebound_gt50: 29
+  flag_any: 38
+  entities with <2 appearances (flag undefined, treated False): 517
+
+------------------------------------------------------------------------------
+RETENTION SAMPLE: four-week (horizon=4)
+------------------------------------------------------------------------------
+step 0  matched entities: 1293 at risk
+step 1  entry-week units present: 1181 remain, 112 excluded (entry row has no published units)
+step 2  >= 4 chart appearances: 405 remain, 776 excluded (fewer than 4 appearances)
+step 3  first 4 appearances consecutive: 370 remain, 35 excluded (a gap in the first 4 appearances)
+step 4  positive units in all 4 weeks: 370 remain, 0 excluded (missing or non-positive units)
+step 5  review strictly before true entry date: 338 remain, 32 excluded (review on/after entry)
+FINAL four-week: 338 albums
+  era distribution:
+  era
+  top40    253
+  top10     85
+  score category distribution:
+  cat
+  medium    169
+  high       87
+  low        82
+  flagged albums retained: week2_jump=13 partial_baseline=1 rebound=15 any=16
+
+------------------------------------------------------------------------------
+RETENTION SAMPLE: two-week (horizon=2)
+------------------------------------------------------------------------------
+step 0  matched entities: 1293 at risk
+step 1  entry-week units present: 1181 remain, 112 excluded (entry row has no published units)
+step 2  >= 2 chart appearances: 689 remain, 492 excluded (fewer than 2 appearances)
+step 3  first 2 appearances consecutive: 665 remain, 24 excluded (a gap in the first 2 appearances)
+step 4  positive units in all 2 weeks: 665 remain, 0 excluded (missing or non-positive units)
+step 5  review strictly before true entry date: 601 remain, 64 excluded (review on/after entry)
+FINAL two-week: 601 albums
+  era distribution:
+  era
+  top40    441
+  top10    159
+  top20      1
+  score category distribution:
+  cat
+  medium    310
+  low       149
+  high      142
+  flagged albums retained: week2_jump=13 partial_baseline=1 rebound=17 any=18
+
+top20 entries in the four-week sample: 0
+Empty DataFrame
+Columns: [mt_artist, mt_album, rating, entry_depth]
+Index: []
+top20 entries in the two-week sample: 1
+
+wrote retention4_week.csv rows=1352 entities=338
+wrote retention2_week.csv rows=1202 entities=601
+
+==============================================================================
+CHART-SURVIVAL COHORT
+==============================================================================
+last available page_seq: 1194
+step 0  all matched entities: 1293
+step 1  review strictly before true entry date: 1166 remain, 127 excluded
+step 2  genuine new entries (weeks_on_chart == 1 at entry): 1159 remain, 7 excluded (partial baseline or entry weeks not equal to 1)
+        equivalence check: entries with woc==1 = 1159; non-partial-baseline entries = 1159
+
+entry-depth distribution in the risk set:
+era
+top40    776
+top10    380
+top20      3
+
+outcomes by horizon (risk set = top40 + top10 + top20, before depth restriction):
+  h=2: at risk=1159 censored=0 events=662 non-events=497
+  h=3: at risk=1159 censored=0 events=480 non-events=679
+  h=4: at risk=1159 censored=0 events=382 non-events=777
+
+step 3  regression sample (top40/top10 only): 1156 remain, 3 top20 excluded
+top20 outcomes (descriptive only):
+  h=2: n=3 events=1 non-events=2 censored=0
+  h=3: n=3 events=0 non-events=3 censored=0
+  h=4: n=3 events=0 non-events=3 censored=0
+
+regression sample outcomes by horizon:
+  h=2: N=1156 events=661 non-events=495 censored=0
+       era: top40 N=776 top10 N=380
+  h=3: N=1156 events=480 non-events=676 censored=0
+       era: top40 N=776 top10 N=380
+  h=4: N=1156 events=382 non-events=774 censored=0
+       era: top40 N=776 top10 N=380
+
+score category counts in regression sample:
+cat
+medium    599
+low       287
+high      270
+
+rating range in regression sample: 0.0 10.0
+days review-to-entry: min=1 median=15.0 max=2956
+entries with gap > 365 days: 5
+entries in 2004: 37
+
+wrote survival_cohort.csv rows=1156
+wrote entity_master.csv rows=1293

@@ -1,0 +1,7 @@
+model,test,chi2,df,p_value
+continuous_w2,era_joint,53.151,1,0.0
+continuous_w4,era_joint,28.4335,1,0.0
+categorical_w2,score_category_joint,0.0124,2,0.993817
+categorical_w2,era_joint,52.5651,1,0.0
+categorical_w4,score_category_joint,0.5193,2,0.771333
+categorical_w4,era_joint,27.6452,1,0.0

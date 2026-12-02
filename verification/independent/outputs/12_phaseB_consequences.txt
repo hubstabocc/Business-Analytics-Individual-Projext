@@ -1,0 +1,26 @@
+Misdated pages (page_seq): [53, 262, 314, 366, 627, 888, 940]
+Spec-style sample: 338
+Original-style sample: 307
+Extra albums in spec not original: 31
+
+Phase A week table: N=1352, albums=338
+
+ALL 338 (spec sample): N=1352, G=338, K=350
+  score_w2: beta=-0.05332  se=0.02134  t=-2.499  p=0.0129
+  score_w3: beta=-0.05092  se=0.01988  t=-2.561  p=0.0109
+  score_w4: beta=-0.03964  se=0.01959  t=-2.023  p=0.0439
+  joint score x week: chi2(3)=7.5017, p=0.0575
+
+307 (drop the 31 original excluded): N=1228, G=307, K=319
+  score_w2: beta=-0.04503  se=0.02204  t=-2.043  p=0.0419
+  score_w3: beta=-0.04136  se=0.02021  t=-2.047  p=0.0416
+  score_w4: beta=-0.02991  se=0.01988  t=-1.505  p=0.1333
+  joint score x week: chi2(3)=5.3062, p=0.1507
+
+31 excluded albums only (descriptive): N=124, G=31, K=43
+  score_w2: beta=-0.04612  se=0.07378  t=-0.625  p=0.5366
+  score_w3: beta=-0.04170  se=0.07415  t=-0.562  p=0.5780
+  score_w4: beta=-0.00820  se=0.07898  t=-0.104  p=0.9180
+  joint score x week: chi2(3)=1.4998, p=0.6823
+
+Spec-sample albums whose entry page is misdated: 0

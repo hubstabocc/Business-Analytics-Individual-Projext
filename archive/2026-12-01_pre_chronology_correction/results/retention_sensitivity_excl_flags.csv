@@ -1,0 +1,13 @@
+variant,group,n,mean_w2,median_w2,mean_w4,median_w4,sd_w4,variant_note
+full_307,all,307,84.34,44.93,38.93,26.15,68.6,approved primary sample
+full_307,low,73,131.43,44.57,50.6,27.33,97.8,approved primary sample
+full_307,medium,150,82.91,48.04,39.8,27.17,69.19,approved primary sample
+full_307,high,84,45.97,41.33,27.23,24.27,14.2,approved primary sample
+excl_week2_jump_ge2x,all,297,47.12,44.56,29.12,25.85,14.96,excludes 10 albums whose week-2 consumption is at least twice week 1
+excl_week2_jump_ge2x,low,68,47.53,44.24,28.29,26.34,13.94,excludes 10 albums whose week-2 consumption is at least twice week 1
+excl_week2_jump_ge2x,medium,146,48.98,47.27,30.98,26.79,16.4,excludes 10 albums whose week-2 consumption is at least twice week 1
+excl_week2_jump_ge2x,high,83,43.5,41.2,26.52,24.22,12.65,excludes 10 albums whose week-2 consumption is at least twice week 1
+excl_all_data_quality_flags,all,294,46.76,44.54,28.79,25.71,14.65,"excludes 13 albums with a week-2 jump, a rebound > 50 points, or a non-entry baseline"
+excl_all_data_quality_flags,low,68,47.53,44.24,28.29,26.34,13.94,"excludes 13 albums with a week-2 jump, a rebound > 50 points, or a non-entry baseline"
+excl_all_data_quality_flags,medium,143,48.29,46.99,30.35,26.54,15.9,"excludes 13 albums with a week-2 jump, a rebound > 50 points, or a non-entry baseline"
+excl_all_data_quality_flags,high,83,43.5,41.2,26.52,24.22,12.65,"excludes 13 albums with a week-2 jump, a rebound > 50 points, or a non-entry baseline"

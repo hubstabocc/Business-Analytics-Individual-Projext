@@ -1,0 +1,4 @@
+model,n_obs,n_albums,n_parameters,n_within_parameters,residual_df,r2_relative_units,rmse_relative_units,cov_type,inference_df,rating_mean,lns1_mean,rating_sd
+A_two_week_601,1202,601,605,4,597,0.535665,0.369429,album-cluster CR1,600,6.639933,12.013786,1.558921
+B_two_week_338,676,338,342,4,334,0.516675,0.40639,album-cluster CR1,337,6.723077,12.437223,1.61258
+C_four_week_338,1352,338,350,12,1002,0.569513,0.48431,album-cluster CR1,337,6.723077,12.437223,1.61258

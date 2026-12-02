@@ -1,0 +1,3 @@
+model,n_obs,n_albums,n_parameters,n_within_parameters,residual_df,r2_relative_units,rmse_relative_units,cov_type,inference_df,rating_mean,lns1_mean,rating_sd
+full_307,1228,307,319,12,909,0.609857,0.452838,album-cluster CR1,306,6.771987,12.396226,1.616701
+excl_week2_jumps_297,1188,297,309,12,879,0.748022,0.312793,album-cluster CR1,296,6.791246,12.447285,1.613349

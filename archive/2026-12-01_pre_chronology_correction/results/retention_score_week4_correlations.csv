@@ -1,0 +1,4 @@
+group,n,pearson_r,pearson_p,spearman_rho,spearman_p,note
+all,307,-0.0754,0.187837,-0.0441,0.441471,all four-week survivors
+top40,230,-0.0985,0.136356,-0.0742,0.262202,top-40 era
+top10,77,0.0785,0.49729,0.1115,0.334528,top-10 era
