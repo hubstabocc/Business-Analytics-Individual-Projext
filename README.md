@@ -45,10 +45,12 @@ my-analysis/
 ├── mistakes.md                   # Error analysis and corrections
 ├── AGENTS.md                     # General agent instructions
 ├── pyproject.toml                # Python project configuration
+├── REFLECTION.md                 # Personal reflection
 └── README.md
 ```
 
 Start with [results at a glance](notes/results-at-a-glance.md) for a quick overview, the [study summary](notes/study-summary.md) for the detailed analysis, or the [independent audit](verification/reports/final-audit.md) for verification.
+REFLECTION.md contains a personal reflection of the difficulties I've faces and what I have learned from this project.
 
 
 
